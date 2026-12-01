@@ -1547,7 +1547,8 @@ if (location.protocol === "file:") document.querySelectorAll('link[rel="manifest
             padding: 12px;
         }
         .answer-lines {
-            background: repeating-linear-gradient(transparent,transparent 26px,#64748b 28px);
+            background-image: radial-gradient(circle at 50% 27px, #64748b 1px, transparent 1.5px);
+            background-size: 8px 28px;
         }
         .answer-line-control {
             display: flex;
@@ -2412,7 +2413,8 @@ if (location.protocol === "file:") document.querySelectorAll('link[rel="manifest
                 -webkit-print-color-adjust: exact;
             }
             .paper-page .answer-lines {
-                background-image: repeating-linear-gradient(transparent, transparent 26px, #374151 26px, #374151 28px) !important;
+                background-image: radial-gradient(circle at 50% 27px, #374151 1px, transparent 1.5px) !important;
+                background-size: 8px 28px !important;
                 print-color-adjust: exact;
                 -webkit-print-color-adjust: exact;
             }
@@ -9176,8 +9178,8 @@ function updatePaperLayout(t = true) {
                 border-width:${o}px !important;
             }
             .paper-page .answer-lines {
-                background-size:100% ${27 + a}px !important;
-                background-image:repeating-linear-gradient(transparent,transparent 26px,#374151 ${26 + a}px,#374151 ${28 + a}px) !important;
+                background-size:8px ${27 + a}px !important;
+                background-image:radial-gradient(circle at 50% calc(100% - ${a + 1}px),#374151 ${a}px,transparent ${a + 0.5}px) !important;
             }
         `;
   document.querySelectorAll(".paper-page").forEach((c) => {
@@ -9192,8 +9194,8 @@ function updatePaperLayout(t = true) {
       u.style.setProperty("border-width", `${o}px`, "important");
     });
     c.querySelectorAll(".answer-lines").forEach((u) => {
-      u.style.setProperty("background-size", `100% ${27 + a}px`, "important");
-      u.style.setProperty("background-image", `repeating-linear-gradient(transparent,transparent 26px,#374151 ${26 + a}px,#374151 ${28 + a}px)`, "important");
+      u.style.setProperty("background-size", `8px ${27 + a}px`, "important");
+      u.style.setProperty("background-image", `radial-gradient(circle at 50% calc(100% - ${a + 1}px),#374151 ${a}px,transparent ${a + 0.5}px)`, "important");
     });
   });
   if (t) {
@@ -12623,7 +12625,7 @@ function exportExamToWord() {
             ${currentLang === "en" ? ".header-table{border-collapse:separate;border-spacing:0;border-bottom:2px solid #294f6b}.header-table td{padding:5px 7px;color:#243b53!important;font-family:Arial,sans-serif;line-height:1.4;font-size:9pt!important}.header-table td:first-child{text-align:left}.header-table td:last-child{text-align:right}.header-table td:nth-child(2){background:#f1f6f9;border-left:1px solid #d9e5ec;border-right:1px solid #d9e5ec;font-size:10pt!important}#dispSchool{display:inline-block;margin-bottom:2px;color:#173e59!important;font-size:12pt!important;line-height:1.2}#examTitleType{display:inline-block;margin:3px 0;padding:2px 8px;border-radius:12px;background:#e0edf4;color:#174c69!important;font-size:9.5pt!important;font-weight:700;letter-spacing:.2px}#dispGeneralEduDir,#dispEduDir{font-size:8pt!important}" : ""}
             .student-fold-flap{display:flex;justify-content:space-between;align-items:center;min-height:10mm;margin:0 0 2mm;padding:1.5mm 3mm;border:1px solid #555;border-bottom:2px dashed #333;font-size:9pt}.student-fold-hint{font-size:7pt;color:#555}.student-table td,.grade-table th,.grade-table td{border:1px solid #555;padding:6px}.end-grade-table{width:100%;max-width:100%;box-sizing:border-box;table-layout:fixed;margin:8px 0 6px;font-size:9pt}.end-grade-table th,.end-grade-table td{text-align:center;vertical-align:middle;padding:3px;white-space:normal;overflow-wrap:anywhere;line-height:1.2;font-size:9pt}.end-grade-table th:nth-child(1){width:13%}.end-grade-table th:nth-child(2){width:15%}.end-grade-table th:nth-child(3){width:25%}.end-grade-table th:nth-child(4){width:23.5%}.end-grade-table th:nth-child(5){width:23.5%}.end-grade-table tbody tr.grading-score-row td,.end-grade-table tbody tr.grading-total-row td,.end-grade-table tbody tr.grading-total-row th{height:22px}.question-item{margin:12px 0;padding:0 0 8px;page-break-inside:avoid}
             .paper-page .grade-table.end-grade-table th,.paper-page .grade-table.end-grade-table td{font-size:9pt!important}
-            .question-title{font-weight:bold;border:1px solid #888;padding:7px;margin-bottom:5px}.question-body{line-height:var(--exam-line-spacing,1.6);padding:5px 9px}.sub-question-line{margin:5px 0;page-break-inside:avoid}.matching-paper{display:flex;gap:12px;margin:8px 0;direction:rtl}.matching-paper-column{width:50%;border:1px solid #8796a0}.matching-paper-heading{background:#edf3f8;padding:5px;text-align:center;font-weight:bold;border-bottom:1px solid #8796a0}.matching-paper-list{list-style:none;margin:0;padding:3px 8px}.matching-paper-item{display:flex;gap:7px;min-height:25px;padding:4px 2px;border-bottom:1px dotted #aaa;line-height:1.5}.matching-item-label{min-width:25px;font-weight:bold}.answer-lines{background:repeating-linear-gradient(transparent,transparent 27px,#777 28px)}
+            .question-title{font-weight:bold;border:1px solid #888;padding:7px;margin-bottom:5px}.question-body{line-height:var(--exam-line-spacing,1.6);padding:5px 9px}.sub-question-line{margin:5px 0;page-break-inside:avoid}.matching-paper{display:flex;gap:12px;margin:8px 0;direction:rtl}.matching-paper-column{width:50%;border:1px solid #8796a0}.matching-paper-heading{background:#edf3f8;padding:5px;text-align:center;font-weight:bold;border-bottom:1px solid #8796a0}.matching-paper-list{list-style:none;margin:0;padding:3px 8px}.matching-paper-item{display:flex;gap:7px;min-height:25px;padding:4px 2px;border-bottom:1px dotted #aaa;line-height:1.5}.matching-item-label{min-width:25px;font-weight:bold}.answer-lines{background-image:radial-gradient(circle at 50% 27px,#777 1px,transparent 1.5px);background-size:8px 28px}
             .mcq-question{margin:7px 0 11px;page-break-inside:avoid}.mcq-options{display:block;margin:3px 0;white-space:normal}.mcq-option{display:inline-block;width:22%;min-height:0;border:0;padding:3px 6px;margin:2px 1.5%;box-sizing:border-box;vertical-align:top}
             .answer-body{display:${e ? "block" : "none"};border:1px solid #888;padding:7px;margin-top:6px;white-space:pre-line}.teacher-signature-row{display:flex;justify-content:space-between;flex-wrap:wrap;margin:16px 4px 8px;padding-top:7px;border-top:1px solid #999}.committee-signature-block{display:grid;grid-template-columns:1fr 1fr;gap:6px 12px;flex-basis:100%}.committee-signature-entry{display:flex;justify-content:space-between;gap:6px}.footer-text{border-top:1px solid #555;padding-top:8px;text-align:center}
             img{max-width:100%;height:auto}.svg-shape{max-width:140px}.questions-container{width:100%}
@@ -12673,7 +12675,7 @@ function exportExamToExcel() {
             td,th{border:1px solid #555;padding:7px;vertical-align:top;white-space:normal}.exam-title{font-size:18pt;font-weight:bold;text-align:center;background:#e8eff4}.grading-header-row th:nth-child(1){width:12%}.grading-header-row th:nth-child(2){width:12%}.grading-header-row th:nth-child(3){width:32%}.grading-header-row th:nth-child(4){width:22%}.grading-header-row th:nth-child(5){width:22%}.grading-header-row th,.grading-score-row td,.grading-total-row td,.grading-total-row th{white-space:nowrap}.grading-score-row td,.grading-total-row td,.grading-total-row th{height:22px;padding:3px}
             .meta-label{font-weight:bold;background:#edf2f4;width:13%}.meta-value{width:20%}.student-row td{height:30px}.student-fold-row td{height:25px;border-bottom:2px dashed #555}.student-fold-row small{font-weight:normal;font-size:7pt;margin-right:8px}
             .question-title-row th{background:#e9f0f0;text-align:right;font-weight:bold}.question-title-row th:last-child{text-align:center;width:12%}
-            .question-content{line-height:${document.getElementById("examLineSpacing").value || "1.6"};height:auto}.answer-lines{background:repeating-linear-gradient(transparent,transparent 27px,#777 28px)}.answer-content{background:#f2f8fa;line-height:1.6}.page-footer{text-align:center;border:0;padding-top:10px}
+            .question-content{line-height:${document.getElementById("examLineSpacing").value || "1.6"};height:auto}.answer-lines{background-image:radial-gradient(circle at 50% 27px,#777 1px,transparent 1.5px);background-size:8px 28px}.answer-content{background:#f2f8fa;line-height:1.6}.page-footer{text-align:center;border:0;padding-top:10px}
         </style></head><body dir="${currentLang === "en" ? "ltr" : "rtl"}"><table>${I}${E}${y}${b}${x || `<tr><td colspan="6">${currentLang === "en" ? "No questions have been added." : n ? "\u067E\u0631\u0633\u06CC\u0627\u0631 \u0646\u06D5\u0647\u0627\u062A\u06CC\u0646\u06D5 \u0632\u06CE\u062F\u06D5\u06A9\u0631\u0646." : "\u0644\u0645 \u062A\u062A\u0645 \u0625\u0636\u0627\u0641\u0629 \u0623\u0633\u0626\u0644\u0629 \u0628\u0639\u062F."}</td></tr>`}${f}${m}${p}<tr><td class="page-footer" colspan="6">${e(document.getElementById("dispFooter").innerText || "")}</td></tr></table></body></html>`;
   downloadExport(new Blob(["\uFEFF", A], { type: "application/vnd.ms-excel;charset=utf-8" }), exportFileName("xls"));
 }
