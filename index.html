@@ -1236,7 +1236,7 @@ if (location.protocol === "file:") document.querySelectorAll('link[rel="manifest
             }
             @page {
                 size: A4 portrait;
-                margin: 26mm 2mm 4mm;
+                margin: 16mm 2mm 4mm;
             }
         }
         /* واجهة حديثة مع الإبقاء على صفحة الامتحان بحجم A4 */
@@ -4142,7 +4142,7 @@ if (location.protocol === "file:") document.querySelectorAll('link[rel="manifest
         }
         @page {
             size: A4 portrait;
-            margin: 26mm 2mm 4mm;
+            margin: 16mm 2mm 4mm;
         }
         @page :first {
             size: A4 portrait;
@@ -4190,7 +4190,7 @@ if (location.protocol === "file:") document.querySelectorAll('link[rel="manifest
             }
         }
         @media print {
-            @page { size: A4 portrait; margin: 26mm 2mm 4mm; }
+            @page { size: A4 portrait; margin: 16mm 2mm 4mm; }
             /* شريط اسم الطالب في الطباعة: سطر واحد قصير حتى لا يغطي أسئلة الظهر عند طيه */
             body .paper-page .student-fold-flap { min-height: 0 !important; padding: 1mm 3mm !important; font-size: 12pt !important; line-height: 1.5 !important; }
             body .paper-page .student-fold-flap > span { white-space: nowrap !important; }
@@ -5446,7 +5446,7 @@ if (location.protocol === "file:") document.querySelectorAll('link[rel="manifest
             }
         }
         @media print {
-            @page { size: A4 portrait; margin: 26mm 2mm 4mm; }
+            @page { size: A4 portrait; margin: 16mm 2mm 4mm; }
             .preview-area { padding: 0 !important; }
             .paper-page { margin: 0 !important; padding: 2mm 2mm 4mm !important; }
             .daily-exam-print-copy .paper-page { margin: 0 !important; padding: 1mm 2mm !important; }
@@ -7156,7 +7156,7 @@ html:root:root body .question-modal label.image-question-upload:active { transfo
   #questionImageResizeOverlay { display: none !important; }
 }
 @media print {
-  @page { size: A4 portrait; margin: 26mm 2mm 4mm; }
+  @page { size: A4 portrait; margin: 16mm 2mm 4mm; }
   @page :first { size: A4 portrait; margin: 2mm 2mm 4mm; }
   html, body {
     width: 206mm !important;
@@ -11480,7 +11480,7 @@ function measurePrint(t) {
   }
   const i = r + (parseFloat(getComputedStyle(n).paddingBottom) || 0);
   const s = o.offsetHeight || 1085;
-  const l = s * 267 / 291;
+  const l = s * 277 / 291;
   const c = printMeasureUnits(n, o);
   return { height: i, onePage: s, onePageLater: l, units: c, clone: n, host: e };
 }
