@@ -1236,7 +1236,7 @@ if (location.protocol === "file:") document.querySelectorAll('link[rel="manifest
             }
             @page {
                 size: A4 portrait;
-                margin: 26mm 2mm 3mm;
+                margin: 26mm 2mm 4mm;
             }
         }
         /* واجهة حديثة مع الإبقاء على صفحة الامتحان بحجم A4 */
@@ -4142,11 +4142,11 @@ if (location.protocol === "file:") document.querySelectorAll('link[rel="manifest
         }
         @page {
             size: A4 portrait;
-            margin: 26mm 2mm 3mm;
+            margin: 26mm 2mm 4mm;
         }
         @page :first {
             size: A4 portrait;
-            margin: 2mm 2mm 3mm;
+            margin: 2mm 2mm 4mm;
         }
         @media print {
             html,
@@ -4190,13 +4190,13 @@ if (location.protocol === "file:") document.querySelectorAll('link[rel="manifest
             }
         }
         @media print {
-            @page { size: A4 portrait; margin: 26mm 2mm 3mm; }
+            @page { size: A4 portrait; margin: 26mm 2mm 4mm; }
             /* شريط اسم الطالب في الطباعة: سطر واحد قصير حتى لا يغطي أسئلة الظهر عند طيه */
-            body .paper-page .student-fold-flap { min-height: 0 !important; padding: 1mm 3mm !important; font-size: 14pt !important; line-height: 1.5 !important; }
+            body .paper-page .student-fold-flap { min-height: 0 !important; padding: 1mm 3mm !important; font-size: 12pt !important; line-height: 1.5 !important; }
             body .paper-page .student-fold-flap > span { white-space: nowrap !important; }
             body .paper-page .student-fold-hint { display: none !important; }
             .preview-area { padding: 0 !important; }
-            .paper-page { width: 206mm !important; max-width: 206mm !important; margin: 0 auto !important; padding: 2mm 2mm 3mm !important; box-sizing: border-box !important; }
+            .paper-page { width: 206mm !important; max-width: 206mm !important; margin: 0 auto !important; padding: 2mm 2mm 4mm !important; box-sizing: border-box !important; }
             .daily-exam-print-copy .paper-page { width: 208mm !important; max-width: 208mm !important; margin: 0 auto !important; padding: 6mm 8mm !important; }
         }
         /* التصميم الموحد النهائي لواجهة النظام */
@@ -4914,7 +4914,7 @@ if (location.protocol === "file:") document.querySelectorAll('link[rel="manifest
                 min-width: 0 !important;
                 min-height: 0 !important;
                 margin: 0 !important;
-                padding: 2mm 2mm 3mm !important;
+                padding: 2mm 2mm 4mm !important;
                 border: 0 !important;
                 border-radius: 0 !important;
                 box-shadow: none !important;
@@ -5446,9 +5446,9 @@ if (location.protocol === "file:") document.querySelectorAll('link[rel="manifest
             }
         }
         @media print {
-            @page { size: A4 portrait; margin: 26mm 2mm 3mm; }
+            @page { size: A4 portrait; margin: 26mm 2mm 4mm; }
             .preview-area { padding: 0 !important; }
-            .paper-page { margin: 0 !important; padding: 2mm 2mm 3mm !important; }
+            .paper-page { margin: 0 !important; padding: 2mm 2mm 4mm !important; }
             .daily-exam-print-copy .paper-page { margin: 0 !important; padding: 1mm 2mm !important; }
         }
     </style>
@@ -7156,8 +7156,8 @@ html:root:root body .question-modal label.image-question-upload:active { transfo
   #questionImageResizeOverlay { display: none !important; }
 }
 @media print {
-  @page { size: A4 portrait; margin: 26mm 2mm 3mm; }
-  @page :first { size: A4 portrait; margin: 2mm 2mm 3mm; }
+  @page { size: A4 portrait; margin: 26mm 2mm 4mm; }
+  @page :first { size: A4 portrait; margin: 2mm 2mm 4mm; }
   html, body {
     width: 206mm !important;
     min-width: 206mm !important;
@@ -7183,9 +7183,9 @@ html:root:root body .question-modal label.image-question-upload:active { transfo
     min-width: 206mm !important;
     max-width: 206mm !important;
     height: auto !important;
-    min-height: 292mm !important;
+    min-height: 291mm !important;
     margin: 0 auto !important;
-    padding: 2mm 2mm 3mm !important;
+    padding: 2mm 2mm 4mm !important;
     overflow: visible !important;
   }
   .editor-sidebar,
@@ -10288,7 +10288,7 @@ function updatePaperLayout(t = true) {
                 padding:${r}mm ${i.right}mm ${r}mm ${i.left}mm !important;
             }
             @media print {
-                .paper-page { padding: 2mm ${i.right}mm 3mm ${i.left}mm !important; }
+                .paper-page { padding: 2mm ${i.right}mm 4mm ${i.left}mm !important; }
             }
             .paper-page .question-item {
                 margin:${e}px 0 !important;
@@ -11462,14 +11462,14 @@ function measurePrint(t) {
   n.querySelectorAll("[draggable]").forEach((g) => g.removeAttribute("draggable"));
   n.style.setProperty("width", "206mm", "important");
   const a = readPageMargins();
-  n.style.setProperty("padding", `2mm ${a.right}mm 3mm ${a.left}mm`, "important");
+  n.style.setProperty("padding", `2mm ${a.right}mm 4mm ${a.left}mm`, "important");
   n.style.setProperty("min-height", "0", "important");
   n.style.setProperty("transform", "none", "important");
   const o = document.createElement("div");
   o.id = "pageMeasureProbe";
   o.setAttribute("aria-hidden", "true");
-  o.style.cssText = "position:absolute;top:0;left:0;height:292mm;width:0;visibility:hidden;pointer-events:none;";
-  o.style.setProperty("height", "292mm", "important");
+  o.style.cssText = "position:absolute;top:0;left:0;height:291mm;width:0;visibility:hidden;pointer-events:none;";
+  o.style.setProperty("height", "291mm", "important");
   n.appendChild(o);
   e.innerHTML = "";
   e.appendChild(n);
@@ -11480,7 +11480,7 @@ function measurePrint(t) {
   }
   const i = r + (parseFloat(getComputedStyle(n).paddingBottom) || 0);
   const s = o.offsetHeight || 1085;
-  const l = s * 268 / 292;
+  const l = s * 267 / 291;
   const c = printMeasureUnits(n, o);
   return { height: i, onePage: s, onePageLater: l, units: c, clone: n, host: e };
 }
@@ -14837,7 +14837,7 @@ async function exportExamToPdf() {
   a.querySelectorAll(".exam-table-answer").forEach((i) => i.style.setProperty("display", n ? "inline" : "none", "important"));
   const o = document.createElement("style");
   o.textContent = `
-            #pdf-export-paper{box-sizing:border-box!important;display:block!important;position:relative!important;width:206mm!important;min-width:206mm!important;max-width:206mm!important;min-height:0!important;height:auto!important;margin:0!important;padding:2mm ${readPageMargins().right}mm 3mm ${readPageMargins().left}mm !important;overflow:visible!important;border:0!important;border-radius:0!important;box-shadow:none!important;transform:none!important;zoom:1!important;background:#fff!important}
+            #pdf-export-paper{box-sizing:border-box!important;display:block!important;position:relative!important;width:206mm!important;min-width:206mm!important;max-width:206mm!important;min-height:0!important;height:auto!important;margin:0!important;padding:2mm ${readPageMargins().right}mm 4mm ${readPageMargins().left}mm !important;overflow:visible!important;border:0!important;border-radius:0!important;box-shadow:none!important;transform:none!important;zoom:1!important;background:#fff!important}
             #pdf-export-paper>.student-fold-flap,#pdf-export-paper>div:not(.student-fold-flap){display:block!important;width:100%!important;max-width:none!important;box-sizing:border-box!important}
             #pdf-export-paper>.student-fold-flap{display:flex!important}
             #pdf-export-paper .header-table,#pdf-export-paper .meta-section,#pdf-export-paper .student-table,#pdf-export-paper .questions-container,#pdf-export-paper .question-item,#pdf-export-paper .end-grade-table{width:100%!important;max-width:100%!important;box-sizing:border-box!important}
@@ -14872,7 +14872,7 @@ async function exportExamToPdf() {
   a.style.setProperty("height", "auto", "important");
   a.style.setProperty("min-height", "0", "important");
   a.style.setProperty("margin", "0", "important");
-  a.style.setProperty("padding", `2mm ${readPageMargins().right}mm 3mm ${readPageMargins().left}mm`, "important");
+  a.style.setProperty("padding", `2mm ${readPageMargins().right}mm 4mm ${readPageMargins().left}mm`, "important");
   a.style.setProperty("border", "0", "important");
   a.style.setProperty("border-radius", "0", "important");
   a.style.setProperty("box-shadow", "none", "important");
@@ -14888,7 +14888,7 @@ async function exportExamToPdf() {
   try {
     await document.fonts?.ready;
     await html2pdf().set({
-      margin: [2, 2, 3, 2],
+      margin: [2, 2, 4, 2],
       filename: exportFileName("pdf"),
       image: { type: "png" },
       html2canvas: { scale: 2, useCORS: true, backgroundColor: "#ffffff", scrollX: 0, scrollY: 0, windowWidth: 1200 },
@@ -19250,7 +19250,7 @@ function importExamFromFile(t) {
     return {
       html: L,
       images: r,
-      margins: { top: 2, right: nt.right, bottom: 3, left: nt.left },
+      margins: { top: 2, right: nt.right, bottom: 4, left: nt.left },
       dir: et.direction
     };
   }
@@ -19262,7 +19262,7 @@ function importExamFromFile(t) {
   };
   const It = (o) => (o.match(/.{1,76}/g) || []).join("\r\n");
   function Vt(o, e, n) {
-    const t = o.margins || { top: 2, right: 2, bottom: 3, left: 2 };
+    const t = o.margins || { top: 2, right: 2, bottom: 4, left: 2 };
     const r = (s) => Math.round(s * 10) / 10;
     return `<html xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40">
 <head><meta charset="utf-8"><title>${ot(e)}</title>
@@ -19863,7 +19863,7 @@ td { mso-padding-alt: 0 0 0 0; }
     const s = new DOMParser().parseFromString(o.html, "text/html");
     let d = St(s.body, t);
     if (!d) d = '<w:p><w:r><w:t xml:space="preserve"> </w:t></w:r></w:p>';
-    const g = o.margins || { top: 2, right: 2, bottom: 3, left: 2 };
+    const g = o.margins || { top: 2, right: 2, bottom: 4, left: 2 };
     const w = typeof readPageBorder === "function" ? readPageBorder() : { on: false, width: 2 };
     const m = w.on ? `<w:pgBorders w:offsetFrom="page"><w:top w:val="single" w:sz="${w.width * 6}" w:space="1" w:color="000000"/><w:left w:val="single" w:sz="${w.width * 6}" w:space="1" w:color="000000"/><w:bottom w:val="single" w:sz="${w.width * 6}" w:space="1" w:color="000000"/><w:right w:val="single" w:sz="${w.width * 6}" w:space="1" w:color="000000"/></w:pgBorders>` : "";
     const $ = `<w:sectPr><w:pgSz w:w="11906" w:h="16838" w:orient="portrait"/><w:pgMar w:top="${yt(g.top)}" w:right="${yt(g.right)}" w:bottom="${yt(g.bottom)}" w:left="${yt(g.left)}" w:header="720" w:footer="720" w:gutter="0"/>${m}<w:cols w:space="708"/><w:docGrid w:linePitch="360"/></w:sectPr>`;
@@ -19984,7 +19984,7 @@ td { mso-padding-alt: 0 0 0 0; }
       p(o, false);
     }
     const a = typeof readPageMargins === "function" ? readPageMargins() : { right: 2, left: 2 };
-    i.push(`.preview-area .paper-page{padding:4mm ${a.right + 2}mm 5mm ${a.left + 2}mm !important;justify-content:flex-start !important;gap:0 !important;}`);
+    i.push(`.preview-area .paper-page{padding:4mm ${a.right + 2}mm 6mm ${a.left + 2}mm !important;justify-content:flex-start !important;gap:0 !important;}`);
     return i.join("\n");
   }
   function n() {
