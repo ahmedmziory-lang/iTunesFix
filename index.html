@@ -20502,51 +20502,51 @@ ${u()}
 <script id="diagram-lib">
 (function() {
   "use strict";
-  const A = "#1f2937", a = "#6b7280", p = "#f3f4f6";
-  const b = "#dbeafe", P = "#93c5fd", f = "#dcfce7", Q = "#86efac", n = "#fef9c3", y = "#fde047", W = "#fce7f3", Z = "#f9a8d4", Y = "#fed7aa", j = "#dc2626", M = "#ede9fe";
-  const m = (s) => Math.round(s * 10) / 10;
-  const I = (s) => s && s.d ? ` stroke-dasharray="${s.d}"` : "";
-  const D = (s, l, r, d, h = {}) => `<line x1="${m(s)}" y1="${m(l)}" x2="${m(r)}" y2="${m(d)}" stroke="${h.c || A}" stroke-width="${h.w || 2}" stroke-linecap="round"${I(h)}/>`;
-  const V = (s, l, r, d, h = {}) => `<rect x="${m(s)}" y="${m(l)}" width="${m(r)}" height="${m(d)}" rx="${h.r || 0}" fill="${h.f || "none"}" stroke="${h.c || A}" stroke-width="${h.w === 0 ? 0 : h.w || 2}"${I(h)}/>`;
-  const _ = (s, l, r, d = {}) => `<circle cx="${m(s)}" cy="${m(l)}" r="${m(r)}" fill="${d.f || "none"}" stroke="${d.c || A}" stroke-width="${d.w === 0 ? 0 : d.w || 2}"${I(d)}/>`;
-  const K = (s, l, r, d, h = {}) => `<ellipse cx="${m(s)}" cy="${m(l)}" rx="${m(r)}" ry="${m(d)}" fill="${h.f || "none"}" stroke="${h.c || A}" stroke-width="${h.w === 0 ? 0 : h.w || 2}"${I(h)}${h.rot ? ` transform="rotate(${h.rot} ${m(s)} ${m(l)})"` : ""}/>`;
-  const U = (s, l = {}) => `<path d="${s}" fill="${l.f || "none"}" stroke="${l.c || A}" stroke-width="${l.w === 0 ? 0 : l.w || 2}" stroke-linejoin="round" stroke-linecap="round"${I(l)}/>`;
-  const H = (s, l = {}) => `<polygon points="${s}" fill="${l.f || "none"}" stroke="${l.c || A}" stroke-width="${l.w === 0 ? 0 : l.w || 2}" stroke-linejoin="round"${I(l)}/>`;
-  const v = (s, l, r, d = {}) => `<text x="${m(s)}" y="${m(l)}" font-size="${d.s || 15}" fill="${d.c || A}" text-anchor="${d.a || "middle"}" font-weight="${d.b ? 700 : 400}"${d.i ? ' font-style="italic"' : ""} direction="ltr">${r}</text>`;
-  const O = (s, l, r, d, h = {}) => {
-    const $ = Math.atan2(d - l, r - s), E = h.h || 11, N = h.w || 2;
-    const G = r - Math.cos($) * E * 0.8, x = d - Math.sin($) * E * 0.8;
-    const q = [r - E * Math.cos($ - 0.4), d - E * Math.sin($ - 0.4)], z = [r - E * Math.cos($ + 0.4), d - E * Math.sin($ + 0.4)];
-    const F = h.c || A;
-    return `<line x1="${m(s)}" y1="${m(l)}" x2="${m(G)}" y2="${m(x)}" stroke="${F}" stroke-width="${N}" stroke-linecap="round"${I(h)}/><polygon points="${m(r)},${m(d)} ${m(q[0])},${m(q[1])} ${m(z[0])},${m(z[1])}" fill="${F}"/>`;
+  const P = "#1f2937", a = "#6b7280", g = "#f3f4f6";
+  const s = "#dbeafe", y = "#93c5fd", d = "#dcfce7", _ = "#86efac", i = "#fef9c3", C = "#fde047", Y = "#fce7f3", z = "#f9a8d4", V = "#fed7aa", U = "#dc2626", E = "#ede9fe";
+  const p = (l) => Math.round(l * 10) / 10;
+  const D = (l) => l && l.d ? ` stroke-dasharray="${l.d}"` : "";
+  const Z = (l, o, f, h, u = {}) => `<line x1="${p(l)}" y1="${p(o)}" x2="${p(f)}" y2="${p(h)}" stroke="${u.c || P}" stroke-width="${u.w || 2}" stroke-linecap="round"${D(u)}/>`;
+  const t0 = (l, o, f, h, u = {}) => `<rect x="${p(l)}" y="${p(o)}" width="${p(f)}" height="${p(h)}" rx="${u.r || 0}" fill="${u.f || "none"}" stroke="${u.c || P}" stroke-width="${u.w === 0 ? 0 : u.w || 2}"${D(u)}/>`;
+  const G = (l, o, f, h = {}) => `<circle cx="${p(l)}" cy="${p(o)}" r="${p(f)}" fill="${h.f || "none"}" stroke="${h.c || P}" stroke-width="${h.w === 0 ? 0 : h.w || 2}"${D(h)}/>`;
+  const a0 = (l, o, f, h, u = {}) => `<ellipse cx="${p(l)}" cy="${p(o)}" rx="${p(f)}" ry="${p(h)}" fill="${u.f || "none"}" stroke="${u.c || P}" stroke-width="${u.w === 0 ? 0 : u.w || 2}"${D(u)}${u.rot ? ` transform="rotate(${u.rot} ${p(l)} ${p(o)})"` : ""}/>`;
+  const X = (l, o = {}) => `<path d="${l}" fill="${o.f || "none"}" stroke="${o.c || P}" stroke-width="${o.w === 0 ? 0 : o.w || 2}" stroke-linejoin="round" stroke-linecap="round"${D(o)}/>`;
+  const x = (l, o = {}) => `<polygon points="${l}" fill="${o.f || "none"}" stroke="${o.c || P}" stroke-width="${o.w === 0 ? 0 : o.w || 2}" stroke-linejoin="round"${D(o)}/>`;
+  const N = (l, o, f, h = {}) => `<text x="${p(l)}" y="${p(o)}" font-size="${h.s || 15}" fill="${h.c || P}" text-anchor="${h.a || "middle"}" font-weight="${h.b ? 700 : 400}"${h.i ? ' font-style="italic"' : ""} direction="ltr">${f}</text>`;
+  const H = (l, o, f, h, u = {}) => {
+    const L = Math.atan2(h - o, f - l), k = u.h || 11, B = u.w || 2;
+    const Q = f - Math.cos(L) * k * 0.8, T = h - Math.sin(L) * k * 0.8;
+    const W = [f - k * Math.cos(L - 0.4), h - k * Math.sin(L - 0.4)], J = [f - k * Math.cos(L + 0.4), h - k * Math.sin(L + 0.4)];
+    const e0 = u.c || P;
+    return `<line x1="${p(l)}" y1="${p(o)}" x2="${p(Q)}" y2="${p(T)}" stroke="${e0}" stroke-width="${B}" stroke-linecap="round"${D(u)}/><polygon points="${p(f)},${p(h)} ${p(W[0])},${p(W[1])} ${p(J[0])},${p(J[1])}" fill="${e0}"/>`;
   };
-  const C = (s, l, r, d, h = {}) => O(s, l, r, d, h) + O(r, d, s, l, h);
-  const o = (s, l, r, d = {}) => {
-    const h = 6, $ = r / (h * 2 + 2);
-    let E = `M${s},${l} l${$},0`;
-    for (let N = 0; N < h; N++) E += ` l${$},${N % 2 ? 12 : -12} l${$},${N % 2 ? -12 : 12}`.replace(/l(\S+),(-?12)/, (G, x, q) => `l${x},${q}`);
-    return U(`M${s},${l} l${$},0 l${$},-12 l${$ * 2},24 l${$ * 2},-24 l${$ * 2},24 l${$ * 2},-24 l${$},12 l${$},0`.replace(/^M\S+ l\S+ l\S+ l\S+ l\S+/, (N) => N), d);
+  const M = (l, o, f, h, u = {}) => H(l, o, f, h, u) + H(f, h, l, o, u);
+  const b = (l, o, f, h = {}) => {
+    const u = 6, L = f / (u * 2 + 2);
+    let k = `M${l},${o} l${L},0`;
+    for (let B = 0; B < u; B++) k += ` l${L},${B % 2 ? 12 : -12} l${L},${B % 2 ? -12 : 12}`.replace(/l(\S+),(-?12)/, (Q, T, W) => `l${T},${W}`);
+    return X(`M${l},${o} l${L},0 l${L},-12 l${L * 2},24 l${L * 2},-24 l${L * 2},24 l${L * 2},-24 l${L},12 l${L},0`.replace(/^M\S+ l\S+ l\S+ l\S+ l\S+/, (B) => B), h);
   };
-  const c = (s, l, r, d, h, $ = {}) => {
-    const E = (z) => [s + r * Math.cos(z * Math.PI / 180), l - r * Math.sin(z * Math.PI / 180)];
-    const N = E(d), G = E(h);
-    const x = Math.abs(h - d) > 180 ? 1 : 0, q = h > d ? 0 : 1;
-    return U(`M${m(N[0])},${m(N[1])} A${r},${r} 0 ${x} ${q} ${m(G[0])},${m(G[1])}`, $);
+  const r = (l, o, f, h, u, L = {}) => {
+    const k = (J) => [l + f * Math.cos(J * Math.PI / 180), o - f * Math.sin(J * Math.PI / 180)];
+    const B = k(h), Q = k(u);
+    const T = Math.abs(u - h) > 180 ? 1 : 0, W = u > h ? 0 : 1;
+    return X(`M${p(B[0])},${p(B[1])} A${f},${f} 0 ${T} ${W} ${p(Q[0])},${p(Q[1])}`, L);
   };
-  const t = (s, l, r, d, h = {}) => `<text x="${m(s)}" y="${m(l)}" font-size="${h.s || 15}" fill="${h.c || A}" text-anchor="${h.a || "middle"}" direction="ltr">${r}<tspan font-size="${(h.s || 15) * 0.7}" dy="${(h.s || 15) * 0.3}">${d}</tspan></text>`;
-  const e = { L: D, R: V, C: _, E: K, P: U, POLY: H, T: v, ARROW: O, DARROW: C, ANGARC: c, sub: t, INK: A, GRAY: a, LIGHT: p, BLUE: b, BLUE2: P, GREEN: f, GREEN2: Q, YELLOW: n, YELLOW2: y, PINK: W, PINK2: Z, ORANGE: Y, RED: j, PURPLE: M, f1: m };
-  const i = [];
-  const w = (s) => {
-    i.push(s);
+  const t = (l, o, f, h, u = {}) => `<text x="${p(l)}" y="${p(o)}" font-size="${u.s || 15}" fill="${u.c || P}" text-anchor="${u.a || "middle"}" direction="ltr">${f}<tspan font-size="${(u.s || 15) * 0.7}" dy="${(u.s || 15) * 0.3}">${h}</tspan></text>`;
+  const n = { L: Z, R: t0, C: G, E: a0, P: X, POLY: x, T: N, ARROW: H, DARROW: M, ANGARC: r, sub: t, INK: P, GRAY: a, LIGHT: g, BLUE: s, BLUE2: y, GREEN: d, GREEN2: _, YELLOW: i, YELLOW2: C, PINK: Y, PINK2: z, ORANGE: V, RED: U, PURPLE: E, f1: p };
+  const w = [];
+  const $ = (l) => {
+    w.push(l);
   };
-  window.__diagrams = { H: e, add: w, LIB: i };
-  const g = {
+  window.__diagrams = { H: n, add: $, LIB: w };
+  const A = {
     physics: { ar: "\u0641\u064A\u0632\u064A\u0627\u0621", ku: "\u0641\u06CC\u0632\u06CC\u0627", en: "Physics", icon: "\u26A1" },
     chemistry: { ar: "\u0643\u064A\u0645\u064A\u0627\u0621", ku: "\u06A9\u06CC\u0645\u06CC\u0627", en: "Chemistry", icon: "\u{1F9EA}" },
     biology: { ar: "\u0623\u062D\u064A\u0627\u0621", ku: "\u0698\u06CC\u0627\u0646\u0632\u0627\u0646\u06CC", en: "Biology", icon: "\u{1F9EC}" },
     math: { ar: "\u0631\u064A\u0627\u0636\u064A\u0627\u062A", ku: "\u0628\u06CC\u0631\u06A9\u0627\u0631\u06CC", en: "Mathematics", icon: "\u{1F4D0}" }
   };
-  const L = {
+  const R = {
     ar: {
       btn: "\u{1F52C} \u0645\u0643\u062A\u0628\u0629 \u0627\u0644\u0631\u0633\u0648\u0645\u0627\u062A \u0627\u0644\u0639\u0644\u0645\u064A\u0629",
       iqBtn: "\uFF0B \u0631\u0633\u0645 \u0639\u0644\u0645\u064A",
@@ -20614,91 +20614,91 @@ ${u()}
       failed: "Could not insert the diagram."
     }
   };
-  const R = () => typeof currentLang === "string" && ["ar", "ku", "en"].includes(currentLang) ? currentLang : "ar";
-  const u = (s) => (L[R()] || L.ar)[s] || L.ar[s] || s;
-  const T = (s) => Array.isArray(s) ? s[{ ar: 0, ku: 1, en: 2 }[R()]] || s[0] : s;
-  function a0(s) {
-    const l = String(T(s.n));
-    const r = Math.max(20, l.length * 8 + 10);
-    const [d] = s.l, [h] = s.a;
-    const $ = d >= h;
-    const E = Math.abs(d - h) < 10 ? d - r / 2 : $ ? d : d - r;
-    return { name: l, w: r, x0: E };
+  const O = () => typeof currentLang === "string" && ["ar", "ku", "en"].includes(currentLang) ? currentLang : "ar";
+  const e = (l) => (R[O()] || R.ar)[l] || R.ar[l] || l;
+  const c = (l) => Array.isArray(l) ? l[{ ar: 0, ku: 1, en: 2 }[O()]] || l[0] : l;
+  function m(l) {
+    const o = String(c(l.n));
+    const f = Math.max(20, o.length * 8 + 10);
+    const [h] = l.l, [u] = l.a;
+    const L = h >= u;
+    const k = Math.abs(h - u) < 10 ? h - f / 2 : L ? h : h - f;
+    return { name: o, w: f, x0: k };
   }
-  function n0(s, l) {
-    let r = 0, d = 0, h = s.w, $ = s.h;
-    if (l !== "none") (s.parts || []).forEach((E) => {
-      const [N, G] = E.l;
-      if (l === "numbers") {
-        r = Math.min(r, N - 16);
-        h = Math.max(h, N + 16);
-        d = Math.min(d, G - 16);
-        $ = Math.max($, G + 16);
+  function v(l, o) {
+    let f = 0, h = 0, u = l.w, L = l.h;
+    if (o !== "none") (l.parts || []).forEach((k) => {
+      const [B, Q] = k.l;
+      if (o === "numbers") {
+        f = Math.min(f, B - 16);
+        u = Math.max(u, B + 16);
+        h = Math.min(h, Q - 16);
+        L = Math.max(L, Q + 16);
       } else {
-        const x = a0(E);
-        r = Math.min(r, x.x0 - 6);
-        h = Math.max(h, x.x0 + x.w + 6);
-        d = Math.min(d, G - 14);
-        $ = Math.max($, G + 14);
+        const T = m(k);
+        f = Math.min(f, T.x0 - 6);
+        u = Math.max(u, T.x0 + T.w + 6);
+        h = Math.min(h, Q - 14);
+        L = Math.max(L, Q + 14);
       }
     });
-    return { x: Math.floor(r), y: Math.floor(d), w: Math.ceil(h - r), h: Math.ceil($ - d) };
+    return { x: Math.floor(f), y: Math.floor(h), w: Math.ceil(u - f), h: Math.ceil(L - h) };
   }
-  function X(s, l, r) {
-    const d = n0(s, l);
-    let h = "";
-    if (l !== "none" && (s.parts || []).length) {
-      (s.parts || []).forEach((E) => {
-        const [N, G] = E.a, [x, q] = E.l;
-        h += `<line x1="${m(x)}" y1="${m(q)}" x2="${m(N)}" y2="${m(G)}" stroke="#374151" stroke-width="1.4"/><circle cx="${m(N)}" cy="${m(G)}" r="2.6" fill="#374151"/>`;
+  function j(l, o, f) {
+    const h = v(l, o);
+    let u = "";
+    if (o !== "none" && (l.parts || []).length) {
+      (l.parts || []).forEach((k) => {
+        const [B, Q] = k.a, [T, W] = k.l;
+        u += `<line x1="${p(T)}" y1="${p(W)}" x2="${p(B)}" y2="${p(Q)}" stroke="#374151" stroke-width="1.4"/><circle cx="${p(B)}" cy="${p(Q)}" r="2.6" fill="#374151"/>`;
       });
-      (s.parts || []).forEach((E, N) => {
-        const [G, x] = E.l;
-        if (l === "numbers") {
-          h += `<circle cx="${m(G)}" cy="${m(x)}" r="12" fill="#fff" stroke="#111827" stroke-width="1.8"/><text x="${m(G)}" y="${m(x + 5)}" font-size="14" font-weight="700" fill="#111827" text-anchor="middle" direction="ltr">${N + 1}</text>`;
+      (l.parts || []).forEach((k, B) => {
+        const [Q, T] = k.l;
+        if (o === "numbers") {
+          u += `<circle cx="${p(Q)}" cy="${p(T)}" r="12" fill="#fff" stroke="#111827" stroke-width="1.8"/><text x="${p(Q)}" y="${p(T + 5)}" font-size="14" font-weight="700" fill="#111827" text-anchor="middle" direction="ltr">${B + 1}</text>`;
         } else {
-          const q = a0(E);
-          h += `<rect x="${m(q.x0)}" y="${m(x - 11)}" width="${q.w}" height="22" rx="4" fill="#fff" stroke="#374151" stroke-width="1.2"/><text x="${m(q.x0 + q.w / 2)}" y="${m(x + 5)}" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle" direction="ltr">${q.name}</text>`;
+          const W = m(k);
+          u += `<rect x="${p(W.x0)}" y="${p(T - 11)}" width="${W.w}" height="22" rx="4" fill="#fff" stroke="#374151" stroke-width="1.2"/><text x="${p(W.x0 + W.w / 2)}" y="${p(T + 5)}" font-size="13.5" font-weight="700" fill="#111827" text-anchor="middle" direction="ltr">${W.name}</text>`;
         }
       });
     }
-    const $ = r ? "" : ` width="${d.w}" height="${d.h}"`;
-    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${d.x} ${d.y} ${d.w} ${d.h}"${$} font-family="Tahoma,'Segoe UI','Noto Naskh Arabic',Arial,sans-serif"><rect x="${d.x}" y="${d.y}" width="${d.w}" height="${d.h}" fill="#ffffff"/>${s.body(e)}${h}</svg>`;
+    const L = f ? "" : ` width="${h.w}" height="${h.h}"`;
+    return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="${h.x} ${h.y} ${h.w} ${h.h}"${L} font-family="Tahoma,'Segoe UI','Noto Naskh Arabic',Arial,sans-serif"><rect x="${h.x}" y="${h.y}" width="${h.w}" height="${h.h}" fill="#ffffff"/>${l.body(n)}${u}</svg>`;
   }
-  async function B(s, l, r) {
-    const d = n0(s, l);
-    const h = X(s, l, false);
-    const $ = new Image();
-    $.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(h);
-    await $.decode();
-    const E = document.createElement("canvas");
-    E.width = Math.round(d.w * r);
-    E.height = Math.round(d.h * r);
-    const N = E.getContext("2d");
-    N.fillStyle = "#fff";
-    N.fillRect(0, 0, E.width, E.height);
-    N.drawImage($, 0, 0, E.width, E.height);
-    return E.toDataURL("image/png");
+  async function F(l, o, f) {
+    const h = v(l, o);
+    const u = j(l, o, false);
+    const L = new Image();
+    L.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(u);
+    await L.decode();
+    const k = document.createElement("canvas");
+    k.width = Math.round(h.w * f);
+    k.height = Math.round(h.h * f);
+    const B = k.getContext("2d");
+    B.fillStyle = "#fff";
+    B.fillRect(0, 0, k.width, k.height);
+    B.drawImage(L, 0, 0, k.width, k.height);
+    return k.toDataURL("image/png");
   }
-  const S = (s) => document.getElementById(s);
-  const k = { cat: "physics", sel: null, mode: "none", width: 340, lines: false, q: "" };
-  let J = false;
-  function t0(s, l, r) {
-    const d = document.createElement(s);
-    if (l) d.className = l;
-    if (r != null) d.innerHTML = r;
-    return d;
+  const q = (l) => document.getElementById(l);
+  const S = { cat: "physics", sel: null, mode: "none", width: 340, lines: false, q: "" };
+  let K = false;
+  function i0(l, o, f) {
+    const h = document.createElement(l);
+    if (o) h.className = o;
+    if (f != null) h.innerHTML = f;
+    return h;
   }
-  function w0() {
-    if (J) return;
-    J = true;
-    const s = t0("div", "dl-overlay");
-    s.id = "dlOverlay";
-    s.hidden = true;
-    s.setAttribute("role", "dialog");
-    s.setAttribute("aria-modal", "true");
-    s.setAttribute("aria-labelledby", "dlTitle");
-    s.innerHTML = `
+  function d0() {
+    if (K) return;
+    K = true;
+    const l = i0("div", "dl-overlay");
+    l.id = "dlOverlay";
+    l.hidden = true;
+    l.setAttribute("role", "dialog");
+    l.setAttribute("aria-modal", "true");
+    l.setAttribute("aria-labelledby", "dlTitle");
+    l.innerHTML = `
       <div class="dl-shell">
         <header class="dl-top"><strong id="dlTitle"></strong><button type="button" class="dl-x" id="dlClose" aria-label="close">\u2715</button></header>
         <div class="dl-bar"><nav class="dl-tabs" id="dlTabs"></nav><input type="search" id="dlSearch" class="dl-search"></div>
@@ -20707,214 +20707,214 @@ ${u()}
           <aside class="dl-side" id="dlSide"></aside>
         </div>
       </div>`;
-    document.body.appendChild(s);
-    S("dlClose").addEventListener("click", i0);
-    s.addEventListener("click", (l) => {
-      if (l.target === s) i0();
+    document.body.appendChild(l);
+    q("dlClose").addEventListener("click", n0);
+    l.addEventListener("click", (o) => {
+      if (o.target === l) n0();
     });
-    document.addEventListener("keydown", (l) => {
-      if (l.key === "Escape" && !s.hidden) {
-        l.stopPropagation();
-        i0();
+    document.addEventListener("keydown", (o) => {
+      if (o.key === "Escape" && !l.hidden) {
+        o.stopPropagation();
+        n0();
       }
     }, true);
-    S("dlSearch").addEventListener("input", (l) => {
-      k.q = l.target.value.trim().toLowerCase();
-      s0();
+    q("dlSearch").addEventListener("input", (o) => {
+      S.q = o.target.value.trim().toLowerCase();
+      I();
     });
-    S("dlTabs").addEventListener("click", (l) => {
-      const r = l.target.closest("[data-cat]");
-      if (r) {
-        k.cat = r.dataset.cat;
-        k.sel = null;
-        c0();
+    q("dlTabs").addEventListener("click", (o) => {
+      const f = o.target.closest("[data-cat]");
+      if (f) {
+        S.cat = f.dataset.cat;
+        S.sel = null;
+        s0();
       }
     });
-    S("dlGrid").addEventListener("click", (l) => {
-      const r = l.target.closest("[data-id]");
-      if (r) {
-        k.sel = r.dataset.id;
-        s0();
+    q("dlGrid").addEventListener("click", (o) => {
+      const f = o.target.closest("[data-id]");
+      if (f) {
+        S.sel = f.dataset.id;
+        I();
         l0();
       }
     });
   }
-  function b0() {
-    S("dlTabs").innerHTML = Object.entries(g).map(([s, l]) => `<button type="button" class="dl-tab${k.cat === s ? " on" : ""}" data-cat="${s}"><span aria-hidden="true">${l.icon}</span> ${l[R()]}</button>`).join("");
+  function r0() {
+    q("dlTabs").innerHTML = Object.entries(A).map(([l, o]) => `<button type="button" class="dl-tab${S.cat === l ? " on" : ""}" data-cat="${l}"><span aria-hidden="true">${o.icon}</span> ${o[O()]}</button>`).join("");
   }
-  function s0() {
-    const s = S("dlGrid");
-    const l = i.filter((r) => r.cat === k.cat && (!k.q || [r.title[0], r.title[1], r.title[2]].join(" ").toLowerCase().includes(k.q)));
-    s.innerHTML = l.length ? l.map((r) => `<button type="button" class="dl-card${k.sel === r.id ? " on" : ""}" data-id="${r.id}"><div class="dl-thumb">${X(r, "none", true)}</div><span>${T(r.title)}</span></button>`).join("") : `<p class="dl-empty">${u("empty")}</p>`;
+  function I() {
+    const l = q("dlGrid");
+    const o = w.filter((f) => f.cat === S.cat && (!S.q || [f.title[0], f.title[1], f.title[2]].join(" ").toLowerCase().includes(S.q)));
+    l.innerHTML = o.length ? o.map((f) => `<button type="button" class="dl-card${S.sel === f.id ? " on" : ""}" data-id="${f.id}"><div class="dl-thumb">${j(f, "none", true)}</div><span>${c(f.title)}</span></button>`).join("") : `<p class="dl-empty">${e("empty")}</p>`;
   }
   function l0() {
-    const s = S("dlSide");
-    const l = i.find(($) => $.id === k.sel);
-    if (!l) {
-      s.innerHTML = `<p class="dl-pick">${u("pick")}</p>`;
+    const l = q("dlSide");
+    const o = w.find((L) => L.id === S.sel);
+    if (!o) {
+      l.innerHTML = `<p class="dl-pick">${e("pick")}</p>`;
       return;
     }
-    const r = (l.parts || []).length > 0;
-    if (!r) k.mode = "none";
-    const d = ["none", "numbers", "names"];
-    s.innerHTML = `
-      <div class="dl-preview" id="dlPreview">${X(l, k.mode, true)}</div>
-      <h3>${T(l.title)}</h3>
-      ${r ? `<div class="dl-field"><span>${u("labels")}</span><div class="dl-seg" role="group">${d.map(($) => `<button type="button" data-mode="${$}" class="${k.mode === $ ? "on" : ""}">${u($)}</button>`).join("")}</div><small>${u(k.mode === "numbers" ? "hintNumbers" : k.mode === "names" ? "hintNames" : "hintNone")}</small></div>` : ""}
-      ${k.mode === "numbers" ? `<label class="dl-check"><input type="checkbox" id="dlLines" ${k.lines ? "checked" : ""}><span>${u("addLines")}</span></label>` : ""}
-      <div class="dl-field"><span>${u("size")}: <output id="dlSizeOut">${k.width}</output>px</span><input type="range" id="dlSize" min="180" max="620" step="10" value="${k.width}"></div>
-      ${r ? `<details class="dl-parts"><summary>${u("parts")} (${l.parts.length})</summary><ol>${l.parts.map(($) => `<li>${T($.n)}</li>`).join("")}</ol></details>` : ""}
-      <button type="button" class="dl-insert" id="dlInsert">${u("insert")}</button>`;
-    s.querySelectorAll("[data-mode]").forEach(($) => $.addEventListener("click", () => {
-      k.mode = $.dataset.mode;
+    const f = (o.parts || []).length > 0;
+    if (!f) S.mode = "none";
+    const h = ["none", "numbers", "names"];
+    l.innerHTML = `
+      <div class="dl-preview" id="dlPreview">${j(o, S.mode, true)}</div>
+      <h3>${c(o.title)}</h3>
+      ${f ? `<div class="dl-field"><span>${e("labels")}</span><div class="dl-seg" role="group">${h.map((L) => `<button type="button" data-mode="${L}" class="${S.mode === L ? "on" : ""}">${e(L)}</button>`).join("")}</div><small>${e(S.mode === "numbers" ? "hintNumbers" : S.mode === "names" ? "hintNames" : "hintNone")}</small></div>` : ""}
+      ${S.mode === "numbers" ? `<label class="dl-check"><input type="checkbox" id="dlLines" ${S.lines ? "checked" : ""}><span>${e("addLines")}</span></label>` : ""}
+      <div class="dl-field"><span>${e("size")}: <output id="dlSizeOut">${S.width}</output>px</span><input type="range" id="dlSize" min="180" max="620" step="10" value="${S.width}"></div>
+      ${f ? `<details class="dl-parts"><summary>${e("parts")} (${o.parts.length})</summary><ol>${o.parts.map((L) => `<li>${c(L.n)}</li>`).join("")}</ol></details>` : ""}
+      <button type="button" class="dl-insert" id="dlInsert">${e("insert")}</button>`;
+    l.querySelectorAll("[data-mode]").forEach((L) => L.addEventListener("click", () => {
+      S.mode = L.dataset.mode;
       l0();
     }));
-    const h = S("dlLines");
-    if (h) h.addEventListener("change", () => {
-      k.lines = h.checked;
+    const u = q("dlLines");
+    if (u) u.addEventListener("change", () => {
+      S.lines = u.checked;
     });
-    S("dlSize").addEventListener("input", ($) => {
-      k.width = Number($.target.value);
-      S("dlSizeOut").textContent = k.width;
+    q("dlSize").addEventListener("input", (L) => {
+      S.width = Number(L.target.value);
+      q("dlSizeOut").textContent = S.width;
     });
-    S("dlInsert").addEventListener("click", h0);
+    q("dlInsert").addEventListener("click", h0);
   }
-  function c0() {
-    S("dlTitle").textContent = u("title");
-    S("dlSearch").placeholder = u("search");
-    S("dlClose").title = u("close");
-    b0();
-    s0();
+  function s0() {
+    q("dlTitle").textContent = e("title");
+    q("dlSearch").placeholder = e("search");
+    q("dlClose").title = e("close");
+    r0();
+    I();
     l0();
   }
-  function r0() {
-    w0();
-    S("dlOverlay").hidden = false;
+  function c0() {
+    d0();
+    q("dlOverlay").hidden = false;
     document.documentElement.classList.add("ie-lock");
-    c0();
+    s0();
   }
-  function i0() {
-    const s = S("dlOverlay");
-    if (s) s.hidden = true;
+  function n0() {
+    const l = q("dlOverlay");
+    if (l) l.hidden = true;
     document.documentElement.classList.remove("ie-lock");
   }
   async function h0() {
-    const s = S("dlInsert");
-    if (!s || s.disabled) return;
-    s.disabled = true;
-    const l = i.find((r) => r.id === k.sel);
-    if (!l) {
-      s.disabled = false;
+    const l = q("dlInsert");
+    if (!l || l.disabled) return;
+    l.disabled = true;
+    const o = w.find((f) => f.id === S.sel);
+    if (!o) {
+      l.disabled = false;
       return;
     }
     try {
-      const r = await B(l, k.mode, 3);
-      const d = document.createElement("img");
-      d.className = "question-img";
-      d.alt = T(l.title);
-      d.src = r;
-      d.setAttribute("data-diagram", l.id);
-      const h = Math.min(k.width, 700);
-      d.setAttribute("style", `max-width: 100%; max-height: none; height: auto; width: ${h}px; display: block; margin: 10px auto;`);
-      const $ = createEditorObjectToken(T(l.title), d.outerHTML);
-      const E = S("qBody");
-      const N = (S("qTypeSelect") || {}).value || "";
-      const G = ["essay", "define", "fill"].includes(N) ? ".generic-subquestion-input" : ["mcq", "tf"].includes(N) ? ".question-stem-input,.mcq-choice-input" : N === "matching" ? ".matching-left-input,.matching-right-input" : N === "table" ? ".table-title-input,.table-header-input,.table-cell-input" : "#qBody";
-      let x = null;
-      if (N !== "image") {
-        const e0 = typeof activeMathTarget !== "undefined" ? activeMathTarget : null;
-        x = e0 && e0.isConnected && e0.getClientRects().length > 0 && e0.matches(G) ? e0 : document.querySelector(G);
+      const f = await F(o, S.mode, 3);
+      const h = document.createElement("img");
+      h.className = "question-img";
+      h.alt = c(o.title);
+      h.src = f;
+      h.setAttribute("data-diagram", o.id);
+      const u = Math.min(S.width, 700);
+      h.setAttribute("style", `max-width: 100%; max-height: none; height: auto; width: ${u}px; display: block; margin: 10px auto;`);
+      const L = createEditorObjectToken(c(o.title), h.outerHTML);
+      const k = q("qBody");
+      const B = (q("qTypeSelect") || {}).value || "";
+      const Q = ["essay", "define", "fill"].includes(B) ? ".generic-subquestion-input" : ["mcq", "tf"].includes(B) ? ".question-stem-input,.mcq-choice-input" : B === "matching" ? ".matching-left-input,.matching-right-input" : B === "table" ? ".table-title-input,.table-header-input,.table-cell-input" : "#qBody";
+      let T = null;
+      if (B !== "image") {
+        const o0 = typeof activeMathTarget !== "undefined" ? activeMathTarget : null;
+        T = o0 && o0.isConnected && o0.getClientRects().length > 0 && o0.matches(Q) ? o0 : document.querySelector(Q);
       }
-      x = x || E;
-      const q = x.tagName === "TEXTAREA";
-      let z = q ? `
-${$}
-` : ` ${$} `;
-      if (k.mode === "numbers" && k.lines && (l.parts || []).length && q) {
-        z += `
-${u("nameLines")}
-` + l.parts.map((e0, $0) => `${$0 + 1}) ..........................`).join("\n") + "\n";
+      T = T || k;
+      const W = T.tagName === "TEXTAREA";
+      let J = W ? `
+${L}
+` : ` ${L} `;
+      if (S.mode === "numbers" && S.lines && (o.parts || []).length && W) {
+        J += `
+${e("nameLines")}
+` + o.parts.map((o0, p0) => `${p0 + 1}) ..........................`).join("\n") + "\n";
       }
-      const F = x.value || "";
-      const o0 = Math.max(0, Math.min(F.length, x.selectionStart ?? F.length));
-      const u0 = Math.max(o0, Math.min(F.length, x.selectionEnd ?? o0));
-      x.value = x === E ? F + z : F.slice(0, o0) + z + F.slice(u0);
-      x.dispatchEvent(new Event("input", { bubbles: true }));
-      if (typeof renderImageQuestionBuilderFromText === "function" && N === "image") renderImageQuestionBuilderFromText(E.value);
-      i0();
-      x.focus();
-    } catch (r) {
-      console.error(r);
-      alert(u("failed"));
+      const e0 = T.value || "";
+      const f0 = Math.max(0, Math.min(e0.length, T.selectionStart ?? e0.length));
+      const u0 = Math.max(f0, Math.min(e0.length, T.selectionEnd ?? f0));
+      T.value = T === k ? e0 + J : e0.slice(0, f0) + J + e0.slice(u0);
+      T.dispatchEvent(new Event("input", { bubbles: true }));
+      if (typeof renderImageQuestionBuilderFromText === "function" && B === "image") renderImageQuestionBuilderFromText(k.value);
+      n0();
+      T.focus();
+    } catch (f) {
+      console.error(f);
+      alert(e("failed"));
     } finally {
-      s.disabled = false;
+      l.disabled = false;
     }
   }
-  window.openDiagramLibrary = r0;
+  window.openDiagramLibrary = c0;
   function m0() {
-    const s = document.querySelector(".question-modal-tools") || S("shapeTools");
-    if (s && !S("btnDiagramLib")) {
-      const r = t0("button", "math-btn btn-shapes science-subject-button");
-      r.type = "button";
-      r.id = "btnDiagramLib";
-      r.addEventListener("click", r0);
-      s.appendChild(r);
+    const l = document.querySelector(".question-modal-tools") || q("shapeTools");
+    if (l && !q("btnDiagramLib")) {
+      const f = i0("button", "math-btn btn-shapes science-subject-button");
+      f.type = "button";
+      f.id = "btnDiagramLib";
+      f.addEventListener("click", c0);
+      l.appendChild(f);
     }
-    const l = document.querySelector("#imageQuestionBuilder .iq-bar");
-    if (l && !S("btnDiagramLib2")) {
-      const r = t0("button", "iq-diagram-btn");
-      r.type = "button";
-      r.id = "btnDiagramLib2";
-      r.addEventListener("click", r0);
-      l.insertBefore(r, l.children[1] || null);
+    const o = document.querySelector("#imageQuestionBuilder .iq-bar");
+    if (o && !q("btnDiagramLib2")) {
+      const f = i0("button", "iq-diagram-btn");
+      f.type = "button";
+      f.id = "btnDiagramLib2";
+      f.addEventListener("click", c0);
+      o.insertBefore(f, o.children[1] || null);
     }
-    d0();
+    w0();
   }
-  function d0() {
-    const s = S("btnDiagramLib");
-    if (s) s.textContent = u("btn");
-    const l = S("btnDiagramLib2");
-    if (l) l.textContent = u("iqBtn");
-    if (J && !S("dlOverlay").hidden) c0();
+  function w0() {
+    const l = q("btnDiagramLib");
+    if (l) l.textContent = e("btn");
+    const o = q("btnDiagramLib2");
+    if (o) o.textContent = e("iqBtn");
+    if (K && !q("dlOverlay").hidden) s0();
   }
-  const f0 = window.switchLanguage;
-  if (typeof f0 === "function") {
+  const b0 = window.switchLanguage;
+  if (typeof b0 === "function") {
     window.switchLanguage = function() {
-      const s = f0.apply(this, arguments);
+      const l = b0.apply(this, arguments);
       try {
-        d0();
-      } catch (l) {
+        w0();
+      } catch (o) {
       }
-      return s;
+      return l;
     };
   }
   window.__diagrams.init = m0;
-  window.__diagrams.renderSVG = X;
-  window.__diagrams.toPng = B;
+  window.__diagrams.renderSVG = j;
+  window.__diagrams.toPng = F;
 })();
 (function() {
   "use strict";
-  const A = window.__diagrams;
-  const { L: a, R: p, C: b, E: P, P: f, POLY: Q, T: n, ARROW: y, DARROW: W, ANGARC: Z, sub: Y, INK: j, GRAY: M, LIGHT: m, BLUE: I, BLUE2: D, GREEN: V, YELLOW: _, YELLOW2: K, PINK2: U, ORANGE: H, RED: v } = A.H;
-  const O = (t) => A.add({ cat: "physics", ...t });
-  const C = (t) => t * Math.PI / 180;
-  const o = (t, e, i, w) => {
-    const g = i * 0.14, L = i - 2 * g, R = L / 6;
-    let u = `M${t},${e} L${t + g},${e}`;
-    for (let T = 0; T < 6; T++) u += ` L${t + g + R * (T + 0.5)},${e + (T % 2 ? 11 : -11)}`;
-    u += ` L${t + g + L},${e} L${t + i},${e}`;
-    return f(u, w);
+  const P = window.__diagrams;
+  const { L: a, R: g, C: s, E: y, P: d, POLY: _, T: i, ARROW: C, DARROW: Y, ANGARC: z, sub: V, INK: U, GRAY: E, LIGHT: p, BLUE: D, BLUE2: Z, GREEN: t0, YELLOW: G, YELLOW2: a0, PINK2: X, ORANGE: x, RED: N } = P.H;
+  const H = (t) => P.add({ cat: "physics", ...t });
+  const M = (t) => t * Math.PI / 180;
+  const b = (t, n, w, $) => {
+    const A = w * 0.14, R = w - 2 * A, O = R / 6;
+    let e = `M${t},${n} L${t + A},${n}`;
+    for (let c = 0; c < 6; c++) e += ` L${t + A + O * (c + 0.5)},${n + (c % 2 ? 11 : -11)}`;
+    e += ` L${t + A + R},${n} L${t + w},${n}`;
+    return d(e, $);
   };
-  const c = (t, e) => (
+  const r = (t, n) => (
     /* بطارية رأسية مركزها (x,y) */
-    a(t - 17, e - 15, t + 17, e - 15, { w: 3 }) + a(t - 9, e - 5, t + 9, e - 5, { w: 5 }) + a(t - 17, e + 5, t + 17, e + 5, { w: 3 }) + a(t - 9, e + 15, t + 9, e + 15, { w: 5 }) + n(t + 32, e - 10, "+", { s: 16, b: 1 }) + n(t + 32, e + 22, "\u2212", { s: 18, b: 1 })
+    a(t - 17, n - 15, t + 17, n - 15, { w: 3 }) + a(t - 9, n - 5, t + 9, n - 5, { w: 5 }) + a(t - 17, n + 5, t + 17, n + 5, { w: 3 }) + a(t - 9, n + 15, t + 9, n + 15, { w: 5 }) + i(t + 32, n - 10, "+", { s: 16, b: 1 }) + i(t + 32, n + 22, "\u2212", { s: 18, b: 1 })
   );
-  O({
+  H({
     id: "phys-circuit",
     w: 420,
     h: 270,
     title: ["\u062F\u0627\u0626\u0631\u0629 \u0643\u0647\u0631\u0628\u0627\u0626\u064A\u0629 \u0628\u0633\u064A\u0637\u0629", "\u062E\u0648\u0644\u06AF\u06D5\u06A9\u0627 \u06A9\u0627\u0631\u06D5\u0628\u0627\u06CC\u06CC \u06CC\u0627 \u0633\u0627\u062F\u06D5", "Simple electric circuit"],
-    body: () => a(90, 55, 150, 55) + a(210, 55, 330, 55) + a(330, 55, 330, 108) + a(330, 152, 330, 215) + a(330, 215, 90, 215) + a(90, 215, 90, 150) + a(90, 55, 90, 110) + c(90, 130) + b(150, 55, 4.5, { f: j }) + b(210, 55, 4.5, { f: j }) + a(150, 55, 198, 28, { w: 2.6 }) + b(330, 130, 22, { f: _ }) + a(315, 115, 345, 145) + a(345, 115, 315, 145),
+    body: () => a(90, 55, 150, 55) + a(210, 55, 330, 55) + a(330, 55, 330, 108) + a(330, 152, 330, 215) + a(330, 215, 90, 215) + a(90, 215, 90, 150) + a(90, 55, 90, 110) + r(90, 130) + s(150, 55, 4.5, { f: U }) + s(210, 55, 4.5, { f: U }) + a(150, 55, 198, 28, { w: 2.6 }) + s(330, 130, 22, { f: G }) + a(315, 115, 345, 145) + a(345, 115, 315, 145),
     parts: [
       { a: [90, 130], l: [58, 130], n: ["\u0628\u0637\u0627\u0631\u064A\u0629", "\u0628\u06D5\u062A\u0631\u06CC", "Battery"] },
       { a: [178, 41], l: [178, 14], n: ["\u0645\u0641\u062A\u0627\u062D", "\u06A9\u0644\u06CC\u0644", "Switch"] },
@@ -20922,12 +20922,12 @@ ${u("nameLines")}
       { a: [210, 215], l: [210, 248], n: ["\u0623\u0633\u0644\u0627\u0643 \u062A\u0648\u0635\u064A\u0644", "\u062A\u06CE\u0644\u06CE\u0646 \u06AF\u0631\u06CE\u062F\u0627\u0646\u06CE", "Wires"] }
     ]
   });
-  O({
+  H({
     id: "phys-meters",
     w: 440,
     h: 290,
     title: ["\u062F\u0627\u0626\u0631\u0629 \u0645\u0639 \u0623\u0645\u064A\u062A\u0631 \u0648\u0641\u0648\u0644\u062A\u0645\u064A\u062A\u0631", "\u062E\u0648\u0644\u06AF\u06D5\u06A9 \u0628 \u0626\u0627\u0645\u067E\u06CE\u0631\u0645\u06D5\u062A\u0631 \u0648 \u06A4\u06C6\u06B5\u062A\u0645\u06D5\u062A\u0631", "Circuit with ammeter and voltmeter"],
-    body: () => a(90, 90, 170, 90) + o(170, 90, 80) + a(250, 90, 340, 90) + a(340, 90, 340, 230) + a(340, 230, 230, 230) + a(190, 230, 90, 230) + a(90, 230, 90, 170) + a(90, 90, 90, 130) + c(90, 150) + b(210, 230, 20, { f: "#fff" }) + n(210, 237, "A", { s: 20, b: 1 }) + a(170, 90, 170, 42) + a(170, 42, 192, 42) + b(210, 42, 18, { f: "#fff" }) + n(210, 49, "V", { s: 20, b: 1 }) + a(228, 42, 250, 42) + a(250, 42, 250, 90) + b(170, 90, 4, { f: j }) + b(250, 90, 4, { f: j }) + n(210, 124, "R", { s: 16, i: 1 }),
+    body: () => a(90, 90, 170, 90) + b(170, 90, 80) + a(250, 90, 340, 90) + a(340, 90, 340, 230) + a(340, 230, 230, 230) + a(190, 230, 90, 230) + a(90, 230, 90, 170) + a(90, 90, 90, 130) + r(90, 150) + s(210, 230, 20, { f: "#fff" }) + i(210, 237, "A", { s: 20, b: 1 }) + a(170, 90, 170, 42) + a(170, 42, 192, 42) + s(210, 42, 18, { f: "#fff" }) + i(210, 49, "V", { s: 20, b: 1 }) + a(228, 42, 250, 42) + a(250, 42, 250, 90) + s(170, 90, 4, { f: U }) + s(250, 90, 4, { f: U }) + i(210, 124, "R", { s: 16, i: 1 }),
     parts: [
       { a: [90, 150], l: [56, 150], n: ["\u0628\u0637\u0627\u0631\u064A\u0629", "\u0628\u06D5\u062A\u0631\u06CC", "Battery"] },
       { a: [190, 80], l: [150, 140], n: ["\u0645\u0642\u0627\u0648\u0645\u0629", "\u0628\u06D5\u0631\u06AF\u0631\u06CC", "Resistor"] },
@@ -20936,17 +20936,17 @@ ${u("nameLines")}
       { a: [340, 160], l: [372, 160], n: ["\u0633\u0644\u0643", "\u062A\u06CE\u0644", "Wire"] }
     ]
   });
-  O({
+  H({
     id: "phys-incline",
     w: 420,
     h: 290,
     title: ["\u0645\u0633\u062A\u0648\u0649 \u0645\u0627\u0626\u0644 \u0648\u0642\u0648\u0649", "\u0626\u0627\u0633\u062A\u06CE \u0644\u0627\u0631 \u0648 \u0647\u06CE\u0632", "Inclined plane and forces"],
     body: () => {
-      const t = [0.8816, -0.4723], e = [-0.4723, -0.8816], i = [60 + t[0] * 170, 230 + t[1] * 170];
-      const w = [i[0] - 30 * t[0], i[1] - 30 * t[1]], g = [i[0] + 30 * t[0], i[1] + 30 * t[1]];
-      const L = [g[0] + 36 * e[0], g[1] + 36 * e[1]], R = [w[0] + 36 * e[0], w[1] + 36 * e[1]];
-      const u = [i[0] + 18 * e[0], i[1] + 18 * e[1]];
-      return Q("60,230 340,230 340,80", { f: m }) + a(30, 230, 380, 230) + Q(`${w.map(A.H.f1)} ${g.map(A.H.f1)} ${L.map(A.H.f1)} ${R.map(A.H.f1)}`, { f: I }) + y(u[0], u[1], u[0], u[1] + 70, { c: v }) + n(u[0] + 16, u[1] + 84, "mg", { s: 15, i: 1, c: v }) + y(u[0], u[1], u[0] + 62 * e[0], u[1] + 62 * e[1], { c: "#1d4ed8" }) + n(u[0] + 62 * e[0] - 14, u[1] + 62 * e[1] - 4, "N", { s: 15, i: 1, c: "#1d4ed8" }) + y(u[0], u[1], u[0] + 56 * t[0], u[1] + 56 * t[1], { c: "#15803d" }) + n(u[0] + 56 * t[0] + 12, u[1] + 56 * t[1] - 6, "f", { s: 15, i: 1, c: "#15803d" }) + Z(60, 230, 46, 0, 28.1) + n(112, 222, "\u03B8", { s: 16, i: 1 });
+      const t = [0.8816, -0.4723], n = [-0.4723, -0.8816], w = [60 + t[0] * 170, 230 + t[1] * 170];
+      const $ = [w[0] - 30 * t[0], w[1] - 30 * t[1]], A = [w[0] + 30 * t[0], w[1] + 30 * t[1]];
+      const R = [A[0] + 36 * n[0], A[1] + 36 * n[1]], O = [$[0] + 36 * n[0], $[1] + 36 * n[1]];
+      const e = [w[0] + 18 * n[0], w[1] + 18 * n[1]];
+      return _("60,230 340,230 340,80", { f: p }) + a(30, 230, 380, 230) + _(`${$.map(P.H.f1)} ${A.map(P.H.f1)} ${R.map(P.H.f1)} ${O.map(P.H.f1)}`, { f: D }) + C(e[0], e[1], e[0], e[1] + 70, { c: N }) + i(e[0] + 16, e[1] + 84, "mg", { s: 15, i: 1, c: N }) + C(e[0], e[1], e[0] + 62 * n[0], e[1] + 62 * n[1], { c: "#1d4ed8" }) + i(e[0] + 62 * n[0] - 14, e[1] + 62 * n[1] - 4, "N", { s: 15, i: 1, c: "#1d4ed8" }) + C(e[0], e[1], e[0] + 56 * t[0], e[1] + 56 * t[1], { c: "#15803d" }) + i(e[0] + 56 * t[0] + 12, e[1] + 56 * t[1] - 6, "f", { s: 15, i: 1, c: "#15803d" }) + z(60, 230, 46, 0, 28.1) + i(112, 222, "\u03B8", { s: 16, i: 1 });
     },
     parts: [
       { a: [201, 195], l: [201, 262], n: ["\u0627\u0644\u0648\u0632\u0646", "\u06A9\u06CE\u0634", "Weight"] },
@@ -20955,16 +20955,16 @@ ${u("nameLines")}
       { a: [100, 226], l: [60, 262], n: ["\u0632\u0627\u0648\u064A\u0629 \u0627\u0644\u0645\u064A\u0644", "\u06AF\u06C6\u0634\u06D5\u06CC\u0627 \u0644\u0627\u0631\u06CC\u06CC\u06CE", "Angle"] }
     ]
   });
-  O({
+  H({
     id: "phys-pendulum",
     w: 400,
     h: 280,
     title: ["\u0627\u0644\u0628\u0646\u062F\u0648\u0644 \u0627\u0644\u0628\u0633\u064A\u0637", "\u0633\u06D5\u0639\u0627\u062A\u0627 \u0633\u0627\u062F\u06D5", "Simple pendulum"],
     body: () => {
-      const t = 200 + 190 * Math.sin(C(30)), e = 30 + 190 * Math.cos(C(30));
-      let i = "";
-      for (let w = 130; w <= 270; w += 14) i += a(w, 30, w + 8, 18, { w: 1.4, c: M });
-      return a(120, 30, 280, 30, { w: 3 }) + i + a(200, 30, 200, 245, { d: "6 5", c: M }) + Z(200, 30, 190, -120, -60, { d: "4 5", c: M, w: 1.5 }) + a(200, 30, t, e) + b(200, 30, 4.5, { f: j }) + b(t, e, 17, { f: D }) + Z(200, 30, 78, -90, -60) + n(224, 118, "\u03B8", { s: 16, i: 1 }) + n(t + 24, e + 6, "m", { s: 15, i: 1 }) + n(t - 34, e - 80, "L", { s: 15, i: 1 });
+      const t = 200 + 190 * Math.sin(M(30)), n = 30 + 190 * Math.cos(M(30));
+      let w = "";
+      for (let $ = 130; $ <= 270; $ += 14) w += a($, 30, $ + 8, 18, { w: 1.4, c: E });
+      return a(120, 30, 280, 30, { w: 3 }) + w + a(200, 30, 200, 245, { d: "6 5", c: E }) + z(200, 30, 190, -120, -60, { d: "4 5", c: E, w: 1.5 }) + a(200, 30, t, n) + s(200, 30, 4.5, { f: U }) + s(t, n, 17, { f: Z }) + z(200, 30, 78, -90, -60) + i(224, 118, "\u03B8", { s: 16, i: 1 }) + i(t + 24, n + 6, "m", { s: 15, i: 1 }) + i(t - 34, n - 80, "L", { s: 15, i: 1 });
     },
     parts: [
       { a: [200, 30], l: [128, 60], n: ["\u0646\u0642\u0637\u0629 \u0627\u0644\u062A\u0639\u0644\u064A\u0642", "\u062E\u0627\u0644\u0627 \u0647\u06D5\u0644\u0627\u0648\u06CC\u0633\u062A\u0646\u06CE", "Pivot"] },
@@ -20973,19 +20973,19 @@ ${u("nameLines")}
       { a: [200, 200], l: [150, 252], n: ["\u0648\u0636\u0639 \u0627\u0644\u0627\u062A\u0632\u0627\u0646", "\u062F\u0627\u0646\u0627 \u0647\u0627\u0648\u0633\u06D5\u0646\u06AF\u06CC\u06CE", "Equilibrium"] }
     ]
   });
-  O({
+  H({
     id: "phys-spring",
     w: 440,
     h: 250,
     title: ["\u0646\u0627\u0628\u0636 \u0648\u0643\u062A\u0644\u0629", "\u0633\u067E\u0631\u06CC\u0646\u06AF \u0648 \u06A9\u06CE\u0634", "Spring and mass"],
     body: () => {
       let t = "";
-      for (let w = 70; w <= 180; w += 14) t += a(40, w + 10, 26, w, { w: 1.4, c: M });
-      let e = "M40,125 L62,125";
-      const i = [107, 143];
-      for (let w = 0, g = 74; g <= 214; g += 18, w++) e += ` L${g},${i[w % 2]}`;
-      e += " L228,125 L246,125";
-      return a(40, 60, 40, 190, { w: 4 }) + t + f(e) + p(246, 92, 74, 66, { f: I }) + n(283, 132, "m", { s: 20, i: 1 }) + a(20, 158, 420, 158, { w: 3 }) + a(206, 62, 206, 92, { d: "5 4", c: M }) + W(206, 74, 246, 74, { h: 8 }) + n(226, 62, "x", { s: 15, i: 1 }) + y(320, 125, 390, 125, { c: v }) + n(392, 120, "F", { s: 16, i: 1, c: v });
+      for (let $ = 70; $ <= 180; $ += 14) t += a(40, $ + 10, 26, $, { w: 1.4, c: E });
+      let n = "M40,125 L62,125";
+      const w = [107, 143];
+      for (let $ = 0, A = 74; A <= 214; A += 18, $++) n += ` L${A},${w[$ % 2]}`;
+      n += " L228,125 L246,125";
+      return a(40, 60, 40, 190, { w: 4 }) + t + d(n) + g(246, 92, 74, 66, { f: D }) + i(283, 132, "m", { s: 20, i: 1 }) + a(20, 158, 420, 158, { w: 3 }) + a(206, 62, 206, 92, { d: "5 4", c: E }) + Y(206, 74, 246, 74, { h: 8 }) + i(226, 62, "x", { s: 15, i: 1 }) + C(320, 125, 390, 125, { c: N }) + i(392, 120, "F", { s: 16, i: 1, c: N });
     },
     parts: [
       { a: [40, 100], l: [70, 36], n: ["\u062C\u062F\u0627\u0631", "\u062F\u06CC\u0648\u0627\u0631", "Wall"] },
@@ -20994,12 +20994,12 @@ ${u("nameLines")}
       { a: [360, 158], l: [360, 205], n: ["\u0633\u0637\u062D \u0623\u0645\u0644\u0633", "\u0695\u0648\u0648\u0628\u06D5\u0631\u06CE \u0646\u06D5\u0631\u0645", "Smooth surface"] }
     ]
   });
-  O({
+  H({
     id: "phys-lever",
     w: 440,
     h: 260,
     title: ["\u0627\u0644\u0631\u0627\u0641\u0639\u0629", "\u0695\u0627\u0641\u0639\u06D5", "Lever"],
-    body: () => p(40, 140, 360, 12, { f: H }) + Q("190,205 230,205 210,152", { f: m }) + a(150, 205, 270, 205, { w: 3 }) + p(64, 96, 44, 44, { f: I }) + n(86, 125, "W", { s: 19, b: 1 }) + y(365, 62, 365, 138, { c: v }) + n(381, 78, "F", { s: 17, i: 1, c: v }) + a(86, 160, 86, 232, { d: "4 4", c: M, w: 1.4 }) + a(365, 160, 365, 232, { d: "4 4", c: M, w: 1.4 }) + a(210, 214, 210, 232, { d: "4 4", c: M, w: 1.4 }) + W(86, 226, 210, 226, { h: 8 }) + n(148, 218, "d\u2081", { s: 14, i: 1 }) + W(210, 226, 365, 226, { h: 8 }) + n(288, 218, "d\u2082", { s: 14, i: 1 }),
+    body: () => g(40, 140, 360, 12, { f: x }) + _("190,205 230,205 210,152", { f: p }) + a(150, 205, 270, 205, { w: 3 }) + g(64, 96, 44, 44, { f: D }) + i(86, 125, "W", { s: 19, b: 1 }) + C(365, 62, 365, 138, { c: N }) + i(381, 78, "F", { s: 17, i: 1, c: N }) + a(86, 160, 86, 232, { d: "4 4", c: E, w: 1.4 }) + a(365, 160, 365, 232, { d: "4 4", c: E, w: 1.4 }) + a(210, 214, 210, 232, { d: "4 4", c: E, w: 1.4 }) + Y(86, 226, 210, 226, { h: 8 }) + i(148, 218, "d\u2081", { s: 14, i: 1 }) + Y(210, 226, 365, 226, { h: 8 }) + i(288, 218, "d\u2082", { s: 14, i: 1 }),
     parts: [
       { a: [210, 180], l: [150, 186], n: ["\u0646\u0642\u0637\u0629 \u0627\u0644\u0627\u0631\u062A\u0643\u0627\u0632", "\u062E\u0627\u0644\u0627 \u0647\u06D5\u0644\u06AF\u0631\u062A\u0646\u06CE", "Fulcrum"] },
       { a: [86, 118], l: [56, 66], n: ["\u0627\u0644\u062D\u0645\u0644", "\u0628\u0627\u0631", "Load"] },
@@ -21007,12 +21007,12 @@ ${u("nameLines")}
       { a: [270, 146], l: [300, 190], n: ["\u0630\u0631\u0627\u0639", "\u0642\u06C6\u06B5", "Beam"] }
     ]
   });
-  O({
+  H({
     id: "phys-lens",
     w: 460,
     h: 270,
     title: ["\u0639\u062F\u0633\u0629 \u0645\u062D\u062F\u0628\u0629 \u0648\u062A\u0643\u0648\u0651\u0646 \u0627\u0644\u0635\u0648\u0631\u0629", "\u0644\u06CE\u0646\u0632\u0627 \u067E\u06D5\u0631\u06D5\u062F\u0627\u0631 \u0648 \u062F\u0631\u0648\u0633\u062A\u0628\u0648\u0648\u0646\u0627 \u0648\u06CE\u0646\u06D5\u06CC", "Convex lens and image"],
-    body: () => a(20, 130, 440, 130) + f("M230,40 Q268,130 230,220 Q192,130 230,40", { f: "#bfdbfe", w: 2.4 }) + a(230, 36, 230, 224, { w: 1.4, c: M, d: "3 3" }) + [60, 150, 310, 400].map((t) => a(t, 124, t, 136, { w: 2 })).join("") + n(60, 152, "2F", { s: 13, i: 1 }) + n(150, 152, "F", { s: 13, i: 1 }) + n(310, 152, "F", { s: 13, i: 1 }) + n(400, 152, "2F", { s: 13, i: 1 }) + y(60, 130, 60, 76, { c: "#15803d", w: 3 }) + y(400, 130, 400, 184, { c: "#b91c1c", w: 3 }) + a(60, 76, 230, 76, { c: "#d97706", w: 1.8 }) + a(230, 76, 400, 184, { c: "#d97706", w: 1.8 }) + a(60, 76, 400, 184, { c: "#7c3aed", w: 1.8 }) + a(60, 76, 230, 184, { c: "#0891b2", w: 1.8 }) + a(230, 184, 400, 184, { c: "#0891b2", w: 1.8 }),
+    body: () => a(20, 130, 440, 130) + d("M230,40 Q268,130 230,220 Q192,130 230,40", { f: "#bfdbfe", w: 2.4 }) + a(230, 36, 230, 224, { w: 1.4, c: E, d: "3 3" }) + [60, 150, 310, 400].map((t) => a(t, 124, t, 136, { w: 2 })).join("") + i(60, 152, "2F", { s: 13, i: 1 }) + i(150, 152, "F", { s: 13, i: 1 }) + i(310, 152, "F", { s: 13, i: 1 }) + i(400, 152, "2F", { s: 13, i: 1 }) + C(60, 130, 60, 76, { c: "#15803d", w: 3 }) + C(400, 130, 400, 184, { c: "#b91c1c", w: 3 }) + a(60, 76, 230, 76, { c: "#d97706", w: 1.8 }) + a(230, 76, 400, 184, { c: "#d97706", w: 1.8 }) + a(60, 76, 400, 184, { c: "#7c3aed", w: 1.8 }) + a(60, 76, 230, 184, { c: "#0891b2", w: 1.8 }) + a(230, 184, 400, 184, { c: "#0891b2", w: 1.8 }),
     parts: [
       { a: [230, 60], l: [230, 16], n: ["\u0639\u062F\u0633\u0629 \u0645\u062D\u062F\u0628\u0629", "\u0644\u06CE\u0646\u0632\u0627 \u067E\u06D5\u0631\u06D5\u062F\u0627\u0631", "Convex lens"] },
       { a: [30, 130], l: [30, 92], n: ["\u0627\u0644\u0645\u062D\u0648\u0631 \u0627\u0644\u0628\u0635\u0631\u064A", "\u062A\u06D5\u0648\u06D5\u0631\u06CE \u0628\u06CC\u0646\u0627\u06CC\u06CC", "Optical axis"] },
@@ -21021,15 +21021,15 @@ ${u("nameLines")}
       { a: [310, 130], l: [310, 250], n: ["\u0627\u0644\u0628\u0624\u0631\u0629", "\u062E\u0627\u0644\u0627 \u0626\u0627\u06AF\u0631\u06CC", "Focus"] }
     ]
   });
-  O({
+  H({
     id: "phys-wave",
     w: 460,
     h: 250,
     title: ["\u0645\u0648\u062C\u0629 \u0645\u0633\u062A\u0639\u0631\u0636\u0629", "\u0634\u06D5\u067E\u06C6\u0644\u0627 \u0628\u06D5\u0631\u067E\u0627\u0646\u06CC", "Transverse wave"],
     body: () => {
       let t = "";
-      for (let e = 40; e <= 400; e += 4) t += `${e === 40 ? "M" : "L"}${e},${A.H.f1(125 - 60 * Math.sin(2 * Math.PI * (e - 40) / 160))} `;
-      return a(30, 125, 430, 125, { w: 1.4, c: M, d: "6 4" }) + f(t, { w: 3, c: "#1d4ed8" }) + a(80, 30, 80, 66, { d: "4 4", c: M, w: 1.3 }) + a(240, 30, 240, 66, { d: "4 4", c: M, w: 1.3 }) + W(80, 36, 240, 36, { h: 9 }) + n(160, 26, "\u03BB", { s: 17, i: 1 }) + y(80, 125, 80, 69, { c: v, w: 2.4 }) + n(66, 98, "A", { s: 16, i: 1, c: v });
+      for (let n = 40; n <= 400; n += 4) t += `${n === 40 ? "M" : "L"}${n},${P.H.f1(125 - 60 * Math.sin(2 * Math.PI * (n - 40) / 160))} `;
+      return a(30, 125, 430, 125, { w: 1.4, c: E, d: "6 4" }) + d(t, { w: 3, c: "#1d4ed8" }) + a(80, 30, 80, 66, { d: "4 4", c: E, w: 1.3 }) + a(240, 30, 240, 66, { d: "4 4", c: E, w: 1.3 }) + Y(80, 36, 240, 36, { h: 9 }) + i(160, 26, "\u03BB", { s: 17, i: 1 }) + C(80, 125, 80, 69, { c: N, w: 2.4 }) + i(66, 98, "A", { s: 16, i: 1, c: N });
     },
     parts: [
       { a: [80, 65], l: [40, 56], n: ["\u0642\u0645\u0629", "\u0644\u0648\u062A\u06A9\u06D5", "Crest"] },
@@ -21039,19 +21039,19 @@ ${u("nameLines")}
       { a: [160, 36], l: [250, 12], n: ["\u0627\u0644\u0637\u0648\u0644 \u0627\u0644\u0645\u0648\u062C\u064A", "\u062F\u0631\u06CE\u0698\u06CC\u0627 \u0634\u06D5\u067E\u06C6\u0644\u06CE", "Wavelength"] }
     ]
   });
-  O({
+  H({
     id: "phys-magnet",
     w: 460,
     h: 270,
     title: ["\u0627\u0644\u0645\u062C\u0627\u0644 \u0627\u0644\u0645\u063A\u0646\u0627\u0637\u064A\u0633\u064A \u0644\u0642\u0636\u064A\u0628", "\u0645\u06D5\u06CC\u062F\u0627\u0646\u0627 \u0645\u0648\u06AF\u0646\u0627\u062A\u06CC\u0633\u06CC \u06CC\u0627 \u0645\u06CC\u0644\u06CE", "Magnetic field of a bar magnet"],
     body: () => {
       let t = "";
-      for (let e = 1; e <= 3; e++) {
-        const i = 34 * e;
-        t += f(`M176,125 C${176 - i - 10},${125 - 36 * e - 14} ${284 + i + 10},${125 - 36 * e - 14} 284,125`, { w: 1.7, c: "#2563eb" }) + f(`M176,145 C${176 - i - 10},${145 + 36 * e + 14} ${284 + i + 10},${145 + 36 * e + 14} 284,145`, { w: 1.7, c: "#2563eb" });
-        t += y(230 - 3, 125 - 36 * e * 0.75 - 10.5, 230 + 5, 125 - 36 * e * 0.75 - 10.5, { c: "#2563eb", h: 9, w: 1.6 }) + y(230 - 3, 145 + 36 * e * 0.75 + 10.5, 230 + 5, 145 + 36 * e * 0.75 + 10.5, { c: "#2563eb", h: 9, w: 1.6 });
+      for (let n = 1; n <= 3; n++) {
+        const w = 34 * n;
+        t += d(`M176,125 C${176 - w - 10},${125 - 36 * n - 14} ${284 + w + 10},${125 - 36 * n - 14} 284,125`, { w: 1.7, c: "#2563eb" }) + d(`M176,145 C${176 - w - 10},${145 + 36 * n + 14} ${284 + w + 10},${145 + 36 * n + 14} 284,145`, { w: 1.7, c: "#2563eb" });
+        t += C(230 - 3, 125 - 36 * n * 0.75 - 10.5, 230 + 5, 125 - 36 * n * 0.75 - 10.5, { c: "#2563eb", h: 9, w: 1.6 }) + C(230 - 3, 145 + 36 * n * 0.75 + 10.5, 230 + 5, 145 + 36 * n * 0.75 + 10.5, { c: "#2563eb", h: 9, w: 1.6 });
       }
-      return t + p(176, 114, 54, 42, { f: "#fecaca" }) + p(230, 114, 54, 42, { f: D }) + n(203, 143, "N", { s: 22, b: 1 }) + n(257, 143, "S", { s: 22, b: 1 }) + a(176, 135, 70, 135, { w: 1.7, c: "#2563eb" }) + y(110, 135, 100, 135, { c: "#2563eb", h: 9, w: 1.6 }) + a(284, 135, 390, 135, { w: 1.7, c: "#2563eb" }) + y(340, 135, 330, 135, { c: "#2563eb", h: 9, w: 1.6 });
+      return t + g(176, 114, 54, 42, { f: "#fecaca" }) + g(230, 114, 54, 42, { f: Z }) + i(203, 143, "N", { s: 22, b: 1 }) + i(257, 143, "S", { s: 22, b: 1 }) + a(176, 135, 70, 135, { w: 1.7, c: "#2563eb" }) + C(110, 135, 100, 135, { c: "#2563eb", h: 9, w: 1.6 }) + a(284, 135, 390, 135, { w: 1.7, c: "#2563eb" }) + C(340, 135, 330, 135, { c: "#2563eb", h: 9, w: 1.6 });
     },
     parts: [
       { a: [203, 120], l: [203, 28], n: ["\u0627\u0644\u0642\u0637\u0628 \u0627\u0644\u0634\u0645\u0627\u0644\u064A", "\u067E\u06C6\u0644\u0627 \u0628\u0627\u06A9\u0648\u0648\u0631", "North pole"] },
@@ -21059,12 +21059,12 @@ ${u("nameLines")}
       { a: [120, 60], l: [60, 26], n: ["\u062E\u0637\u0648\u0637 \u0627\u0644\u0645\u062C\u0627\u0644", "\u0647\u06CE\u0644\u06CE\u0646 \u0645\u06D5\u06CC\u062F\u0627\u0646\u06CE", "Field lines"] }
     ]
   });
-  O({
+  H({
     id: "phys-reflect",
     w: 420,
     h: 300,
     title: ["\u0627\u0646\u0639\u0643\u0627\u0633 \u0627\u0644\u0636\u0648\u0621 \u0648\u0627\u0646\u0643\u0633\u0627\u0631\u0647", "\u06A4\u06D5\u06AF\u06D5\u0695\u0627\u0646 \u0648 \u0634\u06A9\u0627\u0646\u062F\u0646\u0627 \u0695\u0648\u0648\u0646\u0627\u0647\u06CC\u06CE", "Reflection and refraction"],
-    body: () => p(10, 150, 400, 140, { f: I, w: 0 }) + a(10, 150, 410, 150, { w: 3 }) + a(200, 40, 200, 270, { d: "6 5", c: M, w: 1.6 }) + y(90, 50, 196, 146, { c: "#d97706", w: 2.4 }) + y(200, 150, 312, 50, { c: "#d97706", w: 2.4 }) + y(200, 150, 266, 264, { c: "#dc2626", w: 2.4 }) + Z(200, 150, 46, 90, 137.7) + n(160, 108, "\u03B8\u2081", { s: 15, i: 1 }) + Z(200, 150, 58, 42.3, 90) + n(238, 100, "\u03B8\u2081", { s: 15, i: 1 }) + Z(200, 150, 52, -90, -60) + n(228, 206, "\u03B8\u2082", { s: 15, i: 1 }),
+    body: () => g(10, 150, 400, 140, { f: D, w: 0 }) + a(10, 150, 410, 150, { w: 3 }) + a(200, 40, 200, 270, { d: "6 5", c: E, w: 1.6 }) + C(90, 50, 196, 146, { c: "#d97706", w: 2.4 }) + C(200, 150, 312, 50, { c: "#d97706", w: 2.4 }) + C(200, 150, 266, 264, { c: "#dc2626", w: 2.4 }) + z(200, 150, 46, 90, 137.7) + i(160, 108, "\u03B8\u2081", { s: 15, i: 1 }) + z(200, 150, 58, 42.3, 90) + i(238, 100, "\u03B8\u2081", { s: 15, i: 1 }) + z(200, 150, 52, -90, -60) + i(228, 206, "\u03B8\u2082", { s: 15, i: 1 }),
     parts: [
       { a: [145, 100], l: [60, 82], n: ["\u0634\u0639\u0627\u0639 \u0633\u0627\u0642\u0637", "\u062A\u06CC\u0631\u0698\u0627 \u06A9\u06D5\u0641\u062A\u06CC", "Incident ray"] },
       { a: [258, 100], l: [340, 82], n: ["\u0634\u0639\u0627\u0639 \u0645\u0646\u0639\u0643\u0633", "\u062A\u06CC\u0631\u0698\u0627 \u06A4\u06D5\u06AF\u06D5\u0695\u06CC\u0627\u06CC", "Reflected ray"] },
@@ -21073,12 +21073,12 @@ ${u("nameLines")}
       { a: [60, 150], l: [34, 118], n: ["\u0627\u0644\u0633\u0637\u062D \u0627\u0644\u0641\u0627\u0635\u0644", "\u0695\u0648\u0648\u0628\u06D5\u0631\u06CE \u062C\u0648\u062F\u0627\u06A9\u06D5\u0631", "Boundary"] }
     ]
   });
-  O({
+  H({
     id: "phys-projectile",
     w: 480,
     h: 290,
     title: ["\u062D\u0631\u0643\u0629 \u0627\u0644\u0645\u0642\u0630\u0648\u0641", "\u062C\u0648\u06B5\u0627 \u067E\u06CE\u06A4\u06D5\u062F\u0627\u0646\u06CE", "Projectile motion"],
-    body: () => a(20, 232, 460, 232, { w: 3 }) + f("M50,232 Q230,-26 410,232", { d: "7 5", c: "#2563eb", w: 2.2 }) + y(50, 232, 90, 176, { c: v, w: 2.6 }) + Z(50, 232, 44, 0, 55) + n(100, 222, "\u03B8", { s: 16, i: 1 }) + n(96, 172, "v\u2080", { s: 16, i: 1, c: v }) + y(230, 100, 300, 100, { c: "#15803d", w: 2.2 }) + Y(310, 104, "v", "x", { s: 16, c: "#15803d" }) + a(230, 104, 230, 232, { d: "4 4", c: M, w: 1.4 }) + W(246, 100, 246, 230, { h: 8, w: 1.6 }) + n(262, 170, "H", { s: 16, i: 1 }) + W(50, 258, 410, 258, { h: 9, w: 1.6 }) + n(230, 276, "R", { s: 16, i: 1 }),
+    body: () => a(20, 232, 460, 232, { w: 3 }) + d("M50,232 Q230,-26 410,232", { d: "7 5", c: "#2563eb", w: 2.2 }) + C(50, 232, 90, 176, { c: N, w: 2.6 }) + z(50, 232, 44, 0, 55) + i(100, 222, "\u03B8", { s: 16, i: 1 }) + i(96, 172, "v\u2080", { s: 16, i: 1, c: N }) + C(230, 100, 300, 100, { c: "#15803d", w: 2.2 }) + V(310, 104, "v", "x", { s: 16, c: "#15803d" }) + a(230, 104, 230, 232, { d: "4 4", c: E, w: 1.4 }) + Y(246, 100, 246, 230, { h: 8, w: 1.6 }) + i(262, 170, "H", { s: 16, i: 1 }) + Y(50, 258, 410, 258, { h: 9, w: 1.6 }) + i(230, 276, "R", { s: 16, i: 1 }),
     parts: [
       { a: [140, 112], l: [86, 50], n: ["\u0627\u0644\u0645\u0633\u0627\u0631", "\u0695\u06CE\u0695\u06D5\u0648", "Path"] },
       { a: [74, 202], l: [150, 190], n: ["\u0627\u0644\u0633\u0631\u0639\u0629 \u0627\u0644\u0627\u0628\u062A\u062F\u0627\u0626\u064A\u0629", "\u062E\u06CE\u0631\u0627\u06CC\u06CC\u0627 \u062F\u06D5\u0633\u062A\u067E\u06CE\u06A9\u06CE", "Initial velocity"] },
@@ -21089,22 +21089,22 @@ ${u("nameLines")}
 })();
 (function() {
   "use strict";
-  const A = window.__diagrams;
-  const { L: a, R: p, C: b, E: P, P: f, POLY: Q, T: n, ARROW: y, DARROW: W, ANGARC: Z, sub: Y, INK: j, GRAY: M, LIGHT: m, BLUE: I, BLUE2: D, GREEN: V, YELLOW: _, PINK2: K, ORANGE: U, RED: H } = A.H;
-  const v = (o) => A.add({ cat: "chemistry", ...o });
-  const O = (o) => o * Math.PI / 180;
-  const C = "#9ca3af";
-  v({
+  const P = window.__diagrams;
+  const { L: a, R: g, C: s, E: y, P: d, POLY: _, T: i, ARROW: C, DARROW: Y, ANGARC: z, sub: V, INK: U, GRAY: E, LIGHT: p, BLUE: D, BLUE2: Z, GREEN: t0, YELLOW: G, PINK2: a0, ORANGE: X, RED: x } = P.H;
+  const N = (b) => P.add({ cat: "chemistry", ...b });
+  const H = (b) => b * Math.PI / 180;
+  const M = "#9ca3af";
+  N({
     id: "chem-glass",
     w: 500,
     h: 270,
     title: ["\u0623\u062F\u0648\u0627\u062A \u0632\u062C\u0627\u062C\u064A\u0629 \u0641\u064A \u0627\u0644\u0645\u062E\u062A\u0628\u0631", "\u0626\u0627\u0645\u06CC\u0631\u06CE\u0646 \u0634\u0648\u0648\u0634\u06D5\u06CC\u06CC \u06CC\u06CE\u0646 \u062A\u0627\u0642\u06CC\u06AF\u06D5\u0647\u06CE", "Laboratory glassware"],
     body: () => {
-      let o = "";
-      for (let t = 60, e = 0; t <= 200; t += 14, e++) o += a(410, t, e % 3 === 0 ? 432 : 424, t, { w: 1.3, c: M });
-      let c = "";
-      for (let t = 90; t <= 190; t += 30) c += a(94, t, 114, t, { w: 1.3, c: M });
-      return f("M51,130 L114,130 L114,215 Q114,224 105,224 L56,224 Q51,224 51,215 Z", { f: I, w: 0 }) + f("M45,60 L45,215 Q45,225 55,225 L105,225 Q115,225 115,215 L115,60", { w: 2.4 }) + a(40, 60, 120, 60, { w: 2.4 }) + c + f("M171,165 L249,165 L268,205 Q272,225 250,225 L170,225 Q148,225 152,205 Z", { f: V, w: 0 }) + f("M195,55 L195,115 L152,205 Q148,225 170,225 L250,225 Q272,225 268,205 L225,115 L225,55", { w: 2.4 }) + a(189, 55, 231, 55, { w: 3 }) + f("M301,120 L339,120 L339,190 A19,19 0 0 1 301,190 Z", { f: _, w: 0 }) + f("M300,55 L300,190 A20,20 0 0 0 340,190 L340,55", { w: 2.4 }) + a(294, 55, 346, 55, { w: 3 }) + p(411, 120, 38, 95, { f: I, w: 0 }) + f("M410,40 L410,215 M450,40 L450,215", { w: 2.4 }) + a(404, 40, 456, 40, { w: 3 }) + p(398, 215, 64, 12, { f: m, r: 4 }) + o;
+      let b = "";
+      for (let t = 60, n = 0; t <= 200; t += 14, n++) b += a(410, t, n % 3 === 0 ? 432 : 424, t, { w: 1.3, c: E });
+      let r = "";
+      for (let t = 90; t <= 190; t += 30) r += a(94, t, 114, t, { w: 1.3, c: E });
+      return d("M51,130 L114,130 L114,215 Q114,224 105,224 L56,224 Q51,224 51,215 Z", { f: D, w: 0 }) + d("M45,60 L45,215 Q45,225 55,225 L105,225 Q115,225 115,215 L115,60", { w: 2.4 }) + a(40, 60, 120, 60, { w: 2.4 }) + r + d("M171,165 L249,165 L268,205 Q272,225 250,225 L170,225 Q148,225 152,205 Z", { f: t0, w: 0 }) + d("M195,55 L195,115 L152,205 Q148,225 170,225 L250,225 Q272,225 268,205 L225,115 L225,55", { w: 2.4 }) + a(189, 55, 231, 55, { w: 3 }) + d("M301,120 L339,120 L339,190 A19,19 0 0 1 301,190 Z", { f: G, w: 0 }) + d("M300,55 L300,190 A20,20 0 0 0 340,190 L340,55", { w: 2.4 }) + a(294, 55, 346, 55, { w: 3 }) + g(411, 120, 38, 95, { f: D, w: 0 }) + d("M410,40 L410,215 M450,40 L450,215", { w: 2.4 }) + a(404, 40, 456, 40, { w: 3 }) + g(398, 215, 64, 12, { f: p, r: 4 }) + b;
     },
     parts: [
       { a: [80, 190], l: [80, 256], n: ["\u0643\u0623\u0633 \u0632\u062C\u0627\u062C\u064A", "\u06A9\u0627\u0633\u0627 \u0634\u0648\u0648\u0634\u06D5\u06CC\u06CC", "Beaker"] },
@@ -21113,19 +21113,19 @@ ${u("nameLines")}
       { a: [430, 170], l: [430, 256], n: ["\u0645\u062E\u0628\u0627\u0631 \u0645\u062F\u0631\u062C", "\u067E\u06CE\u06A4\u06D5\u0631\u0627 \u067E\u0644\u06D5\u062F\u0627\u0631", "Measuring cylinder"] }
     ]
   });
-  v({
+  N({
     id: "chem-distill",
     w: 500,
     h: 316,
     title: ["\u062C\u0647\u0627\u0632 \u0627\u0644\u062A\u0642\u0637\u064A\u0631", "\u0626\u0627\u0645\u06CC\u0631\u06CE \u062A\u06D5\u0642\u062A\u06CC\u0631\u06CE", "Distillation apparatus"],
     body: () => {
-      const o = f("M110,270 C97,256 104,244 110,232 C116,244 123,256 110,270 Z", { f: U, c: "#f59e0b", w: 1.6 });
-      const c = f("M67.2,175 A44,44 0 1 0 152.8,175 Z", { f: I, w: 0 }) + f("M100,90 L100,142 A44,44 0 1 0 120,142 L120,90", { w: 2.4 });
-      const t = p(107, 52, 6, 98, { f: "#fff", r: 3 }) + p(109, 112, 2, 38, { f: H, w: 0 }) + b(110, 154, 5, { f: H, w: 1 }) + p(97, 84, 26, 11, { f: "#a16207", r: 2 });
-      const e = f("M120,112 L196,148", { w: 11 }) + f("M120,112 L196,148", { w: 7, c: "#fff" });
-      const i = `<g transform="rotate(25 196 144)">${p(196, 127, 150, 34, { f: I, r: 4 })}${f("M186,144 L362,144", { w: 11 })}${f("M186,144 L362,144", { w: 7, c: "#fff" })}${a(325, 161, 325, 182, { w: 5 })}${y(325, 190, 325, 166, { c: "#2563eb", h: 9, w: 2 })}${a(218, 127, 218, 106, { w: 5 })}${y(218, 112, 218, 92, { c: "#2563eb", h: 9, w: 2 })}</g>`;
-      const w = f("M350,246 L350,268 L322,300 Q320,310 332,310 L388,310 Q400,310 398,300 L370,268 L370,246", { w: 2.4 }) + f("M338,290 L382,290 L398,300 Q400,310 388,310 L332,310 Q320,310 322,300 Z", { f: D, w: 0 }) + a(345, 246, 375, 246, { w: 3 });
-      return a(56, 230, 164, 230, { w: 4, c: C }) + o + p(100, 272, 20, 10, { f: C }) + c + t + e + i + w + b(357, 233, 3.5, { f: D, c: "#2563eb", w: 1 });
+      const b = d("M110,270 C97,256 104,244 110,232 C116,244 123,256 110,270 Z", { f: X, c: "#f59e0b", w: 1.6 });
+      const r = d("M67.2,175 A44,44 0 1 0 152.8,175 Z", { f: D, w: 0 }) + d("M100,90 L100,142 A44,44 0 1 0 120,142 L120,90", { w: 2.4 });
+      const t = g(107, 52, 6, 98, { f: "#fff", r: 3 }) + g(109, 112, 2, 38, { f: x, w: 0 }) + s(110, 154, 5, { f: x, w: 1 }) + g(97, 84, 26, 11, { f: "#a16207", r: 2 });
+      const n = d("M120,112 L196,148", { w: 11 }) + d("M120,112 L196,148", { w: 7, c: "#fff" });
+      const w = `<g transform="rotate(25 196 144)">${g(196, 127, 150, 34, { f: D, r: 4 })}${d("M186,144 L362,144", { w: 11 })}${d("M186,144 L362,144", { w: 7, c: "#fff" })}${a(325, 161, 325, 182, { w: 5 })}${C(325, 190, 325, 166, { c: "#2563eb", h: 9, w: 2 })}${a(218, 127, 218, 106, { w: 5 })}${C(218, 112, 218, 92, { c: "#2563eb", h: 9, w: 2 })}</g>`;
+      const $ = d("M350,246 L350,268 L322,300 Q320,310 332,310 L388,310 Q400,310 398,300 L370,268 L370,246", { w: 2.4 }) + d("M338,290 L382,290 L398,300 Q400,310 388,310 L332,310 Q320,310 322,300 Z", { f: Z, w: 0 }) + a(345, 246, 375, 246, { w: 3 });
+      return a(56, 230, 164, 230, { w: 4, c: M }) + b + g(100, 272, 20, 10, { f: M }) + r + t + n + w + $ + s(357, 233, 3.5, { f: Z, c: "#2563eb", w: 1 });
     },
     parts: [
       { a: [76, 200], l: [38, 252], n: ["\u062F\u0648\u0631\u0642 \u0627\u0644\u062A\u0642\u0637\u064A\u0631", "\u062F\u06C6\u0631\u06D5\u0642\u06CE \u062A\u06D5\u0642\u062A\u06CC\u0631\u06CE", "Distilling flask"] },
@@ -21135,12 +21135,12 @@ ${u("nameLines")}
       { a: [110, 252], l: [170, 288], n: ["\u0645\u0635\u062F\u0631 \u062D\u0631\u0627\u0631\u0629", "\u0698\u06CE\u062F\u06D5\u0631\u06CE \u06AF\u06D5\u0631\u0645\u06CC\u06CE", "Heat source"] }
     ]
   });
-  v({
+  N({
     id: "chem-bunsen",
     w: 380,
     h: 320,
     title: ["\u0645\u0648\u0642\u062F \u0628\u0646\u0632\u0646", "\u0633\u0648\u062A\u06D5\u0645\u06D5\u0646\u06CC\u06CC\u0627 \u0628\u0646\u0632\u0646", "Bunsen burner"],
-    body: () => f("M190,94 C163,72 171,45 190,14 C209,45 217,72 190,94 Z", { f: U, c: "#f59e0b", w: 1.8 }) + f("M190,94 C178,80 182,64 190,48 C198,64 202,80 190,94 Z", { f: "#93c5fd", c: "#3b82f6", w: 1.6 }) + p(172, 92, 36, 158, { f: "#d1d5db" }) + p(164, 196, 52, 24, { f: C }) + P(180, 208, 6, 5, { f: "#fff", w: 1.4 }) + p(168, 248, 44, 30, { f: C }) + p(110, 258, 60, 12, { f: "#d1d5db" }) + a(96, 264, 110, 264, { w: 6, c: "#6b7280" }) + p(130, 278, 120, 16, { f: "#6b7280", r: 7 }),
+    body: () => d("M190,94 C163,72 171,45 190,14 C209,45 217,72 190,94 Z", { f: X, c: "#f59e0b", w: 1.8 }) + d("M190,94 C178,80 182,64 190,48 C198,64 202,80 190,94 Z", { f: "#93c5fd", c: "#3b82f6", w: 1.6 }) + g(172, 92, 36, 158, { f: "#d1d5db" }) + g(164, 196, 52, 24, { f: M }) + y(180, 208, 6, 5, { f: "#fff", w: 1.4 }) + g(168, 248, 44, 30, { f: M }) + g(110, 258, 60, 12, { f: "#d1d5db" }) + a(96, 264, 110, 264, { w: 6, c: "#6b7280" }) + g(130, 278, 120, 16, { f: "#6b7280", r: 7 }),
     parts: [
       { a: [190, 40], l: [270, 32], n: ["\u0627\u0644\u0644\u0647\u0628", "\u0626\u0627\u06AF\u0631", "Flame"] },
       { a: [208, 150], l: [270, 130], n: ["\u0623\u0646\u0628\u0648\u0628 \u0627\u0644\u0645\u0648\u0642\u062F", "\u0628\u06C6\u0695\u06CC\u0627 \u0633\u0648\u062A\u06D5\u0645\u06D5\u0646\u06CC\u06CE", "Barrel"] },
@@ -21149,15 +21149,15 @@ ${u("nameLines")}
       { a: [236, 286], l: [300, 292], n: ["\u0627\u0644\u0642\u0627\u0639\u062F\u0629", "\u0628\u0646\u06AF\u06D5", "Base"] }
     ]
   });
-  v({
+  N({
     id: "chem-titration",
     w: 360,
     h: 360,
     title: ["\u0627\u0644\u0645\u0639\u0627\u064A\u0631\u0629 (\u0633\u062D\u0627\u062D\u0629 \u0648\u062F\u0648\u0631\u0642)", "\u067E\u06CE\u06A4\u0627\u0646\u0627 \u062A\u0631\u0634\u0627\u062A\u06CC (\u0628\u06C6\u0631\u06CE\u062A \u0648 \u062F\u06C6\u0631\u06D5\u0642)", "Titration (burette and flask)"],
     body: () => {
-      let o = "";
-      for (let c = 60, t = 0; c <= 210; c += 10, t++) o += a(160, c, t % 5 === 0 ? 172 : 167, c, { w: 1.1, c: M });
-      return p(40, 338, 170, 12, { f: "#d1d5db", r: 3 }) + p(70, 40, 8, 298, { f: C }) + a(78, 90, 156, 90, { w: 6, c: C }) + p(154, 80, 12, 20, { f: C }) + p(161, 50, 18, 172, { f: "#fff" }) + p(162, 120, 16, 100, { f: D, w: 0 }) + o + p(155, 222, 30, 10, { f: C }) + a(185, 227, 208, 227, { w: 5 }) + Q("165,232 175,232 172,266 168,266", { f: "#fff" }) + b(170, 276, 3.5, { f: D, c: "#2563eb", w: 1 }) + f("M143,300 L197,300 L232,336 Q236,348 222,348 L118,348 Q104,348 108,336 Z", { f: "#fbcfe8", w: 0 }) + f("M153,266 L153,290 L108,336 Q104,348 118,348 L222,348 Q236,348 232,336 L187,290 L187,266", { w: 2.4 }) + a(148, 266, 192, 266, { w: 3 });
+      let b = "";
+      for (let r = 60, t = 0; r <= 210; r += 10, t++) b += a(160, r, t % 5 === 0 ? 172 : 167, r, { w: 1.1, c: E });
+      return g(40, 338, 170, 12, { f: "#d1d5db", r: 3 }) + g(70, 40, 8, 298, { f: M }) + a(78, 90, 156, 90, { w: 6, c: M }) + g(154, 80, 12, 20, { f: M }) + g(161, 50, 18, 172, { f: "#fff" }) + g(162, 120, 16, 100, { f: Z, w: 0 }) + b + g(155, 222, 30, 10, { f: M }) + a(185, 227, 208, 227, { w: 5 }) + _("165,232 175,232 172,266 168,266", { f: "#fff" }) + s(170, 276, 3.5, { f: Z, c: "#2563eb", w: 1 }) + d("M143,300 L197,300 L232,336 Q236,348 222,348 L118,348 Q104,348 108,336 Z", { f: "#fbcfe8", w: 0 }) + d("M153,266 L153,290 L108,336 Q104,348 118,348 L222,348 Q236,348 232,336 L187,290 L187,266", { w: 2.4 }) + a(148, 266, 192, 266, { w: 3 });
     },
     parts: [
       { a: [170, 100], l: [250, 84], n: ["\u0633\u062D\u0627\u062D\u0629", "\u0628\u06C6\u0631\u06CE\u062A", "Burette"] },
@@ -21167,21 +21167,21 @@ ${u("nameLines")}
       { a: [190, 326], l: [262, 326], n: ["\u0627\u0644\u0645\u062D\u0644\u0648\u0644", "\u0626\u0627\u06A4 \u0648 \u062F\u06D5\u0631\u0645\u0627\u0646", "Solution"] }
     ]
   });
-  v({
+  N({
     id: "chem-bohr",
     w: 400,
     h: 340,
     title: ["\u0646\u0645\u0648\u0630\u062C \u0628\u0648\u0631 \u0644\u0644\u0630\u0631\u0629 (\u0627\u0644\u0635\u0648\u062F\u064A\u0648\u0645)", "\u0646\u0645\u0648\u0648\u0646\u06D5\u06CC\u0627 \u0628\u06C6\u0631 \u06CC\u0627 \u0626\u06D5\u062A\u06C6\u0645\u06CE (\u0633\u06C6\u062F\u06CC\u06C6\u0645)", "Bohr atom model (sodium)"],
     body: () => {
-      const o = 200, c = 170;
-      let t = b(o, c, 48, { c: M, w: 1.6 }) + b(o, c, 88, { c: M, w: 1.6 }) + b(o, c, 128, { c: M, w: 1.6 });
-      t += b(o, c, 25, { f: K, w: 2.4 }) + n(o, c - 1, "11p", { s: 12, b: 1 }) + n(o, c + 13, "12n", { s: 12 });
-      const e = (i, w) => b(o + i * Math.cos(O(w)), c - i * Math.sin(O(w)), 6.5, { f: D, w: 1.8 });
-      [40, 220].forEach((i) => {
-        t += e(48, i);
+      const b = 200, r = 170;
+      let t = s(b, r, 48, { c: E, w: 1.6 }) + s(b, r, 88, { c: E, w: 1.6 }) + s(b, r, 128, { c: E, w: 1.6 });
+      t += s(b, r, 25, { f: a0, w: 2.4 }) + i(b, r - 1, "11p", { s: 12, b: 1 }) + i(b, r + 13, "12n", { s: 12 });
+      const n = (w, $) => s(b + w * Math.cos(H($)), r - w * Math.sin(H($)), 6.5, { f: Z, w: 1.8 });
+      [40, 220].forEach((w) => {
+        t += n(48, w);
       });
-      for (let i = 0; i < 8; i++) t += e(88, 22.5 + 45 * i);
-      t += e(128, 90);
+      for (let w = 0; w < 8; w++) t += n(88, 22.5 + 45 * w);
+      t += n(128, 90);
       return t;
     },
     parts: [
@@ -21190,16 +21190,16 @@ ${u("nameLines")}
       { a: [200, 42], l: [300, 22], n: ["\u0625\u0644\u0643\u062A\u0631\u0648\u0646", "\u0626\u06D5\u0644\u06CC\u06A9\u062A\u0631\u06C6\u0646", "Electron"] }
     ]
   });
-  v({
+  N({
     id: "chem-molecules",
     w: 520,
     h: 240,
     title: ["\u0646\u0645\u0627\u0630\u062C \u062C\u0632\u064A\u0626\u0627\u062A: H\u2082O \u0648CO\u2082 \u0648CH\u2084", "\u0646\u0645\u0648\u0648\u0646\u06D5\u06CC\u06CE\u0646 \u0645\u0648\u0644\u06CC\u06A9\u0648\u0644\u0627\u0646: H\u2082O \u0648 CO\u2082 \u0648 CH\u2084", "Molecule models: H\u2082O, CO\u2082, CH\u2084"],
     body: () => {
-      const o = (e, i) => b(e, i, 19, { f: K, w: 2.2 }) + n(e, i + 6, "O", { s: 17, b: 1 });
-      const c = (e, i) => b(e, i, 12, { f: "#fff", w: 2 }) + n(e, i + 5, "H", { s: 13, b: 1 });
-      const t = (e, i) => b(e, i, 18, { f: "#9ca3af", w: 2.2 }) + n(e, i + 6, "C", { s: 17, b: 1 });
-      return a(80, 100, 44, 150, { w: 6, c: M }) + a(80, 100, 116, 150, { w: 6, c: M }) + o(80, 100) + c(44, 150) + c(116, 150) + n(80, 208, "H\u2082O", { s: 20, b: 1 }) + a(209, 104, 243, 104, { w: 3, c: M }) + a(209, 116, 243, 116, { w: 3, c: M }) + a(277, 104, 311, 104, { w: 3, c: M }) + a(277, 116, 311, 116, { w: 3, c: M }) + o(196, 110) + t(260, 110) + o(324, 110) + n(260, 208, "CO\u2082", { s: 20, b: 1 }) + a(440, 115, 440, 64, { w: 6, c: M }) + a(440, 115, 392, 140, { w: 6, c: M }) + a(440, 115, 488, 140, { w: 6, c: M }) + a(440, 115, 440, 168, { w: 6, c: M }) + t(440, 115) + c(440, 60) + c(390, 142) + c(490, 142) + c(440, 172) + n(440, 208, "CH\u2084", { s: 20, b: 1 });
+      const b = (n, w) => s(n, w, 19, { f: a0, w: 2.2 }) + i(n, w + 6, "O", { s: 17, b: 1 });
+      const r = (n, w) => s(n, w, 12, { f: "#fff", w: 2 }) + i(n, w + 5, "H", { s: 13, b: 1 });
+      const t = (n, w) => s(n, w, 18, { f: "#9ca3af", w: 2.2 }) + i(n, w + 6, "C", { s: 17, b: 1 });
+      return a(80, 100, 44, 150, { w: 6, c: E }) + a(80, 100, 116, 150, { w: 6, c: E }) + b(80, 100) + r(44, 150) + r(116, 150) + i(80, 208, "H\u2082O", { s: 20, b: 1 }) + a(209, 104, 243, 104, { w: 3, c: E }) + a(209, 116, 243, 116, { w: 3, c: E }) + a(277, 104, 311, 104, { w: 3, c: E }) + a(277, 116, 311, 116, { w: 3, c: E }) + b(196, 110) + t(260, 110) + b(324, 110) + i(260, 208, "CO\u2082", { s: 20, b: 1 }) + a(440, 115, 440, 64, { w: 6, c: E }) + a(440, 115, 392, 140, { w: 6, c: E }) + a(440, 115, 488, 140, { w: 6, c: E }) + a(440, 115, 440, 168, { w: 6, c: E }) + t(440, 115) + r(440, 60) + r(390, 142) + r(490, 142) + r(440, 172) + i(440, 208, "CH\u2084", { s: 20, b: 1 });
     },
     parts: [
       { a: [80, 100], l: [40, 40], n: ["\u0630\u0631\u0629 \u0623\u0643\u0633\u062C\u064A\u0646", "\u0626\u06D5\u062A\u06C6\u0645\u0627 \u0626\u06C6\u06A9\u0633\u062C\u06CC\u0646\u06CE", "Oxygen atom"] },
@@ -21209,12 +21209,12 @@ ${u("nameLines")}
       { a: [416, 90], l: [400, 24], n: ["\u0631\u0627\u0628\u0637\u0629 \u062A\u0633\u0627\u0647\u0645\u064A\u0629", "\u06AF\u0631\u06CE\u062F\u0627\u0646\u0627 \u0647\u06D5\u06A4\u0628\u06D5\u0634\u06CC", "Covalent bond"] }
     ]
   });
-  v({
+  N({
     id: "chem-galvanic",
     w: 480,
     h: 300,
     title: ["\u0627\u0644\u062E\u0644\u064A\u0629 \u0627\u0644\u062C\u0644\u0641\u0627\u0646\u064A\u0629", "\u062E\u0627\u0646\u06D5\u06CC\u0627 \u06AF\u0627\u0644\u06A4\u0627\u0646\u06CC", "Galvanic cell"],
-    body: () => f("M51,170 L189,170 L189,260 Q189,269 180,269 L60,269 Q51,269 51,260 Z", { f: I, w: 0 }) + f("M291,170 L429,170 L429,260 Q429,269 420,269 L300,269 Q291,269 291,260 Z", { f: "#bbf7d0", w: 0 }) + f("M50,120 L50,260 Q50,270 60,270 L180,270 Q190,270 190,260 L190,120", { w: 2.4 }) + f("M290,120 L290,260 Q290,270 300,270 L420,270 Q430,270 430,260 L430,120", { w: 2.4 }) + f("M150,178 L150,100 L330,100 L330,178", { w: 16, c: C, d: "" }) + f("M150,178 L150,100 L330,100 L330,178", { w: 11, c: "#fef3c7" }) + p(105, 62, 24, 168, { f: "#d1d5db" }) + p(350, 62, 24, 168, { f: "#fdba74" }) + n(117, 55, "Zn", { s: 15, b: 1 }) + n(362, 55, "Cu", { s: 15, b: 1 }) + a(117, 62, 117, 36) + a(117, 36, 222, 36) + b(240, 36, 20, { f: "#fff" }) + n(240, 43, "V", { s: 19, b: 1 }) + a(260, 36, 362, 36) + a(362, 36, 362, 62) + y(150, 36, 182, 36, { c: H, h: 9, w: 2 }) + n(166, 26, "e\u207B", { s: 13, i: 1, c: H }),
+    body: () => d("M51,170 L189,170 L189,260 Q189,269 180,269 L60,269 Q51,269 51,260 Z", { f: D, w: 0 }) + d("M291,170 L429,170 L429,260 Q429,269 420,269 L300,269 Q291,269 291,260 Z", { f: "#bbf7d0", w: 0 }) + d("M50,120 L50,260 Q50,270 60,270 L180,270 Q190,270 190,260 L190,120", { w: 2.4 }) + d("M290,120 L290,260 Q290,270 300,270 L420,270 Q430,270 430,260 L430,120", { w: 2.4 }) + d("M150,178 L150,100 L330,100 L330,178", { w: 16, c: M, d: "" }) + d("M150,178 L150,100 L330,100 L330,178", { w: 11, c: "#fef3c7" }) + g(105, 62, 24, 168, { f: "#d1d5db" }) + g(350, 62, 24, 168, { f: "#fdba74" }) + i(117, 55, "Zn", { s: 15, b: 1 }) + i(362, 55, "Cu", { s: 15, b: 1 }) + a(117, 62, 117, 36) + a(117, 36, 222, 36) + s(240, 36, 20, { f: "#fff" }) + i(240, 43, "V", { s: 19, b: 1 }) + a(260, 36, 362, 36) + a(362, 36, 362, 62) + C(150, 36, 182, 36, { c: x, h: 9, w: 2 }) + i(166, 26, "e\u207B", { s: 13, i: 1, c: x }),
     parts: [
       { a: [117, 200], l: [44, 232], n: ["\u0627\u0644\u0645\u0635\u0639\u062F", "\u0626\u0627\u0646\u06C6\u062F", "Anode"] },
       { a: [362, 200], l: [446, 232], n: ["\u0627\u0644\u0645\u0647\u0628\u0637", "\u06A9\u0627\u0633\u06C6\u062F", "Cathode"] },
@@ -21223,18 +21223,18 @@ ${u("nameLines")}
       { a: [400, 235], l: [400, 288], n: ["\u0627\u0644\u0645\u062D\u0644\u0648\u0644", "\u0626\u0627\u06A4 \u0648 \u062F\u06D5\u0631\u0645\u0627\u0646", "Solution"] }
     ]
   });
-  v({
+  N({
     id: "chem-ph",
     w: 500,
     h: 220,
     title: ["\u0645\u0642\u064A\u0627\u0633 pH", "\u067E\u06CE\u06A4\u06D5\u0631\u06CE pH", "pH scale"],
     body: () => {
-      const o = ["#ef4444", "#f97316", "#fb923c", "#f59e0b", "#facc15", "#a3e635", "#4ade80", "#22c55e", "#2dd4bf", "#38bdf8", "#3b82f6", "#6366f1", "#8b5cf6", "#7c3aed", "#6d28d9"];
-      let c = n(250, 44, "pH", { s: 20, b: 1 });
-      o.forEach((t, e) => {
-        c += p(25 + e * 30, 70, 30, 50, { f: t, w: 1 }) + n(40 + e * 30, 144, String(e), { s: 14, b: 1 });
+      const b = ["#ef4444", "#f97316", "#fb923c", "#f59e0b", "#facc15", "#a3e635", "#4ade80", "#22c55e", "#2dd4bf", "#38bdf8", "#3b82f6", "#6366f1", "#8b5cf6", "#7c3aed", "#6d28d9"];
+      let r = i(250, 44, "pH", { s: 20, b: 1 });
+      b.forEach((t, n) => {
+        r += g(25 + n * 30, 70, 30, 50, { f: t, w: 1 }) + i(40 + n * 30, 144, String(n), { s: 14, b: 1 });
       });
-      return c + p(25, 70, 450, 50, { w: 2.4 });
+      return r + g(25, 70, 450, 50, { w: 2.4 });
     },
     parts: [
       { a: [100, 95], l: [100, 192], n: ["\u062D\u0645\u0636\u064A", "\u062A\u0631\u0634\u06CC", "Acidic"] },
@@ -21242,12 +21242,12 @@ ${u("nameLines")}
       { a: [400, 95], l: [400, 192], n: ["\u0642\u0627\u0639\u062F\u064A", "\u0626\u06D5\u0644\u06A9\u06D5\u0644\u06CC", "Basic"] }
     ]
   });
-  v({
+  N({
     id: "chem-energy",
     w: 480,
     h: 310,
     title: ["\u0645\u062E\u0637\u0637 \u0637\u0627\u0642\u0629 \u0627\u0644\u062A\u0641\u0627\u0639\u0644", "\u062E\u0634\u062A\u06D5\u06CC\u0627 \u0648\u0632\u06D5\u06CC\u0627 \u06A9\u0627\u0631\u062F\u0627\u0646\u06CE", "Reaction energy diagram"],
-    body: () => y(60, 280, 60, 22, { w: 2.4 }) + y(60, 280, 455, 280, { w: 2.4 }) + n(44, 34, "E", { s: 18, i: 1, b: 1 }) + a(120, 200, 440, 200, { d: "5 4", c: M, w: 1.5 }) + a(60, 70, 240, 70, { d: "5 4", c: M, w: 1.5 }) + f("M60,200 L120,200 C160,200 185,70 240,70 C295,70 315,150 365,150 L440,150", { w: 3.4, c: "#1d4ed8" }) + W(100, 200, 100, 72, { h: 9, w: 1.8 }) + Y(80, 140, "E", "a", { s: 17, c: j, a: "middle" }) + W(412, 200, 412, 152, { h: 9, w: 1.8 }) + n(446, 182, "\u0394H", { s: 16, i: 1, b: 1 }),
+    body: () => C(60, 280, 60, 22, { w: 2.4 }) + C(60, 280, 455, 280, { w: 2.4 }) + i(44, 34, "E", { s: 18, i: 1, b: 1 }) + a(120, 200, 440, 200, { d: "5 4", c: E, w: 1.5 }) + a(60, 70, 240, 70, { d: "5 4", c: E, w: 1.5 }) + d("M60,200 L120,200 C160,200 185,70 240,70 C295,70 315,150 365,150 L440,150", { w: 3.4, c: "#1d4ed8" }) + Y(100, 200, 100, 72, { h: 9, w: 1.8 }) + V(80, 140, "E", "a", { s: 17, c: U, a: "middle" }) + Y(412, 200, 412, 152, { h: 9, w: 1.8 }) + i(446, 182, "\u0394H", { s: 16, i: 1, b: 1 }),
     parts: [
       { a: [88, 200], l: [88, 246], n: ["\u0627\u0644\u0645\u062A\u0641\u0627\u0639\u0644\u0627\u062A", "\u06A9\u0627\u0631\u062F\u0627\u0646\u06A9\u06D5\u0631", "Reactants"] },
       { a: [405, 150], l: [405, 110], n: ["\u0627\u0644\u0646\u0648\u0627\u062A\u062C", "\u0626\u06D5\u0646\u062C\u0627\u0645", "Products"] },
@@ -21256,29 +21256,29 @@ ${u("nameLines")}
       { a: [240, 70], l: [300, 34], n: ["\u0642\u0645\u0629 \u0627\u0644\u0637\u0627\u0642\u0629", "\u0644\u0648\u062A\u06A9\u06D5\u06CC\u0627 \u0648\u0632\u06D5\u06CC\u06CE", "Energy peak"] }
     ]
   });
-  v({
+  N({
     id: "chem-states",
     w: 520,
     h: 230,
     title: ["\u062D\u0627\u0644\u0627\u062A \u0627\u0644\u0645\u0627\u062F\u0629", "\u062F\u06D5\u0631\u06A9\u06D5\u0641\u062A\u0646\u06CE\u0646 \u0645\u0627\u062F\u06D5\u06CC\u06CE", "States of matter"],
     body: () => {
-      let o = 7;
-      const c = () => {
-        o = (o * 9301 + 49297) % 233280;
-        return o / 233280;
+      let b = 7;
+      const r = () => {
+        b = (b * 9301 + 49297) % 233280;
+        return b / 233280;
       };
-      const t = (L) => p(L, 28, 130, 130, { f: "#f8fafc", w: 2.6, r: 4 });
-      let e = "", i = "", w = "";
-      for (let L = 0; L < 5; L++) for (let R = 0; R < 5; R++) e += b(30 + 21 + L * 22 + 0, 28 + 22 + R * 22, 9, { f: D, w: 1.4 });
-      const g = [[205, 120], [226, 128], [248, 122], [270, 130], [292, 124], [212, 142], [236, 148], [258, 144], [282, 146], [304, 140], [218, 104], [244, 106], [268, 112], [294, 108], [226, 86], [252, 88], [280, 92], [240, 68]];
-      g.forEach(([L, R]) => {
-        i += b(L - 8 + 18, R + 4, 9, { f: D, w: 1.4 });
+      const t = (R) => g(R, 28, 130, 130, { f: "#f8fafc", w: 2.6, r: 4 });
+      let n = "", w = "", $ = "";
+      for (let R = 0; R < 5; R++) for (let O = 0; O < 5; O++) n += s(30 + 21 + R * 22 + 0, 28 + 22 + O * 22, 9, { f: Z, w: 1.4 });
+      const A = [[205, 120], [226, 128], [248, 122], [270, 130], [292, 124], [212, 142], [236, 148], [258, 144], [282, 146], [304, 140], [218, 104], [244, 106], [268, 112], [294, 108], [226, 86], [252, 88], [280, 92], [240, 68]];
+      A.forEach(([R, O]) => {
+        w += s(R - 8 + 18, O + 4, 9, { f: Z, w: 1.4 });
       });
-      for (let L = 0; L < 8; L++) {
-        const R = 378 + c() * 94, u = 46 + c() * 94;
-        w += b(R, u, 8, { f: D, w: 1.4 }) + y(R, u, R + (c() - 0.5) * 30, u + (c() - 0.5) * 30, { c: M, w: 1.2, h: 6 });
+      for (let R = 0; R < 8; R++) {
+        const O = 378 + r() * 94, e = 46 + r() * 94;
+        $ += s(O, e, 8, { f: Z, w: 1.4 }) + C(O, e, O + (r() - 0.5) * 30, e + (r() - 0.5) * 30, { c: E, w: 1.2, h: 6 });
       }
-      return t(30) + t(195) + t(360) + e + i + w;
+      return t(30) + t(195) + t(360) + n + w + $;
     },
     parts: [
       { a: [95, 95], l: [95, 195], n: ["\u062C\u0627\u0645\u062F", "\u0695\u06D5\u0642", "Solid"] },
@@ -21286,12 +21286,12 @@ ${u("nameLines")}
       { a: [425, 95], l: [425, 195], n: ["\u063A\u0627\u0632", "\u063A\u0627\u0632", "Gas"] }
     ]
   });
-  v({
+  N({
     id: "chem-element",
     w: 360,
     h: 290,
     title: ["\u0628\u0637\u0627\u0642\u0629 \u0639\u0646\u0635\u0631 \u0641\u064A \u0627\u0644\u062C\u062F\u0648\u0644 \u0627\u0644\u062F\u0648\u0631\u064A", "\u06A9\u0627\u0631\u062A\u0627 \u062A\u0648\u062E\u0645\u06D5\u06A9\u06CE \u062F \u062E\u0634\u062A\u06D5\u06CC\u0627 \u062F\u06D5\u0648\u0631\u06CC\u06CC\u06CE \u062F\u0627", "Periodic table element card"],
-    body: () => p(70, 40, 200, 200, { f: _, r: 6, w: 3 }) + n(104, 80, "11", { s: 24, b: 1 }) + n(170, 160, "Na", { s: 64, b: 1 }) + n(170, 202, "Sodium", { s: 19 }) + n(170, 228, "22.99", { s: 17 }),
+    body: () => g(70, 40, 200, 200, { f: G, r: 6, w: 3 }) + i(104, 80, "11", { s: 24, b: 1 }) + i(170, 160, "Na", { s: 64, b: 1 }) + i(170, 202, "Sodium", { s: 19 }) + i(170, 228, "22.99", { s: 17 }),
     parts: [
       { a: [118, 68], l: [296, 56], n: ["\u0627\u0644\u0639\u062F\u062F \u0627\u0644\u0630\u0631\u064A", "\u0698\u0645\u0627\u0631\u0627 \u0626\u06D5\u062A\u06C6\u0645\u06CC", "Atomic number"] },
       { a: [226, 140], l: [296, 126], n: ["\u0627\u0644\u0631\u0645\u0632 \u0627\u0644\u0643\u064A\u0645\u064A\u0627\u0626\u064A", "\u0647\u06CE\u0645\u0627\u06CC\u06CE \u06A9\u06CC\u0645\u06CC\u0627\u06CC\u06CC", "Chemical symbol"] },
@@ -21302,17 +21302,17 @@ ${u("nameLines")}
 })();
 (function() {
   "use strict";
-  const A = window.__diagrams;
-  const { L: a, R: p, C: b, E: P, P: f, POLY: Q, T: n, ARROW: y, ANGARC: W, INK: Z, GRAY: Y, LIGHT: j, BLUE: M, BLUE2: m, GREEN: I, GREEN2: D, YELLOW: V, YELLOW2: _, PINK: K, PINK2: U, ORANGE: H, RED: v, PURPLE: O } = A.H;
-  const C = (t) => A.add({ cat: "biology", ...t });
-  const o = (t) => t * Math.PI / 180;
-  const c = (t, e, i) => `${P(t, e, 34, 16, { f: H, c: "#c2410c", w: 2, rot: i })}<g transform="rotate(${i} ${t} ${e})">${f(`M${t - 24},${e} q4,-10 8,0 t8,0 t8,0 t8,0 t8,0`, { c: "#c2410c", w: 1.6 })}${f(`M${t - 22},${e + 6} q4,-9 8,0 t8,0 t8,0 t8,0`, { c: "#c2410c", w: 1.4 })}</g>`;
-  C({
+  const P = window.__diagrams;
+  const { L: a, R: g, C: s, E: y, P: d, POLY: _, T: i, ARROW: C, ANGARC: Y, INK: z, GRAY: V, LIGHT: U, BLUE: E, BLUE2: p, GREEN: D, GREEN2: Z, YELLOW: t0, YELLOW2: G, PINK: a0, PINK2: X, ORANGE: x, RED: N, PURPLE: H } = P.H;
+  const M = (e) => P.add({ cat: "biology", ...e });
+  const b = (e) => e * Math.PI / 180;
+  const r = (e, c, m) => `${y(e, c, 34, 16, { f: x, c: "#c2410c", w: 2, rot: m })}<g transform="rotate(${m} ${e} ${c})">${d(`M${e - 24},${c} q4,-10 8,0 t8,0 t8,0 t8,0 t8,0`, { c: "#c2410c", w: 1.6 })}${d(`M${e - 22},${c + 6} q4,-9 8,0 t8,0 t8,0 t8,0`, { c: "#c2410c", w: 1.4 })}</g>`;
+  M({
     id: "bio-animal-cell",
     w: 580,
     h: 330,
     title: ["\u0627\u0644\u062E\u0644\u064A\u0629 \u0627\u0644\u062D\u064A\u0648\u0627\u0646\u064A\u0629", "\u062E\u0627\u0646\u06D5\u06CC\u0627 \u0626\u0627\u0698\u06D5\u06B5\u06CC", "Animal cell"],
-    body: () => P(290, 165, 190, 135, { f: "#fdf2f8", c: "#be185d", w: 3.4 }) + P(290, 165, 183, 128, { c: "#f9a8d4", w: 1.3 }) + b(260, 155, 50, { f: O, c: "#6d28d9", w: 2.6 }) + b(260, 155, 44, { c: "#a78bfa", w: 1.2 }) + b(254, 151, 15, { f: "#6d28d9", w: 0 }) + [[240, 140], [280, 140], [275, 175], [238, 178], [262, 125]].map((t) => a(t[0], t[1], t[0] + 6, t[1] + 4, { c: "#7c3aed", w: 1.6 })).join("") + c(385, 105, 28) + c(165, 235, -24) + c(325, 250, 8) + [0, 1, 2].map((t) => f(`M318,${150 + t * 15} q10,-12 20,0 t20,0 t20,0 t20,0`, { c: "#0d9488", w: 3 })).join("") + [[322, 140], [350, 138], [378, 140], [336, 168], [364, 168]].map((t) => b(t[0], t[1], 2.6, { f: Z, w: 0 })).join("") + [0, 1, 2, 3].map((t) => f(`M365,${208 + t * 9} q36,-12 72,0`, { c: "#ca8a04", w: 4 })).join("") + b(205, 96, 9, { f: _, w: 1.6 }) + b(420, 190, 8, { f: _, w: 1.6 }) + [[190, 190], [200, 205], [215, 270], [450, 150], [300, 90], [330, 80], [150, 150], [160, 170]].map((t) => b(t[0], t[1], 2.8, { f: "#374151", w: 0 })).join(""),
+    body: () => y(290, 165, 190, 135, { f: "#fdf2f8", c: "#be185d", w: 3.4 }) + y(290, 165, 183, 128, { c: "#f9a8d4", w: 1.3 }) + s(260, 155, 50, { f: H, c: "#6d28d9", w: 2.6 }) + s(260, 155, 44, { c: "#a78bfa", w: 1.2 }) + s(254, 151, 15, { f: "#6d28d9", w: 0 }) + [[240, 140], [280, 140], [275, 175], [238, 178], [262, 125]].map((e) => a(e[0], e[1], e[0] + 6, e[1] + 4, { c: "#7c3aed", w: 1.6 })).join("") + r(385, 105, 28) + r(165, 235, -24) + r(325, 250, 8) + [0, 1, 2].map((e) => d(`M318,${150 + e * 15} q10,-12 20,0 t20,0 t20,0 t20,0`, { c: "#0d9488", w: 3 })).join("") + [[322, 140], [350, 138], [378, 140], [336, 168], [364, 168]].map((e) => s(e[0], e[1], 2.6, { f: z, w: 0 })).join("") + [0, 1, 2, 3].map((e) => d(`M365,${208 + e * 9} q36,-12 72,0`, { c: "#ca8a04", w: 4 })).join("") + s(205, 96, 9, { f: G, w: 1.6 }) + s(420, 190, 8, { f: G, w: 1.6 }) + [[190, 190], [200, 205], [215, 270], [450, 150], [300, 90], [330, 80], [150, 150], [160, 170]].map((e) => s(e[0], e[1], 2.8, { f: "#374151", w: 0 })).join(""),
     parts: [
       { a: [468, 195], l: [510, 296], n: ["\u063A\u0634\u0627\u0621 \u0627\u0644\u062E\u0644\u064A\u0629", "\u067E\u06D5\u0631\u062F\u0627 \u062E\u0627\u0646\u06CE", "Cell membrane"] },
       { a: [236, 130], l: [60, 110], n: ["\u0627\u0644\u0646\u0648\u0627\u0629", "\u0646\u0627\u06A4\u06A9", "Nucleus"] },
@@ -21323,14 +21323,14 @@ ${u("nameLines")}
       { a: [400, 216], l: [520, 228], n: ["\u062C\u0647\u0627\u0632 \u063A\u0648\u0644\u062C\u064A", "\u0626\u0627\u0645\u06CC\u0631\u06CE \u06AF\u06C6\u0644\u062C\u06CC", "Golgi apparatus"] }
     ]
   });
-  C({
+  M({
     id: "bio-plant-cell",
     w: 580,
     h: 320,
     title: ["\u0627\u0644\u062E\u0644\u064A\u0629 \u0627\u0644\u0646\u0628\u0627\u062A\u064A\u0629", "\u062E\u0627\u0646\u06D5\u06CC\u0627 \u0695\u0648\u0648\u06D5\u06A9\u06CC", "Plant cell"],
     body: () => {
-      const t = (e, i) => P(e, i, 27, 14, { f: "#4ade80", c: "#166534", w: 2 }) + [-12, -4, 4, 12].map((w) => a(e + w, i - 7, e + w, i + 7, { c: "#166534", w: 1.6 })).join("");
-      return p(120, 30, 330, 250, { r: 34, f: "#dcfce7", c: "#15803d", w: 8 }) + p(131, 41, 308, 228, { r: 26, c: "#86efac", w: 1.8 }) + P(255, 160, 95, 80, { f: "#bfdbfe", c: "#2563eb", w: 2.4 }) + b(392, 100, 34, { f: O, c: "#6d28d9", w: 2.4 }) + b(388, 96, 10, { f: "#6d28d9", w: 0 }) + t(175, 78) + t(170, 238) + t(385, 232) + t(318, 54) + t(425, 168) + P(152, 160, 16, 8, { f: H, c: "#c2410c", w: 1.8 }) + P(410, 150, 16, 8, { f: H, c: "#c2410c", w: 1.8, rot: 30 });
+      const e = (c, m) => y(c, m, 27, 14, { f: "#4ade80", c: "#166534", w: 2 }) + [-12, -4, 4, 12].map((v) => a(c + v, m - 7, c + v, m + 7, { c: "#166534", w: 1.6 })).join("");
+      return g(120, 30, 330, 250, { r: 34, f: "#dcfce7", c: "#15803d", w: 8 }) + g(131, 41, 308, 228, { r: 26, c: "#86efac", w: 1.8 }) + y(255, 160, 95, 80, { f: "#bfdbfe", c: "#2563eb", w: 2.4 }) + s(392, 100, 34, { f: H, c: "#6d28d9", w: 2.4 }) + s(388, 96, 10, { f: "#6d28d9", w: 0 }) + e(175, 78) + e(170, 238) + e(385, 232) + e(318, 54) + e(425, 168) + y(152, 160, 16, 8, { f: x, c: "#c2410c", w: 1.8 }) + y(410, 150, 16, 8, { f: x, c: "#c2410c", w: 1.8, rot: 30 });
     },
     parts: [
       { a: [122, 150], l: [66, 150], n: ["\u062C\u062F\u0627\u0631 \u0627\u0644\u062E\u0644\u064A\u0629", "\u062F\u06CC\u0648\u0627\u0631\u06CE \u062E\u0627\u0646\u06CE", "Cell wall"] },
@@ -21341,26 +21341,26 @@ ${u("nameLines")}
       { a: [412, 150], l: [510, 130], n: ["\u0645\u064A\u062A\u0648\u0643\u0648\u0646\u062F\u0631\u064A\u0627", "\u0645\u06CC\u062A\u06C6\u06A9\u06C6\u0646\u062F\u0631\u06CC\u0627", "Mitochondrion"] }
     ]
   });
-  C({
+  M({
     id: "bio-dna",
     w: 340,
     h: 340,
     title: ["\u062C\u0632\u064A\u0621 DNA (\u062D\u0644\u0632\u0648\u0646 \u0645\u0632\u062F\u0648\u062C)", "\u0645\u0648\u0644\u06CC\u06A9\u0648\u0644\u0627 DNA (\u0645\u0627\u0631\u06CC\u0686\u0627 \u062F\u0648\u0648\u06AF\u0648\u0646\u0627)", "DNA double helix"],
     body: () => {
-      const t = 170, e = 56, i = 130, w = 28, g = 312;
-      const L = (B) => t + e * Math.sin(2 * Math.PI * (B - w) / i), R = (B) => t - e * Math.sin(2 * Math.PI * (B - w) / i);
-      let u = "", T = "", a0 = "";
-      for (let B = w; B <= g; B += 4) {
-        u += `${B === w ? "M" : "L"}${A.H.f1(L(B))},${B} `;
-        T += `${B === w ? "M" : "L"}${A.H.f1(R(B))},${B} `;
+      const e = 170, c = 56, m = 130, v = 28, j = 312;
+      const F = (I) => e + c * Math.sin(2 * Math.PI * (I - v) / m), q = (I) => e - c * Math.sin(2 * Math.PI * (I - v) / m);
+      let S = "", K = "", i0 = "";
+      for (let I = v; I <= j; I += 4) {
+        S += `${I === v ? "M" : "L"}${P.H.f1(F(I))},${I} `;
+        K += `${I === v ? "M" : "L"}${P.H.f1(q(I))},${I} `;
       }
-      const n0 = [["#ef4444", "#3b82f6"], ["#16a34a", "#eab308"]];
-      let X = 0;
-      for (let B = w + 6; B <= g - 4; B += 12.5, X++) {
-        const S = L(B), k = R(B), J = (S + k) / 2, t0 = n0[X % 2];
-        a0 += a(S, B, J, B, { c: t0[0], w: 4.4 }) + a(J, B, k, B, { c: t0[1], w: 4.4 });
+      const d0 = [["#ef4444", "#3b82f6"], ["#16a34a", "#eab308"]];
+      let r0 = 0;
+      for (let I = v + 6; I <= j - 4; I += 12.5, r0++) {
+        const l0 = F(I), s0 = q(I), c0 = (l0 + s0) / 2, n0 = d0[r0 % 2];
+        i0 += a(l0, I, c0, I, { c: n0[0], w: 4.4 }) + a(c0, I, s0, I, { c: n0[1], w: 4.4 });
       }
-      return a0 + f(u, { c: "#2563eb", w: 5.5 }) + f(T, { c: "#db2777", w: 5.5 });
+      return i0 + d(S, { c: "#2563eb", w: 5.5 }) + d(K, { c: "#db2777", w: 5.5 });
     },
     parts: [
       { a: [226, 66], l: [300, 36], n: ["\u0647\u064A\u0643\u0644 \u0633\u0643\u0631-\u0641\u0648\u0633\u0641\u0627\u062A", "\u0695\u06CE\u06A9\u062E\u0633\u062A\u0646\u0627 \u0634\u06D5\u06A9\u0631-\u0641\u06C6\u0633\u0641\u0627\u062A", "Sugar-phosphate backbone"] },
@@ -21369,12 +21369,12 @@ ${u("nameLines")}
       { a: [150, 270], l: [40, 290], n: ["\u062D\u0644\u0632\u0648\u0646 \u0645\u0632\u062F\u0648\u062C", "\u0645\u0627\u0631\u06CC\u0686\u0627 \u062F\u0648\u0648\u06AF\u0648\u0646\u0627", "Double helix"] }
     ]
   });
-  C({
+  M({
     id: "bio-neuron",
     w: 580,
     h: 260,
     title: ["\u0627\u0644\u062E\u0644\u064A\u0629 \u0627\u0644\u0639\u0635\u0628\u064A\u0629", "\u062E\u0627\u0646\u06D5\u06CC\u0627 \u062F\u06D5\u0645\u0627\u0631\u06CE", "Neuron"],
-    body: () => f("M150,112 L112,88 L84,70 M112,88 L82,102 M150,130 L108,152 L80,140 M108,152 L84,176 M170,96 L160,60 L140,40 M160,60 L180,36", { c: "#be185d", w: 4.4 }) + a(216, 130, 452, 130, { c: "#be185d", w: 5 }) + [250, 318, 386].map((t) => p(t, 117, 54, 26, { r: 13, f: V, c: "#a16207", w: 2 })).join("") + f("M452,130 L488,98 M452,130 L504,130 M452,130 L488,162", { c: "#be185d", w: 4.4 }) + b(494, 94, 8, { f: "#f472b6" }) + b(510, 130, 8, { f: "#f472b6" }) + b(494, 166, 8, { f: "#f472b6" }) + b(180, 130, 38, { f: "#fce7f3", c: "#be185d", w: 3 }) + b(180, 130, 15, { f: "#c4b5fd", c: "#6d28d9", w: 2 }),
+    body: () => d("M150,112 L112,88 L84,70 M112,88 L82,102 M150,130 L108,152 L80,140 M108,152 L84,176 M170,96 L160,60 L140,40 M160,60 L180,36", { c: "#be185d", w: 4.4 }) + a(216, 130, 452, 130, { c: "#be185d", w: 5 }) + [250, 318, 386].map((e) => g(e, 117, 54, 26, { r: 13, f: t0, c: "#a16207", w: 2 })).join("") + d("M452,130 L488,98 M452,130 L504,130 M452,130 L488,162", { c: "#be185d", w: 4.4 }) + s(494, 94, 8, { f: "#f472b6" }) + s(510, 130, 8, { f: "#f472b6" }) + s(494, 166, 8, { f: "#f472b6" }) + s(180, 130, 38, { f: "#fce7f3", c: "#be185d", w: 3 }) + s(180, 130, 15, { f: "#c4b5fd", c: "#6d28d9", w: 2 }),
     parts: [
       { a: [96, 94], l: [60, 30], n: ["\u0627\u0644\u062A\u063A\u0635\u0646\u0627\u062A", "\u062F\u0631\u06CE\u0698\u06A9\u06D5\u06CC\u06CE\u0646 \u062F\u06D5\u0645\u0627\u0631\u06CE", "Dendrites"] },
       { a: [165, 156], l: [165, 220], n: ["\u062C\u0633\u0645 \u0627\u0644\u062E\u0644\u064A\u0629", "\u0644\u06D5\u0634\u06CE \u062E\u0627\u0646\u06CE", "Cell body"] },
@@ -21384,14 +21384,14 @@ ${u("nameLines")}
       { a: [510, 138], l: [540, 206], n: ["\u0646\u0647\u0627\u064A\u0627\u062A \u0627\u0644\u0645\u062D\u0648\u0631", "\u062F\u0648\u0645\u0627\u0647\u06CC\u06CE\u0646 \u062A\u06D5\u0648\u06D5\u0631\u06CE", "Axon terminals"] }
     ]
   });
-  C({
+  M({
     id: "bio-heart",
     w: 470,
     h: 380,
     title: ["\u0627\u0644\u0642\u0644\u0628 \u0627\u0644\u0628\u0634\u0631\u064A (\u0645\u0628\u0633\u0651\u0637)", "\u062F\u06B5\u06CE \u0645\u0631\u06C6\u06A4\u06CC (\u0633\u0627\u0646\u0627\u06A9\u0631\u06CC)", "Human heart (simplified)"],
     body: () => {
-      const t = (e, i, w, g) => f(e, { c: i, w: g + 6 }) + f(e, { c: w, w: g });
-      return t("M153,128 L153,50", "#1d4ed8", "#60a5fa", 22) + t("M268,120 L268,60 C268,24 345,24 345,66 L345,130", "#b91c1c", "#f87171", 22) + t("M214,176 L214,126 C214,98 246,92 262,72", "#1d4ed8", "#93c5fd", 16) + t("M350,150 L408,132", "#b91c1c", "#fca5a5", 12) + t("M105,150 L56,132", "#1d4ed8", "#93c5fd", 12) + f("M120,178 L230,178 L230,338 C170,322 120,262 120,178 Z", { f: "#bfdbfe", w: 2.8 }) + f("M230,178 L340,178 C340,262 290,322 230,338 Z", { f: "#fecaca", w: 2.8 }) + P(165, 150, 54, 46, { f: "#93c5fd", w: 2.8 }) + P(295, 150, 54, 46, { f: "#fca5a5", w: 2.8 }) + a(230, 178, 230, 338, { w: 3 }) + a(130, 180, 205, 180, { w: 3 }) + a(255, 180, 330, 180, { w: 3 });
+      const e = (c, m, v, j) => d(c, { c: m, w: j + 6 }) + d(c, { c: v, w: j });
+      return e("M153,128 L153,50", "#1d4ed8", "#60a5fa", 22) + e("M268,120 L268,60 C268,24 345,24 345,66 L345,130", "#b91c1c", "#f87171", 22) + e("M214,176 L214,126 C214,98 246,92 262,72", "#1d4ed8", "#93c5fd", 16) + e("M350,150 L408,132", "#b91c1c", "#fca5a5", 12) + e("M105,150 L56,132", "#1d4ed8", "#93c5fd", 12) + d("M120,178 L230,178 L230,338 C170,322 120,262 120,178 Z", { f: "#bfdbfe", w: 2.8 }) + d("M230,178 L340,178 C340,262 290,322 230,338 Z", { f: "#fecaca", w: 2.8 }) + y(165, 150, 54, 46, { f: "#93c5fd", w: 2.8 }) + y(295, 150, 54, 46, { f: "#fca5a5", w: 2.8 }) + a(230, 178, 230, 338, { w: 3 }) + a(130, 180, 205, 180, { w: 3 }) + a(255, 180, 330, 180, { w: 3 });
     },
     parts: [
       { a: [160, 150], l: [30, 196], n: ["\u0627\u0644\u0623\u0630\u064A\u0646 \u0627\u0644\u0623\u064A\u0645\u0646", "\u06AF\u06C6\u0634\u06D5\u06CC\u06CE \u0695\u0627\u0633\u062A\u06CE \u06CC\u06CE \u0633\u06D5\u0631\u06CC", "Right atrium"] },
@@ -21403,12 +21403,12 @@ ${u("nameLines")}
       { a: [240, 100], l: [250, 14], n: ["\u0627\u0644\u0634\u0631\u064A\u0627\u0646 \u0627\u0644\u0631\u0626\u0648\u064A", "\u0634\u0627\u062F\u06D5\u0645\u0627\u0631\u0627 \u0633\u06CC\u06CC\u0627\u0646", "Pulmonary artery"] }
     ]
   });
-  C({
+  M({
     id: "bio-flower",
     w: 500,
     h: 360,
     title: ["\u0623\u062C\u0632\u0627\u0621 \u0627\u0644\u0632\u0647\u0631\u0629", "\u067E\u0627\u0631\u0686\u06D5\u06CC\u06CE\u0646 \u06AF\u0648\u0644\u06CE", "Parts of a flower"],
-    body: () => f("M250,215 L250,350", { c: "#16a34a", w: 11 }) + P(250, 212, 24, 10, { f: D, c: "#166534", w: 2 }) + f("M232,214 C198,224 190,200 198,186 C220,194 232,204 232,214 Z", { f: "#4ade80", c: "#166534", w: 2 }) + f("M268,214 C302,224 310,200 302,186 C280,194 268,204 268,214 Z", { f: "#4ade80", c: "#166534", w: 2 }) + P(182, 128, 34, 68, { f: "#fbcfe8", c: "#be185d", w: 2.4, rot: -34 }) + P(318, 128, 34, 68, { f: "#fbcfe8", c: "#be185d", w: 2.4, rot: 34 }) + P(250, 108, 34, 66, { f: "#f9a8d4", c: "#be185d", w: 2.4 }) + a(236, 178, 196, 112, { c: "#65a30d", w: 3.4 }) + P(193, 104, 8, 14, { f: _, c: "#a16207", w: 2, rot: -28 }) + a(264, 178, 304, 112, { c: "#65a30d", w: 3.4 }) + P(307, 104, 8, 14, { f: _, c: "#a16207", w: 2, rot: 28 }) + a(250, 160, 250, 98, { c: "#65a30d", w: 5.5 }) + b(250, 90, 9, { f: "#f472b6", c: "#be185d", w: 2 }) + P(250, 184, 19, 28, { f: "#bbf7d0", c: "#166534", w: 2.4 }),
+    body: () => d("M250,215 L250,350", { c: "#16a34a", w: 11 }) + y(250, 212, 24, 10, { f: Z, c: "#166534", w: 2 }) + d("M232,214 C198,224 190,200 198,186 C220,194 232,204 232,214 Z", { f: "#4ade80", c: "#166534", w: 2 }) + d("M268,214 C302,224 310,200 302,186 C280,194 268,204 268,214 Z", { f: "#4ade80", c: "#166534", w: 2 }) + y(182, 128, 34, 68, { f: "#fbcfe8", c: "#be185d", w: 2.4, rot: -34 }) + y(318, 128, 34, 68, { f: "#fbcfe8", c: "#be185d", w: 2.4, rot: 34 }) + y(250, 108, 34, 66, { f: "#f9a8d4", c: "#be185d", w: 2.4 }) + a(236, 178, 196, 112, { c: "#65a30d", w: 3.4 }) + y(193, 104, 8, 14, { f: G, c: "#a16207", w: 2, rot: -28 }) + a(264, 178, 304, 112, { c: "#65a30d", w: 3.4 }) + y(307, 104, 8, 14, { f: G, c: "#a16207", w: 2, rot: 28 }) + a(250, 160, 250, 98, { c: "#65a30d", w: 5.5 }) + s(250, 90, 9, { f: "#f472b6", c: "#be185d", w: 2 }) + y(250, 184, 19, 28, { f: "#bbf7d0", c: "#166534", w: 2.4 }),
     parts: [
       { a: [256, 86], l: [350, 22], n: ["\u0645\u064A\u0633\u0645", "\u0645\u06CC\u0633\u06D5\u0645", "Stigma"] },
       { a: [250, 128], l: [60, 40], n: ["\u0642\u0644\u0645", "\u0642\u06D5\u0644\u06D5\u0645", "Style"] },
@@ -21420,30 +21420,30 @@ ${u("nameLines")}
       { a: [240, 214], l: [60, 262], n: ["\u062A\u062E\u062A \u0627\u0644\u0632\u0647\u0631\u0629", "\u06A9\u0648\u0631\u0633\u06CC\u06CC\u0627 \u06AF\u0648\u0644\u06CE", "Receptacle"] }
     ]
   });
-  C({
+  M({
     id: "bio-leaf",
     w: 520,
     h: 330,
     title: ["\u0645\u0642\u0637\u0639 \u0639\u0631\u0636\u064A \u0641\u064A \u0648\u0631\u0642\u0629 \u0646\u0628\u0627\u062A", "\u0628\u0695\u06CC\u0646\u0627 \u0644\u06D5\u0631\u0632\u06CC \u062F \u06AF\u06D5\u0644\u0627\u06CC\u06D5\u06A9\u06CE \u062F\u0627", "Leaf cross-section"],
     body: () => {
-      let t = p(40, 38, 380, 7, { f: "#fde68a", w: 0 });
-      for (let i = 0; i < 11; i++) t += p(40 + i * 34.5, 45, 34.5, 27, { f: "#bbf7d0", c: "#15803d", w: 1.4 });
-      for (let i = 0; i < 15; i++) {
-        const w = 40 + i * 25.3;
-        t += p(w, 72, 25.3, 62, { r: 9, f: "#86efac", c: "#15803d", w: 1.4 }) + [88, 106, 122].map((g) => b(w + 12.6, g, 3.6, { f: "#15803d", w: 0 })).join("");
+      let e = g(40, 38, 380, 7, { f: "#fde68a", w: 0 });
+      for (let m = 0; m < 11; m++) e += g(40 + m * 34.5, 45, 34.5, 27, { f: "#bbf7d0", c: "#15803d", w: 1.4 });
+      for (let m = 0; m < 15; m++) {
+        const v = 40 + m * 25.3;
+        e += g(v, 72, 25.3, 62, { r: 9, f: "#86efac", c: "#15803d", w: 1.4 }) + [88, 106, 122].map((j) => s(v + 12.6, j, 3.6, { f: "#15803d", w: 0 })).join("");
       }
-      const e = [[70, 152], [118, 160], [168, 150], [250, 156], [300, 150], [350, 158], [398, 152], [90, 188], [148, 192], [260, 190], [314, 186], [372, 192], [60, 212], [120, 216], [388, 214]];
-      e.forEach(([i, w]) => {
-        t += P(i, w, 22, 14, { f: "#a7f3d0", c: "#15803d", w: 1.4 });
+      const c = [[70, 152], [118, 160], [168, 150], [250, 156], [300, 150], [350, 158], [398, 152], [90, 188], [148, 192], [260, 190], [314, 186], [372, 192], [60, 212], [120, 216], [388, 214]];
+      c.forEach(([m, v]) => {
+        e += y(m, v, 22, 14, { f: "#a7f3d0", c: "#15803d", w: 1.4 });
       });
-      t += b(204, 172, 28, { f: "#fef3c7", c: "#a16207", w: 2.2 }) + [[194, 160], [210, 158], [220, 168], [188, 170]].map((i) => b(i[0], i[1], 4.5, { f: "#93c5fd", c: "#1d4ed8", w: 1 })).join("") + [[200, 186], [214, 184]].map((i) => b(i[0], i[1], 4.5, { f: "#fca5a5", c: "#b91c1c", w: 1 })).join("");
-      for (let i = 0; i < 11; i++) {
-        const w = 40 + i * 34.5;
-        if (w > 290 && w < 360) continue;
-        t += p(w, 218, 34.5, 25, { f: "#bbf7d0", c: "#15803d", w: 1.4 });
+      e += s(204, 172, 28, { f: "#fef3c7", c: "#a16207", w: 2.2 }) + [[194, 160], [210, 158], [220, 168], [188, 170]].map((m) => s(m[0], m[1], 4.5, { f: "#93c5fd", c: "#1d4ed8", w: 1 })).join("") + [[200, 186], [214, 184]].map((m) => s(m[0], m[1], 4.5, { f: "#fca5a5", c: "#b91c1c", w: 1 })).join("");
+      for (let m = 0; m < 11; m++) {
+        const v = 40 + m * 34.5;
+        if (v > 290 && v < 360) continue;
+        e += g(v, 218, 34.5, 25, { f: "#bbf7d0", c: "#15803d", w: 1.4 });
       }
-      t += P(312, 231, 11, 14, { f: "#4ade80", c: "#166534", w: 2 }) + P(339, 231, 11, 14, { f: "#4ade80", c: "#166534", w: 2 }) + p(40, 243, 380, 6, { f: "#fde68a", w: 0 });
-      return t;
+      e += y(312, 231, 11, 14, { f: "#4ade80", c: "#166534", w: 2 }) + y(339, 231, 11, 14, { f: "#4ade80", c: "#166534", w: 2 }) + g(40, 243, 380, 6, { f: "#fde68a", w: 0 });
+      return e;
     },
     parts: [
       { a: [100, 58], l: [470, 52], n: ["\u0628\u0634\u0631\u0629 \u0639\u0644\u064A\u0627", "\u06A9\u06CE\u0644\u06A9\u0627 \u0633\u06D5\u0631\u06CC", "Upper epidermis"] },
@@ -21454,20 +21454,20 @@ ${u("nameLines")}
       { a: [120, 230], l: [120, 300], n: ["\u0628\u0634\u0631\u0629 \u0633\u0641\u0644\u0649", "\u06A9\u06CE\u0644\u06A9\u0627 \u062E\u0648\u0627\u0631\u06CE", "Lower epidermis"] }
     ]
   });
-  C({
+  M({
     id: "bio-pyramid",
     w: 420,
     h: 320,
     title: ["\u0647\u0631\u0645 \u0627\u0644\u0637\u0627\u0642\u0629", "\u0698\u06CE\u0631\u06AF\u06C6\u0634\u0627 \u0648\u0632\u06D5\u06CC\u06CE", "Energy pyramid"],
     body: () => {
-      const t = (L) => (L - 40) / 240 * 170;
-      const e = [40, 100, 160, 220, 280], i = ["#fca5a5", "#fdba74", "#fde047", "#86efac"], w = ["1", "10", "100", "1000"];
-      let g = "";
-      for (let L = 0; L < 4; L++) {
-        const R = e[L], u = e[L + 1], T = 210;
-        g += Q(`${A.H.f1(T - t(R))},${R} ${A.H.f1(T + t(R))},${R} ${A.H.f1(T + t(u))},${u} ${A.H.f1(T - t(u))},${u}`, { f: i[L], w: 2.6 }) + n(T, (R + u) / 2 + 7, w[L], { s: 20, b: 1 });
+      const e = (F) => (F - 40) / 240 * 170;
+      const c = [40, 100, 160, 220, 280], m = ["#fca5a5", "#fdba74", "#fde047", "#86efac"], v = ["1", "10", "100", "1000"];
+      let j = "";
+      for (let F = 0; F < 4; F++) {
+        const q = c[F], S = c[F + 1], K = 210;
+        j += _(`${P.H.f1(K - e(q))},${q} ${P.H.f1(K + e(q))},${q} ${P.H.f1(K + e(S))},${S} ${P.H.f1(K - e(S))},${S}`, { f: m[F], w: 2.6 }) + i(K, (q + S) / 2 + 7, v[F], { s: 20, b: 1 });
       }
-      return g;
+      return j;
     },
     parts: [
       { a: [210, 250], l: [400, 250], n: ["\u0645\u0646\u062A\u062C\u0627\u062A", "\u0628\u06D5\u0631\u0647\u06D5\u0645\u0647\u06CE\u0646\u06D5\u0631", "Producers"] },
@@ -21476,12 +21476,12 @@ ${u("nameLines")}
       { a: [210, 78], l: [400, 70], n: ["\u0645\u0633\u062A\u0647\u0644\u0643\u0627\u062A \u062B\u0627\u0644\u062B\u064A\u0629", "\u062E\u0648\u0627\u0631\u0646\u06A9\u06D5\u0631\u06CE\u0646 \u0633\u06CE\u06CC\u06CE", "Tertiary consumers"] }
     ]
   });
-  C({
+  M({
     id: "bio-eye",
     w: 520,
     h: 330,
     title: ["\u0627\u0644\u0639\u064A\u0646 \u0627\u0644\u0628\u0634\u0631\u064A\u0629", "\u0686\u0627\u06A4\u06CE \u0645\u0631\u06C6\u06A4\u06CC", "Human eye"],
-    body: () => y(26, 128, 110, 140, { c: "#f59e0b", w: 2, h: 9 }) + y(26, 192, 110, 180, { c: "#f59e0b", w: 2, h: 9 }) + b(255, 165, 100, { f: "#fff", c: "#374151", w: 4 }) + b(255, 165, 91, { f: "#e0f2fe", c: "#7dd3fc", w: 1.4 }) + f("M168,100 Q104,165 168,230", { f: "#e0f2fe", c: "#0ea5e9", w: 4 }) + f("M178,96 L196,96 L196,128 L178,124 Z", { f: "#a16207", c: "#713f12", w: 1.6 }) + f("M178,234 L196,234 L196,202 L178,206 Z", { f: "#a16207", c: "#713f12", w: 1.6 }) + P(196, 165, 15, 40, { f: "#bae6fd", c: "#0369a1", w: 2.4 }) + W(255, 165, 90, -58, 58, { c: "#dc2626", w: 7 }) + b(345, 165, 5, { f: _, c: "#a16207", w: 1.4 }) + f("M335,192 L430,222", { c: "#713f12", w: 24 }) + f("M335,192 L430,222", { c: "#fde68a", w: 19 }),
+    body: () => C(26, 128, 110, 140, { c: "#f59e0b", w: 2, h: 9 }) + C(26, 192, 110, 180, { c: "#f59e0b", w: 2, h: 9 }) + s(255, 165, 100, { f: "#fff", c: "#374151", w: 4 }) + s(255, 165, 91, { f: "#e0f2fe", c: "#7dd3fc", w: 1.4 }) + d("M168,100 Q104,165 168,230", { f: "#e0f2fe", c: "#0ea5e9", w: 4 }) + d("M178,96 L196,96 L196,128 L178,124 Z", { f: "#a16207", c: "#713f12", w: 1.6 }) + d("M178,234 L196,234 L196,202 L178,206 Z", { f: "#a16207", c: "#713f12", w: 1.6 }) + y(196, 165, 15, 40, { f: "#bae6fd", c: "#0369a1", w: 2.4 }) + Y(255, 165, 90, -58, 58, { c: "#dc2626", w: 7 }) + s(345, 165, 5, { f: G, c: "#a16207", w: 1.4 }) + d("M335,192 L430,222", { c: "#713f12", w: 24 }) + d("M335,192 L430,222", { c: "#fde68a", w: 19 }),
     parts: [
       { a: [128, 140], l: [50, 80], n: ["\u0627\u0644\u0642\u0631\u0646\u064A\u0629", "\u0642\u06C6\u0631\u0646\u06CC\u0627", "Cornea"] },
       { a: [186, 102], l: [160, 32], n: ["\u0627\u0644\u0642\u0632\u062D\u064A\u0629", "\u0626\u0627\u06CC\u0631\u06CC\u0633", "Iris"] },
@@ -21492,31 +21492,267 @@ ${u("nameLines")}
       { a: [255, 66], l: [340, 28], n: ["\u0627\u0644\u0635\u0644\u0628\u0629", "\u0633\u06A9\u0644\u06CE\u0631\u0627", "Sclera"] }
     ]
   });
+  M({
+    id: "bio-endoplasmic-reticulum",
+    w: 560,
+    h: 340,
+    title: ["\u0627\u0644\u0634\u0628\u0643\u0629 \u0627\u0644\u0625\u0646\u062F\u0648\u0628\u0644\u0627\u0632\u0645\u064A\u0629", "\u0646\u0627\u0648\u06D5\u0646\u062F\u06D5\u067E\u0644\u0627\u0632\u0645\u06D5\u062A\u0648\u0695", "Endoplasmic reticulum"],
+    body: () => {
+      const e = (m, v) => d(`M${m},${v} q14,-12 28,0 t28,0 t28,0 t28,0 t28,0`, { c: "#0d9488", w: 3.2 });
+      const c = (m, v) => [0, 1, 2, 3, 4, 5].map((j) => s(m + j * 28 + 6, v - 4, 3, { f: "#111827", w: 0 })).join("");
+      return s(72, 180, 40, { f: H, c: "#6d28d9", w: 2.6 }) + s(72, 180, 12, { f: "#6d28d9", w: 0 }) + e(120, 110) + c(120, 110) + e(120, 150) + c(120, 150) + e(120, 190) + c(120, 190) + d("M400,250 q30,-46 66,-26 q36,20 74,-8", { c: "#ca8a04", w: 8 }) + d("M420,290 q26,-34 58,-18 q30,14 62,-6", { c: "#ca8a04", w: 8 }) + d("M430,230 q20,-26 44,-14", { c: "#ca8a04", w: 8 }) + s(392, 244, 7, { f: G, c: "#a16207", w: 1.6 });
+    },
+    parts: [
+      { a: [260, 110], l: [330, 30], n: ["\u0627\u0644\u0634\u0628\u0643\u0629 \u0627\u0644\u062E\u0634\u0646\u0629", "\u0646\u0627\u0648\u06D5\u0646\u062F\u06D5\u067E\u0644\u0627\u0632\u0645\u06D5\u062A\u0648\u0695\u0627 \u0632\u0628\u0631", "Rough ER"] },
+      { a: [470, 250], l: [500, 310], n: ["\u0627\u0644\u0634\u0628\u0643\u0629 \u0627\u0644\u0645\u0644\u0633\u0627\u0621", "\u0646\u0627\u0648\u06D5\u0646\u062F\u06D5\u067E\u0644\u0627\u0632\u0645\u06D5\u062A\u0648\u0695\u0627 \u0646\u06D5\u0631\u0645", "Smooth ER"] },
+      { a: [182, 106], l: [90, 40], n: ["\u0631\u064A\u0628\u0648\u0633\u0648\u0645", "\u0695\u0627\u06CC\u0628\u06C6\u0633\u06C6\u0645", "Ribosome"] },
+      { a: [72, 180], l: [60, 300], n: ["\u0627\u0644\u0646\u0648\u0627\u0629", "\u0646\u0627\u0648\u06A9", "Nucleus"] }
+    ]
+  });
+  M({
+    id: "bio-mitochondrion",
+    w: 520,
+    h: 320,
+    title: ["\u0627\u0644\u0645\u064A\u062A\u0648\u0643\u0648\u0646\u062F\u0631\u064A\u0627", "\u0645\u0627\u06CC\u062A\u06C6\u06A9\u06C6\u0646\u062F\u0631\u06CC\u0627", "Mitochondrion"],
+    body: () => {
+      const e = (c) => d(`M${c},92 q14,22 0,44 q-14,22 0,44 q14,22 0,44`, { c: "#c2410c", w: 2.2 });
+      return y(260, 160, 190, 92, { f: "#ffedd5", c: "#c2410c", w: 3 }) + y(260, 160, 178, 82, { c: "#c2410c", w: 1.6 }) + e(175) + e(220) + e(265) + e(310) + e(355) + [[150, 210], [210, 110], [330, 210], [390, 130], [250, 235]].map((c) => s(c[0], c[1], 3.4, { f: "#dc2626", w: 0 })).join("");
+    },
+    parts: [
+      { a: [260, 68], l: [260, 22], n: ["\u0627\u0644\u063A\u0634\u0627\u0621 \u0627\u0644\u062E\u0627\u0631\u062C\u064A", "\u067E\u06D5\u0631\u062F\u06D5\u06CC\u06CE \u062F\u06D5\u0631\u06A4\u06D5", "Outer membrane"] },
+      { a: [310, 150], l: [470, 80], n: ["\u0627\u0644\u062B\u0646\u064A\u0627\u062A", "\u06A9\u0631\u06CC\u0633\u062A\u0627", "Cristae"] },
+      { a: [420, 130], l: [470, 220], n: ["\u0627\u0644\u063A\u0634\u0627\u0621 \u0627\u0644\u062F\u0627\u062E\u0644\u064A", "\u067E\u06D5\u0631\u062F\u06D5\u06CC\u06CE \u0646\u0627\u06A4\u062E\u06C6\u06CC\u06CC", "Inner membrane"] },
+      { a: [250, 235], l: [80, 290], n: ["\u0627\u0644\u062D\u0634\u0648\u0629", "\u0645\u0627\u062A\u0631\u06CC\u06A9\u0633", "Matrix"] }
+    ]
+  });
+  M({
+    id: "bio-golgi",
+    w: 520,
+    h: 330,
+    title: ["\u062C\u0647\u0627\u0632 \u063A\u0648\u0644\u062C\u064A", "\u062F\u06D5\u0632\u06AF\u06D5\u06CC\u06CE \u06AF\u06C6\u0644\u062C\u06CC", "Golgi apparatus"],
+    body: () => {
+      let e = "";
+      for (let c = 0; c < 5; c++) e += d(`M150,${118 + c * 20} Q260,${92 + c * 20} 370,${118 + c * 20}`, { c: "#b45309", w: 11 });
+      return e + s(196, 82, 7, { f: G, c: "#a16207", w: 1.6 }) + s(238, 72, 6, { f: G, c: "#a16207", w: 1.6 }) + s(296, 76, 8, { f: G, c: "#a16207", w: 1.6 }) + s(218, 262, 12, { f: G, c: "#a16207", w: 1.8 }) + s(284, 272, 15, { f: G, c: "#a16207", w: 1.8 }) + s(336, 254, 10, { f: G, c: "#a16207", w: 1.8 });
+    },
+    parts: [
+      { a: [260, 158], l: [260, 22], n: ["\u0627\u0644\u0635\u0647\u0627\u0631\u064A\u062C", "\u0633\u06CC\u0633\u062A\u06CE\u0631\u0646\u0627", "Cisternae"] },
+      { a: [238, 72], l: [110, 40], n: ["\u062D\u0648\u064A\u0635\u0644\u0627\u062A \u0635\u063A\u064A\u0631\u0629", "\u06A4\u06CE\u0632\u06CC\u06A9\u06B5\u06CE\u0646 \u0628\u0686\u0648\u0648\u06A9", "Small vesicles"] },
+      { a: [284, 272], l: [440, 300], n: ["\u062D\u0648\u064A\u0635\u0644\u0627\u062A \u0625\u0641\u0631\u0627\u0632\u064A\u0629", "\u06A4\u06CE\u0632\u06CC\u06A9\u06B5\u06CE\u0646 \u062F\u06D5\u0631\u062F\u0627\u0646\u06CE", "Secretory vesicles"] }
+    ]
+  });
+  M({
+    id: "bio-nucleus",
+    w: 480,
+    h: 360,
+    title: ["\u0627\u0644\u0646\u0648\u0627\u0629", "\u0646\u0627\u0648\u06A9", "Nucleus"],
+    body: () => s(240, 185, 122, { f: "#dbeafe", c: "#1d4ed8", w: 3 }) + s(240, 185, 113, { c: "#1d4ed8", w: 1.4 }) + [[140, 120], [340, 120], [135, 245], [345, 245], [240, 306]].map((e) => s(e[0], e[1], 2.2, { f: "#1d4ed8", w: 0 })).join("") + d("M175,150 q22,-18 44,0 q20,16 40,-2", { c: "#7c3aed", w: 2.4 }) + d("M170,200 q25,16 50,0 q22,-14 42,2", { c: "#7c3aed", w: 2.4 }) + d("M185,250 q20,-14 42,0 q18,12 36,-2", { c: "#7c3aed", w: 2.4 }) + d("M280,120 q18,16 36,4 q16,-10 30,4", { c: "#7c3aed", w: 2.4 }) + s(275, 165, 26, { f: "#6d28d9", c: "#4c1d95", w: 2.2 }),
+    parts: [
+      { a: [240, 63], l: [240, 20], n: ["\u0627\u0644\u063A\u0644\u0627\u0641 \u0627\u0644\u0646\u0648\u0648\u064A", "\u0646\u0627\u0648\u06A9\u06D5\u0628\u06D5\u0631\u06AF", "Nuclear envelope"] },
+      { a: [180, 240], l: [70, 310], n: ["\u0627\u0644\u0633\u0627\u0626\u0644 \u0627\u0644\u0646\u0648\u0648\u064A", "\u0646\u0627\u0648\u06A9\u06D5\u067E\u0644\u0627\u0632\u0645", "Nucleoplasm"] },
+      { a: [200, 145], l: [60, 90], n: ["\u0627\u0644\u0643\u0631\u0648\u0645\u0627\u062A\u064A\u0646", "\u06A9\u0631\u06C6\u0645\u0627\u062A\u06CC\u0646", "Chromatin"] },
+      { a: [275, 165], l: [400, 310], n: ["\u0627\u0644\u0646\u0648\u064A\u0629", "\u0646\u0627\u0648\u06A9\u06C6\u06A9\u06D5", "Nucleolus"] }
+    ]
+  });
+  M({
+    id: "bio-ribosome",
+    w: 440,
+    h: 320,
+    title: ["\u0627\u0644\u0631\u064A\u0628\u0648\u0633\u0648\u0645", "\u0695\u0627\u06CC\u0628\u06C6\u0633\u06C6\u0645", "Ribosome"],
+    body: () => a(50, 168, 390, 168, { c: "#1d4ed8", w: 3 }) + y(220, 225, 115, 58, { f: "#fca5a5", c: "#b91c1c", w: 2.6 }) + y(220, 225, 100, 46, { c: "#f87171", w: 1.4 }) + y(220, 118, 72, 40, { f: "#fca5a5", c: "#b91c1c", w: 2.6 }) + [[318, 198], [332, 222], [306, 242]].map((e) => s(e[0], e[1], 4.5, { f: "#f59e0b", c: "#92400e", w: 1.2 })).join(""),
+    parts: [
+      { a: [300, 240], l: [380, 290], n: ["\u0627\u0644\u0648\u062D\u062F\u0629 \u0627\u0644\u0643\u0628\u064A\u0631\u0629", "\u0698\u06CE\u0631\u0626\u06D5\u0646\u062F\u0627\u0645\u0627 \u0645\u06D5\u0632\u0646", "Large subunit"] },
+      { a: [160, 110], l: [150, 30], n: ["\u0627\u0644\u0648\u062D\u062F\u0629 \u0627\u0644\u0635\u063A\u064A\u0631\u0629", "\u0698\u06CE\u0631\u0626\u06D5\u0646\u062F\u0627\u0645\u0627 \u0628\u0686\u0648\u0648\u06A9", "Small subunit"] },
+      { a: [120, 168], l: [220, 300], n: ["mRNA", "mRNA", "mRNA"] }
+    ]
+  });
+  M({
+    id: "bio-centrosome",
+    w: 440,
+    h: 320,
+    title: ["\u0627\u0644\u062C\u0633\u064A\u0645 \u0627\u0644\u0645\u0631\u0643\u0632\u064A", "\u0633\u06D5\u0646\u062A\u0695\u06C6\u0633\u06C6\u0645", "Centrosome"],
+    body: () => {
+      let e = g(80, 120, 190, 52, { r: 12, f: "#fef3c7", c: "#a16207", w: 2.4 });
+      [110, 140, 170, 200, 230].forEach((c) => {
+        e += a(c, 124, c, 168, { c: "#a16207", w: 1.6 });
+      });
+      e += g(250, 185, 52, 110, { r: 12, f: "#fef3c7", c: "#a16207", w: 2.4 });
+      [205, 225, 245, 265, 285].forEach((c) => {
+        e += a(254, c, 298, c, { c: "#a16207", w: 1.6 });
+      });
+      return e;
+    },
+    parts: [
+      { a: [175, 146], l: [175, 40], n: ["\u0627\u0644\u0645\u0631\u064A\u0643\u0632", "\u0633\u06D5\u0646\u062A\u0695\u06CC\u06C6\u0644", "Centriole"] },
+      { a: [276, 240], l: [400, 290], n: ["\u0627\u0644\u062C\u0633\u064A\u0645 \u0627\u0644\u0645\u0631\u0643\u0632\u064A", "\u0633\u06D5\u0646\u062A\u0695\u06C6\u0633\u06C6\u0645", "Centrosome"] },
+      { a: [110, 170], l: [60, 280], n: ["\u0623\u0646\u064A\u0628\u064A\u0628\u0627\u062A \u062F\u0642\u064A\u0642\u0629", "\u0628\u06C6\u0631\u06CC\u0686\u06A9\u06D5\u06CC\u06CE\u0646 \u0647\u0648\u06CC\u0631", "Microtubules"] }
+    ]
+  });
+  M({
+    id: "bio-microtubules",
+    w: 520,
+    h: 280,
+    title: ["\u0627\u0644\u0623\u0646\u064A\u0628\u064A\u0628\u0627\u062A \u0627\u0644\u062F\u0642\u064A\u0642\u0629", "\u0628\u06C6\u0631\u06CC\u0686\u06A9\u06D5\u06CC\u06CE\u0646 \u0647\u0648\u06CC\u0631", "Microtubules"],
+    body: () => {
+      let e = a(145, 206, 430, 100, { c: "#2563eb", w: 30 }) + a(145, 206, 430, 100, { c: "#bfdbfe", w: 21 });
+      e += y(430, 100, 11, 17, { f: "#dbeafe", c: "#2563eb", w: 2, rot: -20 }) + y(430, 100, 5.5, 9, { f: "#fff", c: "#2563eb", w: 1.4, rot: -20 });
+      e += s(115, 212, 32, { f: "#bfdbfe", c: "#2563eb", w: 2.6 }) + s(115, 212, 19, { f: "#fff", c: "#2563eb", w: 2 });
+      for (let c = 0; c < 12; c++) {
+        const m = c * 30 * Math.PI / 180;
+        e += s(115 + 25.5 * Math.cos(m), 212 + 25.5 * Math.sin(m), 3.4, { f: "#2563eb", w: 0 });
+      }
+      return e;
+    },
+    parts: [
+      { a: [290, 153], l: [260, 30], n: ["\u0623\u0646\u064A\u0628\u064A\u0628\u0629 \u062F\u0642\u064A\u0642\u0629", "\u0628\u06C6\u0631\u06CC\u0686\u06A9\u06D5\u06CC\u0627 \u0647\u0648\u06CC\u0631", "Microtubule"] },
+      { a: [430, 100], l: [470, 50], n: ["\u062A\u062C\u0648\u064A\u0641 \u062F\u0627\u062E\u0644\u064A", "\u06A9\u0648\u0646\u0627 \u0646\u0627\u06A4\u062E\u06C6\u06CC\u06CC", "Hollow lumen"] },
+      { a: [140, 212], l: [90, 262], n: ["\u062A\u0648\u0628\u0648\u0644\u064A\u0646", "\u062A\u0648\u0628\u0648\u0644\u06CC\u0646", "Tubulin"] },
+      { a: [97, 230], l: [310, 262], n: ["\u0645\u0642\u0637\u0639 \u0639\u0631\u0636\u064A", "\u0628\u0695\u06CC\u0646\u0627 \u0644\u06D5\u0631\u0632\u06CC", "Cross-section"] }
+    ]
+  });
+  M({
+    id: "bio-vacuole",
+    w: 520,
+    h: 340,
+    title: ["\u0627\u0644\u0641\u062C\u0648\u0629 \u0627\u0644\u0639\u0635\u0627\u0631\u064A\u0629", "\u06A9\u06D5\u0644\u06CC\u0646\u0627 \u062E\u0627\u0646\u06D5\u06CC\u06CE", "Vacuole"],
+    body: () => g(90, 40, 340, 260, { r: 24, f: "#f0fdf4", c: "#15803d", w: 7 }) + g(102, 52, 316, 236, { r: 18, c: "#86efac", w: 1.6 }) + y(260, 170, 128, 92, { f: "#bfdbfe", c: "#2563eb", w: 2.6 }) + s(150, 92, 18, { f: H, c: "#6d28d9", w: 2.2 }) + s(148, 90, 6, { f: "#6d28d9", w: 0 }) + y(382, 92, 24, 12, { f: "#4ade80", c: "#166534", w: 2 }),
+    parts: [
+      { a: [260, 170], l: [260, 322], n: ["\u0627\u0644\u0641\u062C\u0648\u0629 \u0627\u0644\u0639\u0635\u0627\u0631\u064A\u0629", "\u06A9\u06D5\u0644\u06CC\u0646\u0627 \u062E\u0627\u0646\u06D5\u06CC\u06CE", "Central vacuole"] },
+      { a: [378, 196], l: [470, 260], n: ["\u063A\u0634\u0627\u0621 \u0627\u0644\u0641\u062C\u0648\u0629", "\u062A\u06C6\u0646\u06C6\u067E\u0644\u0627\u0633\u062A", "Tonoplast"] },
+      { a: [300, 140], l: [470, 80], n: ["\u0639\u0635\u0627\u0631\u0629 \u0627\u0644\u0641\u062C\u0648\u0629", "\u0634\u0644\u06D5\u06CC\u06CE \u06A9\u06D5\u0644\u06CC\u0646\u06CE", "Cell sap"] },
+      { a: [90, 170], l: [40, 170], n: ["\u062C\u062F\u0627\u0631 \u0627\u0644\u062E\u0644\u064A\u0629", "\u062F\u06CC\u0648\u0627\u0631\u06CC \u062E\u0627\u0646\u06D5\u06CC\u06CE", "Cell wall"] }
+    ]
+  });
+  M({
+    id: "bio-cell-membrane",
+    w: 560,
+    h: 320,
+    title: ["\u063A\u0634\u0627\u0621 \u0627\u0644\u062E\u0644\u064A\u0629", "\u067E\u06D5\u0631\u062F\u06D5\u06CC\u0627 \u062E\u0627\u0646\u06D5\u06CC\u06CE", "Cell membrane"],
+    body: () => {
+      const e = (m, v) => v ? s(m, 120, 9, { f: "#fbbf24", c: "#92400e", w: 1.8 }) + d(`M${m - 4},129 q-3,18 2,34`, { c: "#92400e", w: 2 }) + d(`M${m + 4},129 q3,18 -2,34`, { c: "#92400e", w: 2 }) : s(m, 200, 9, { f: "#fbbf24", c: "#92400e", w: 1.8 }) + d(`M${m - 4},191 q-3,-18 2,-34`, { c: "#92400e", w: 2 }) + d(`M${m + 4},191 q3,-18 -2,-34`, { c: "#92400e", w: 2 });
+      let c = "";
+      [80, 130, 180, 230, 380, 430, 480].forEach((m) => {
+        c += e(m, true) + e(m, false);
+      });
+      return c + g(283, 102, 36, 116, { r: 16, f: "#93c5fd", c: "#1d4ed8", w: 2.4 }) + a(301, 108, 301, 212, { c: "#1d4ed8", w: 2 }) + y(425, 92, 20, 12, { f: "#f9a8d4", c: "#be185d", w: 2 }) + s(255, 160, 4, { f: G, c: "#a16207", w: 1 }) + s(350, 165, 4, { f: G, c: "#a16207", w: 1 });
+    },
+    parts: [
+      { a: [150, 120], l: [150, 28], n: ["\u0637\u0628\u0642\u0629 \u0641\u0648\u0633\u0641\u0648\u0644\u064A\u0628\u064A\u062F \u0645\u0632\u062F\u0648\u062C\u0629", "\u0686\u06CC\u0646\u0627 \u062F\u0648\u0642\u0627\u062A\u06CC\u0627 \u0641\u06C6\u0633\u0641\u06C6\u0644\u06CC\u067E\u06CC\u062F\u06CE", "Phospholipid bilayer"] },
+      { a: [301, 160], l: [420, 40], n: ["\u0628\u0631\u0648\u062A\u064A\u0646 \u0645\u062F\u0645\u062C", "\u067E\u0695\u06C6\u062A\u06CC\u0646\u06CE \u062A\u06CE\u06A9\u06D5\u0644", "Integral protein"] },
+      { a: [200, 120], l: [180, 282], n: ["\u0631\u0623\u0633 \u0627\u0644\u0641\u0648\u0633\u0641\u0648\u0644\u064A\u0628\u064A\u062F", "\u0633\u06D5\u0631\u06CE \u0641\u06C6\u0633\u0641\u06C6\u0644\u06CC\u067E\u06CC\u062F\u06CE", "Phospholipid head"] },
+      { a: [232, 150], l: [330, 282], n: ["\u0630\u064A\u0644 \u0627\u0644\u0641\u0648\u0633\u0641\u0648\u0644\u064A\u0628\u064A\u062F", "\u06A9\u0644\u06A9\u06CE \u0641\u06C6\u0633\u0641\u06C6\u0644\u06CC\u067E\u06CC\u062F\u06CE", "Phospholipid tail"] }
+    ]
+  });
+  const t = (e, c, m, v) => `<g transform="rotate(${m} ${e} ${c})">${a(e - 11, c - 13, e + 11, c + 13, { c: v, w: 7 })}${a(e + 11, c - 13, e - 11, c + 13, { c: v, w: 7 })}</g>`;
+  const n = (e, c, m, v) => `<g transform="rotate(${m} ${e} ${c})">${a(e, c - 14, e, c + 14, { c: v, w: 7 })}</g>`;
+  const w = (e, c) => s(e, c, 4.5, { f: "#111827", w: 0 }) + a(e - 10, c, e + 10, c, { c: "#111827", w: 1.6 }) + a(e, c - 10, e, c + 10, { c: "#111827", w: 1.6 }) + a(e - 7, c - 7, e + 7, c + 7, { c: "#111827", w: 1.6 }) + a(e - 7, c + 7, e + 7, c - 7, { c: "#111827", w: 1.6 });
+  const $ = (e, c, m, v) => a(e, c, m, v, { c: "#6b7280", w: 1.5, d: "4 4" });
+  const A = (e, c, m) => s(e, c, m, { f: "#fce7f3", c: "#be185d", w: 3 });
+  const R = (e, c, m) => s(e, c, m, { f: "#fef9c3", c: "#a16207", w: 2.4 });
+  const O = (e, c) => d(`M${e},${c} q18,-16 36,-2 q16,12 30,-2`, { c: "#7c3aed", w: 2.2 });
+  M({
+    id: "bio-mitosis-prophase",
+    w: 480,
+    h: 340,
+    title: ["\u0627\u0644\u0637\u0648\u0631 \u0627\u0644\u062A\u0645\u0647\u064A\u062F\u064A (\u0627\u0644\u0645\u0631\u062D\u0644\u0629 1)", "\u0648\u06CE\u0646\u06D5\u06CC\u06CE \u0626\u06CE\u06A9\u06CE \u2014 \u067E\u0631\u06C6\u0641\u0627\u0632", "Prophase (stage 1)"],
+    body: () => A(240, 180, 130) + R(240, 180, 85) + O(185, 150) + O(180, 185) + O(195, 215) + O(225, 125) + O(240, 205) + w(240, 68),
+    parts: [
+      { a: [210, 145], l: [60, 60], n: ["\u0627\u0644\u0643\u0631\u0648\u0645\u0627\u062A\u064A\u0646", "\u06A9\u0631\u06C6\u0645\u0627\u062A\u06CC\u0646", "Chromatin"] },
+      { a: [240, 68], l: [400, 40], n: ["\u0627\u0644\u062C\u0633\u064A\u0645 \u0627\u0644\u0645\u0631\u0643\u0632\u064A", "\u0633\u06D5\u0646\u062A\u0695\u06C6\u0633\u06C6\u0645", "Centrosome"] },
+      { a: [310, 220], l: [430, 200], n: ["\u0627\u0644\u0646\u0648\u0627\u0629", "\u0646\u0627\u0648\u06A9", "Nucleus"] },
+      { a: [150, 270], l: [60, 300], n: ["\u063A\u0634\u0627\u0621 \u0627\u0644\u062E\u0644\u064A\u0629", "\u067E\u06D5\u0631\u062F\u06D5\u06CC\u0627 \u062E\u0627\u0646\u06D5\u06CC\u06CE", "Cell membrane"] }
+    ]
+  });
+  M({
+    id: "bio-mitosis-prometaphase",
+    w: 480,
+    h: 340,
+    title: ["\u0627\u0644\u0645\u0631\u062D\u0644\u0629 \u0627\u0644\u062B\u0627\u0646\u064A\u0629 (\u062A\u0645\u0647\u064A\u062F\u064A \u0645\u062A\u0623\u062E\u0631)", "\u0648\u06CE\u0646\u06D5\u06CC\u06CE \u062F\u0648\u0648\u06CC\u06CE (\u067E\u0631\u06C6\u0645\u06CE\u062A\u0627\u0641\u0627\u0632)", "Prometaphase (stage 2)"],
+    body: () => A(240, 180, 130) + Y(240, 180, 85, 25, 155, { c: "#a16207", w: 1.6, d: "4 4" }) + t(190, 140, 15, "#7c3aed") + t(290, 130, -20, "#eab308") + t(210, 230, 30, "#eab308") + t(300, 220, -10, "#7c3aed") + w(240, 68) + w(240, 292) + $(240, 80, 198, 132) + $(240, 80, 284, 124) + $(240, 280, 216, 236) + $(240, 280, 294, 226),
+    parts: [
+      { a: [190, 140], l: [60, 80], n: ["\u0643\u0631\u0648\u0645\u0648\u0633\u0648\u0645", "\u06A9\u0631\u0648\u0645\u0648\u0633\u0648\u0645", "Chromosome"] },
+      { a: [282, 106], l: [400, 60], n: ["\u0627\u0644\u063A\u0644\u0627\u0641 \u0627\u0644\u0646\u0648\u0648\u064A", "\u0646\u0627\u0648\u06A9\u06D5\u0628\u06D5\u0631\u06AF", "Nuclear envelope"] },
+      { a: [218, 240], l: [420, 240], n: ["\u0623\u0644\u064A\u0627\u0641 \u0627\u0644\u0645\u063A\u0632\u0644", "\u062F\u0627\u0641\u06CE\u0646 \u062A\u06D5\u0634\u06CC\u0644\u06D5\u06CC\u06CE", "Spindle fibres"] },
+      { a: [240, 292], l: [240, 322], n: ["\u0627\u0644\u062C\u0633\u064A\u0645 \u0627\u0644\u0645\u0631\u0643\u0632\u064A", "\u0633\u06D5\u0646\u062A\u0695\u06C6\u0633\u06C6\u0645", "Centrosome"] }
+    ]
+  });
+  M({
+    id: "bio-mitosis-metaphase",
+    w: 480,
+    h: 340,
+    title: ["\u0627\u0644\u0637\u0648\u0631 \u0627\u0644\u0627\u0633\u062A\u0648\u0627\u0626\u064A (\u0627\u0644\u0645\u0631\u062D\u0644\u0629 3)", "\u0648\u06CE\u0646\u06D5\u06CC\u06CE \u0633\u06CC\u06CE\u06CE \u2014 \u0645\u06CE\u062A\u0627\u0641\u0627\u0632", "Metaphase (stage 3)"],
+    body: () => A(240, 180, 130) + y(240, 180, 95, 105, { c: "#9ca3af", w: 1.4, d: "4 4" }) + w(240, 68) + w(240, 292) + $(240, 80, 196, 176) + $(240, 80, 284, 176) + $(240, 280, 196, 184) + $(240, 280, 284, 184) + t(190, 180, 10, "#7c3aed") + t(240, 180, -15, "#eab308") + t(290, 180, 20, "#7c3aed"),
+    parts: [
+      { a: [240, 180], l: [420, 120], n: ["\u0643\u0631\u0648\u0645\u0648\u0633\u0648\u0645", "\u06A9\u0631\u0648\u0645\u0648\u0633\u0648\u0645", "Chromosome"] },
+      { a: [330, 180], l: [420, 240], n: ["\u062E\u0637 \u0627\u0644\u0627\u0633\u062A\u0648\u0627\u0621", "\u0647\u06CE\u0644\u0627 \u06A9\u06D5\u0645\u06D5\u0631\u06CE", "Equator"] },
+      { a: [222, 120], l: [60, 80], n: ["\u0623\u0644\u064A\u0627\u0641 \u0627\u0644\u0645\u063A\u0632\u0644", "\u062F\u0627\u0641\u06CE\u0646 \u062A\u06D5\u0634\u06CC\u0644\u06D5\u06CC\u06CE", "Spindle fibres"] },
+      { a: [240, 68], l: [240, 30], n: ["\u0627\u0644\u062C\u0633\u064A\u0645 \u0627\u0644\u0645\u0631\u0643\u0632\u064A", "\u0633\u06D5\u0646\u062A\u0695\u06C6\u0633\u06C6\u0645", "Centrosome"] }
+    ]
+  });
+  M({
+    id: "bio-mitosis-anaphase",
+    w: 480,
+    h: 340,
+    title: ["\u0637\u0648\u0631 \u0627\u0644\u0627\u0646\u0641\u0635\u0627\u0644 (\u0627\u0644\u0645\u0631\u062D\u0644\u0629 4)", "\u0648\u06CE\u0646\u06D5\u06CC\u06CE \u0686\u0627\u0631\u06CE \u2014 \u0626\u06D5\u0646\u0627\u0641\u0627\u0632", "Anaphase (stage 4)"],
+    body: () => y(240, 180, 105, 145, { f: "#fce7f3", c: "#be185d", w: 3 }) + y(240, 180, 80, 125, { c: "#9ca3af", w: 1.3, d: "4 4" }) + w(240, 48) + w(240, 312) + $(210, 60, 210, 300) + $(270, 60, 270, 300) + n(215, 95, 12, "#7c3aed") + n(255, 85, -15, "#eab308") + n(280, 100, 25, "#7c3aed") + n(215, 265, -12, "#eab308") + n(255, 275, 15, "#7c3aed") + n(280, 260, -25, "#eab308"),
+    parts: [
+      { a: [255, 85], l: [400, 60], n: ["\u0643\u0631\u0648\u0645\u0627\u062A\u064A\u062F\u0627\u062A", "\u06A9\u0631\u0648\u0645\u0627\u062A\u06CC\u062F", "Chromatids"] },
+      { a: [210, 180], l: [60, 180], n: ["\u0623\u0644\u064A\u0627\u0641 \u0627\u0644\u0645\u063A\u0632\u0644", "\u062F\u0627\u0641\u06CE\u0646 \u062A\u06D5\u0634\u06CC\u0644\u06D5\u06CC\u06CE", "Spindle fibres"] },
+      { a: [240, 48], l: [380, 30], n: ["\u0627\u0644\u062C\u0633\u064A\u0645 \u0627\u0644\u0645\u0631\u0643\u0632\u064A", "\u0633\u06D5\u0646\u062A\u0695\u06C6\u0633\u06C6\u0645", "Centrosome"] },
+      { a: [135, 180], l: [40, 120], n: ["\u063A\u0634\u0627\u0621 \u0627\u0644\u062E\u0644\u064A\u0629", "\u067E\u06D5\u0631\u062F\u06D5\u06CC\u0627 \u062E\u0627\u0646\u06D5\u06CC\u06CE", "Cell membrane"] }
+    ]
+  });
+  M({
+    id: "bio-mitosis-telophase",
+    w: 520,
+    h: 340,
+    title: ["\u0627\u0644\u0637\u0648\u0631 \u0627\u0644\u0646\u0647\u0627\u0626\u064A (\u0627\u0644\u0645\u0631\u062D\u0644\u0629 5)", "\u0648\u06CE\u0646\u06D5\u06CC\u06CE \u067E\u06CE\u0646\u062C\u06CE \u2014 \u062A\u06CE\u0644\u06C6\u0641\u0627\u0632", "Telophase (stage 5)"],
+    body: () => A(170, 170, 80) + A(350, 170, 80) + R(170, 170, 48) + R(350, 170, 48) + O(145, 155) + O(150, 185) + O(325, 155) + O(330, 185),
+    parts: [
+      { a: [170, 170], l: [80, 300], n: ["\u0646\u0648\u0627\u0629 \u062C\u062F\u064A\u062F\u0629", "\u0646\u0627\u06A4\u06A9\u06CE \u0646\u0648\u06CC", "New nucleus"] },
+      { a: [350, 250], l: [430, 300], n: ["\u062E\u0644\u064A\u062A\u0627\u0646 \u062C\u062F\u064A\u062F\u062A\u0627\u0646", "\u062F\u0648 \u062E\u0627\u0646\u06D5\u06CC\u06CE\u0646 \u0646\u0648\u06CC", "Two new cells"] },
+      { a: [360, 160], l: [430, 80], n: ["\u0627\u0644\u0643\u0631\u0648\u0645\u0627\u062A\u064A\u0646", "\u06A9\u0631\u06C6\u0645\u0627\u062A\u06CC\u0646", "Chromatin"] }
+    ]
+  });
+  M({
+    id: "bio-mitosis-sequence",
+    w: 580,
+    h: 230,
+    title: ["\u062A\u0633\u0644\u0633\u0644 \u0627\u0644\u0627\u0646\u0642\u0633\u0627\u0645", "\u0695\u06CE\u0632\u06D5\u06CC\u0627 \u062F\u0627\u0628\u06D5\u0634\u0628\u0648\u0648\u0646\u06CE", "Mitosis sequence"],
+    body: () => {
+      const e = (m, v) => s(m, 100, 27, { f: "#fce7f3", c: "#be185d", w: 2.4 }) + v;
+      const c = (m) => C(m, 100, m + 22, 100, { c: "#1d4ed8", w: 2.4, h: 10 });
+      return e(52, s(52, 100, 15, { f: "#fef9c3", c: "#a16207", w: 1.6 }) + d("M44,96 q8,-7 16,-1 q7,5 13,-1", { c: "#7c3aed", w: 1.6 })) + c(82) + e(132, t(126, 92, 10, "#7c3aed") + t(140, 108, -15, "#eab308") + w(132, 76)) + c(162) + e(212, t(202, 100, 8, "#7c3aed") + t(222, 100, -12, "#eab308") + $(212, 78, 202, 96) + $(212, 78, 222, 96)) + c(242) + y(292, 100, 20, 28, { f: "#fce7f3", c: "#be185d", w: 2.4 }) + n(286, 82, 10, "#7c3aed") + n(298, 118, -10, "#eab308") + c(322) + e(372, s(364, 100, 10, { f: "#fef9c3", c: "#a16207", w: 1.4 }) + s(380, 100, 10, { f: "#fef9c3", c: "#a16207", w: 1.4 })) + c(402) + s(448, 82, 19, { f: "#fce7f3", c: "#be185d", w: 2.2 }) + s(448, 122, 19, { f: "#fce7f3", c: "#be185d", w: 2.2 }) + s(448, 82, 8, { f: "#fef9c3", c: "#a16207", w: 1.2 }) + s(448, 122, 8, { f: "#fef9c3", c: "#a16207", w: 1.2 }) + i(52, 158, "1", { s: 15, b: 1 }) + i(132, 158, "2", { s: 15, b: 1 }) + i(212, 158, "3", { s: 15, b: 1 }) + i(292, 158, "4", { s: 15, b: 1 }) + i(372, 158, "5", { s: 15, b: 1 }) + i(448, 158, "6", { s: 15, b: 1 });
+    },
+    parts: [
+      { a: [448, 122], l: [470, 200], n: ["\u062E\u0644\u064A\u062A\u0627\u0646 \u062C\u062F\u064A\u062F\u062A\u0627\u0646", "\u062F\u0648 \u062E\u0627\u0646\u06D5\u06CC\u06CE\u0646 \u0646\u0648\u06CC", "Two new cells"] }
+    ]
+  });
 })();
 (function() {
   "use strict";
-  const A = window.__diagrams;
-  const { L: a, R: p, C: b, E: P, P: f, POLY: Q, T: n, ARROW: y, DARROW: W, ANGARC: Z, INK: Y, GRAY: j, LIGHT: M, BLUE: m, BLUE2: I, GREEN: D, YELLOW: V, PINK: _, ORANGE: K, RED: U } = A.H;
-  const H = A.H.f1;
-  const v = (o) => A.add({ cat: "math", ...o });
-  const O = (o) => o * Math.PI / 180;
-  const C = (o, c, t, e, i, w) => {
-    const g = (u) => [o + t * Math.cos(O(u)), c - t * Math.sin(O(u))];
-    const L = g(e), R = g(i);
-    return `<path d="M${o},${c} L${H(L[0])},${H(L[1])} A${t},${t} 0 ${Math.abs(i - e) > 180 ? 1 : 0} 0 ${H(R[0])},${H(R[1])} Z" fill="${w}" stroke="none"/>`;
+  const P = window.__diagrams;
+  const { L: a, R: g, C: s, E: y, P: d, POLY: _, T: i, ARROW: C, DARROW: Y, ANGARC: z, INK: V, GRAY: U, LIGHT: E, BLUE: p, BLUE2: D, GREEN: Z, YELLOW: t0, PINK: G, ORANGE: a0, RED: X } = P.H;
+  const x = P.H.f1;
+  const N = (b) => P.add({ cat: "math", ...b });
+  const H = (b) => b * Math.PI / 180;
+  const M = (b, r, t, n, w, $) => {
+    const A = (e) => [b + t * Math.cos(H(e)), r - t * Math.sin(H(e))];
+    const R = A(n), O = A(w);
+    return `<path d="M${b},${r} L${x(R[0])},${x(R[1])} A${t},${t} 0 ${Math.abs(w - n) > 180 ? 1 : 0} 0 ${x(O[0])},${x(O[1])} Z" fill="${$}" stroke="none"/>`;
   };
-  v({
+  N({
     id: "math-coord",
     w: 420,
     h: 420,
     title: ["\u0627\u0644\u0645\u0633\u062A\u0648\u0649 \u0627\u0644\u0625\u062D\u062F\u0627\u062B\u064A", "\u0626\u0627\u0633\u062A\u06CE \u062F\u06D5\u0633\u062A\u0646\u06CC\u0634\u0627\u0646\u06A9\u0631\u06CC", "Coordinate plane"],
     body: () => {
-      let o = "";
-      for (let c = -5; c <= 5; c++) {
-        o += a(210 + 32 * c, 40, 210 + 32 * c, 380, { c: "#e5e7eb", w: 1 }) + a(50, 210 + 32 * c, 370, 210 + 32 * c, { c: "#e5e7eb", w: 1 });
-        if (c !== 0) o += n(210 + 32 * c, 228, String(c), { s: 12, c: "#374151" }) + n(197, 214 + 32 * -c, String(c), { s: 12, c: "#374151", a: "end" });
+      let b = "";
+      for (let r = -5; r <= 5; r++) {
+        b += a(210 + 32 * r, 40, 210 + 32 * r, 380, { c: "#e5e7eb", w: 1 }) + a(50, 210 + 32 * r, 370, 210 + 32 * r, { c: "#e5e7eb", w: 1 });
+        if (r !== 0) b += i(210 + 32 * r, 228, String(r), { s: 12, c: "#374151" }) + i(197, 214 + 32 * -r, String(r), { s: 12, c: "#374151", a: "end" });
       }
-      return o + y(30, 210, 400, 210, { w: 2.4 }) + y(210, 392, 210, 16, { w: 2.4 }) + n(392, 200, "x", { s: 17, i: 1 }) + n(224, 26, "y", { s: 17, i: 1 }) + n(198, 228, "O", { s: 14, i: 1 });
+      return b + C(30, 210, 400, 210, { w: 2.4 }) + C(210, 392, 210, 16, { w: 2.4 }) + i(392, 200, "x", { s: 17, i: 1 }) + i(224, 26, "y", { s: 17, i: 1 }) + i(198, 228, "O", { s: 14, i: 1 });
     },
     parts: [
       { a: [370, 210], l: [370, 250], n: ["\u0627\u0644\u0645\u062D\u0648\u0631 \u0627\u0644\u0633\u064A\u0646\u064A", "\u062A\u06D5\u0648\u06D5\u0631\u06CE x", "x-axis"] },
@@ -21524,15 +21760,15 @@ ${u("nameLines")}
       { a: [210, 210], l: [150, 300], n: ["\u0646\u0642\u0637\u0629 \u0627\u0644\u0623\u0635\u0644", "\u062E\u0627\u0644\u0627 \u062F\u06D5\u0633\u062A\u067E\u06CE\u06A9\u06CE", "Origin"] }
     ]
   });
-  v({
+  N({
     id: "math-numberline",
     w: 480,
     h: 120,
     title: ["\u062E\u0637 \u0627\u0644\u0623\u0639\u062F\u0627\u062F", "\u0647\u06CE\u0644\u0627 \u0698\u0645\u0627\u0631\u06D5\u06CC\u0627\u0646", "Number line"],
     body: () => {
-      let o = y(240, 55, 462, 55, { w: 2.4 }) + y(240, 55, 18, 55, { w: 2.4 });
-      for (let c = -5; c <= 5; c++) o += a(240 + 40 * c, 46, 240 + 40 * c, 64, { w: c === 0 ? 3 : 2 }) + n(240 + 40 * c, 88, String(c), { s: c === 0 ? 17 : 15, b: c === 0 });
-      return o;
+      let b = C(240, 55, 462, 55, { w: 2.4 }) + C(240, 55, 18, 55, { w: 2.4 });
+      for (let r = -5; r <= 5; r++) b += a(240 + 40 * r, 46, 240 + 40 * r, 64, { w: r === 0 ? 3 : 2 }) + i(240 + 40 * r, 88, String(r), { s: r === 0 ? 17 : 15, b: r === 0 });
+      return b;
     },
     parts: [
       { a: [240, 55], l: [240, 112], n: ["\u0627\u0644\u0635\u0641\u0631", "\u0633\u0641\u0631", "Zero"] },
@@ -21540,12 +21776,12 @@ ${u("nameLines")}
       { a: [120, 46], l: [90, 14], n: ["\u0623\u0639\u062F\u0627\u062F \u0633\u0627\u0644\u0628\u0629", "\u0698\u0645\u0627\u0631\u06D5\u06CC\u06CE\u0646 \u0646\u06D5\u0631\u06CE\u0646\u06CC", "Negative numbers"] }
     ]
   });
-  v({
+  N({
     id: "math-triangle",
     w: 440,
     h: 290,
     title: ["\u0645\u062B\u0644\u062B \u0648\u0627\u0631\u062A\u0641\u0627\u0639\u0647", "\u0633\u06CE\u06AF\u06C6\u0634\u06D5 \u0648 \u0628\u0644\u0646\u062F\u06CC\u06CC\u0627 \u0648\u06CC", "Triangle and its height"],
-    body: () => Q("80,235 360,235 230,50", { f: "#eff6ff", w: 2.8 }) + a(230, 50, 230, 235, { d: "6 5", c: "#dc2626", w: 2 }) + f("M230,215 L250,215 L250,235", { w: 1.8 }) + C(80, 235, 34, 0, 50.9, "#fecaca") + C(360, 235, 34, 125.1, 180, "#bbf7d0") + C(230, 50, 34, -129, -54.9, "#fde68a") + n(64, 254, "A", { s: 18, b: 1 }) + n(378, 254, "B", { s: 18, b: 1 }) + n(230, 38, "C", { s: 18, b: 1 }) + n(242, 256, "D", { s: 15, b: 1 }) + n(306, 136, "a", { s: 17, i: 1 }) + n(140, 136, "b", { s: 17, i: 1 }) + n(150, 256, "c", { s: 17, i: 1 }) + n(244, 150, "h", { s: 17, i: 1, c: "#dc2626" }) + n(114, 228, "\u03B1", { s: 14, i: 1 }) + n(332, 226, "\u03B2", { s: 14, i: 1 }) + n(230, 96, "\u03B3", { s: 14, i: 1 }),
+    body: () => _("80,235 360,235 230,50", { f: "#eff6ff", w: 2.8 }) + a(230, 50, 230, 235, { d: "6 5", c: "#dc2626", w: 2 }) + d("M230,215 L250,215 L250,235", { w: 1.8 }) + M(80, 235, 34, 0, 50.9, "#fecaca") + M(360, 235, 34, 125.1, 180, "#bbf7d0") + M(230, 50, 34, -129, -54.9, "#fde68a") + i(64, 254, "A", { s: 18, b: 1 }) + i(378, 254, "B", { s: 18, b: 1 }) + i(230, 38, "C", { s: 18, b: 1 }) + i(242, 256, "D", { s: 15, b: 1 }) + i(306, 136, "a", { s: 17, i: 1 }) + i(140, 136, "b", { s: 17, i: 1 }) + i(150, 256, "c", { s: 17, i: 1 }) + i(244, 150, "h", { s: 17, i: 1, c: "#dc2626" }) + i(114, 228, "\u03B1", { s: 14, i: 1 }) + i(332, 226, "\u03B2", { s: 14, i: 1 }) + i(230, 96, "\u03B3", { s: 14, i: 1 }),
     parts: [
       { a: [230, 50], l: [310, 24], n: ["\u0631\u0623\u0633 \u0627\u0644\u0645\u062B\u0644\u062B", "\u0633\u06D5\u0631\u06CE \u0633\u06CE\u06AF\u06C6\u0634\u06D5\u06CC\u06CE", "Vertex"] },
       { a: [230, 180], l: [310, 190], n: ["\u0627\u0644\u0627\u0631\u062A\u0641\u0627\u0639", "\u0628\u0644\u0646\u062F\u06CC", "Height"] },
@@ -21554,12 +21790,12 @@ ${u("nameLines")}
       { a: [102, 228], l: [40, 200], n: ["\u0632\u0627\u0648\u064A\u0629", "\u06AF\u06C6\u0634\u06D5", "Angle"] }
     ]
   });
-  v({
+  N({
     id: "math-right-triangle",
     w: 420,
     h: 290,
     title: ["\u0627\u0644\u0645\u062B\u0644\u062B \u0627\u0644\u0642\u0627\u0626\u0645 \u0627\u0644\u0632\u0627\u0648\u064A\u0629", "\u0633\u06CE\u06AF\u06C6\u0634\u06D5\u06CC\u0627 \u06AF\u06C6\u0634\u06D5 \u0695\u0627\u0633\u062A", "Right-angled triangle"],
-    body: () => Q("80,230 330,230 80,70", { f: "#ecfdf5", w: 2.8 }) + f("M80,206 L104,206 L104,230", { w: 1.8 }) + C(330, 230, 42, 147.4, 180, "#bbf7d0") + n(66, 250, "B", { s: 18, b: 1 }) + n(346, 250, "C", { s: 18, b: 1 }) + n(66, 62, "A", { s: 18, b: 1 }) + n(205, 252, "a", { s: 18, i: 1 }) + n(60, 156, "b", { s: 18, i: 1 }) + n(220, 138, "c", { s: 18, i: 1 }) + n(284, 222, "\u03B8", { s: 15, i: 1 }) + n(210, 280, "a\xB2 + b\xB2 = c\xB2", { s: 17, b: 1 }),
+    body: () => _("80,230 330,230 80,70", { f: "#ecfdf5", w: 2.8 }) + d("M80,206 L104,206 L104,230", { w: 1.8 }) + M(330, 230, 42, 147.4, 180, "#bbf7d0") + i(66, 250, "B", { s: 18, b: 1 }) + i(346, 250, "C", { s: 18, b: 1 }) + i(66, 62, "A", { s: 18, b: 1 }) + i(205, 252, "a", { s: 18, i: 1 }) + i(60, 156, "b", { s: 18, i: 1 }) + i(220, 138, "c", { s: 18, i: 1 }) + i(284, 222, "\u03B8", { s: 15, i: 1 }) + i(210, 280, "a\xB2 + b\xB2 = c\xB2", { s: 17, b: 1 }),
     parts: [
       { a: [205, 150], l: [310, 90], n: ["\u0627\u0644\u0648\u062A\u0631", "\u067E\u0634\u062A\u0627 \u06AF\u06C6\u0634\u06D5\u06CC\u0627 \u0695\u0627\u0633\u062A", "Hypotenuse"] },
       { a: [80, 150], l: [30, 110], n: ["\u0636\u0644\u0639 \u0642\u0627\u0626\u0645", "\u0644\u0627\u06CC\u06CE \u0695\u0627\u0633\u062A", "Leg"] },
@@ -21567,12 +21803,12 @@ ${u("nameLines")}
       { a: [304, 224], l: [370, 190], n: ["\u0632\u0627\u0648\u064A\u0629 \u062D\u0627\u062F\u0629", "\u06AF\u06C6\u0634\u06D5\u06CC\u0627 \u062A\u06CC\u0698", "Acute angle"] }
     ]
   });
-  v({
+  N({
     id: "math-circle",
     w: 480,
     h: 320,
     title: ["\u0627\u0644\u062F\u0627\u0626\u0631\u0629 \u0648\u0623\u062C\u0632\u0627\u0624\u0647\u0627", "\u0628\u0627\u0632\u0646\u06D5 \u0648 \u067E\u0627\u0631\u0686\u06D5\u06CC\u06CE\u0646 \u0648\u06CE", "Circle and its parts"],
-    body: () => b(240, 160, 110, { f: "#eff6ff", w: 2.8 }) + a(130, 160, 350, 160, { c: "#2563eb", w: 2.6 }) + a(240, 160, 295, 64.7, { c: "#dc2626", w: 2.6 }) + a(185, 64.7, 136.6, 197.6, { c: "#16a34a", w: 2.6 }) + a(241.8, 302.2, 379.6, 186.4, { c: "#9333ea", w: 2.6 }) + b(310.7, 244.3, 3.5, { f: "#9333ea" }) + Z(240, 160, 110, -30, 20, { c: "#f59e0b", w: 6 }) + b(240, 160, 4, { f: Y }) + n(228, 180, "O", { s: 16, i: 1, b: 1 }),
+    body: () => s(240, 160, 110, { f: "#eff6ff", w: 2.8 }) + a(130, 160, 350, 160, { c: "#2563eb", w: 2.6 }) + a(240, 160, 295, 64.7, { c: "#dc2626", w: 2.6 }) + a(185, 64.7, 136.6, 197.6, { c: "#16a34a", w: 2.6 }) + a(241.8, 302.2, 379.6, 186.4, { c: "#9333ea", w: 2.6 }) + s(310.7, 244.3, 3.5, { f: "#9333ea" }) + z(240, 160, 110, -30, 20, { c: "#f59e0b", w: 6 }) + s(240, 160, 4, { f: V }) + i(228, 180, "O", { s: 16, i: 1, b: 1 }),
     parts: [
       { a: [240, 160], l: [240, 22], n: ["\u0627\u0644\u0645\u0631\u0643\u0632", "\u0646\u0627\u06A4\u06D5\u0646\u062F", "Center"] },
       { a: [150, 160], l: [30, 160], n: ["\u0627\u0644\u0642\u0637\u0631", "\u062A\u06CC\u0631\u06D5", "Diameter"] },
@@ -21582,20 +21818,20 @@ ${u("nameLines")}
       { a: [349, 180], l: [420, 210], n: ["\u0642\u0648\u0633", "\u06A9\u06D5\u0648\u0627\u0646", "Arc"] }
     ]
   });
-  v({
+  N({
     id: "math-angles",
     w: 540,
     h: 210,
     title: ["\u0623\u0646\u0648\u0627\u0639 \u0627\u0644\u0632\u0648\u0627\u064A\u0627", "\u062C\u06C6\u0631\u06CE\u0646 \u06AF\u06C6\u0634\u06D5\u06CC\u0627\u0646", "Types of angles"],
     body: () => {
-      const o = (e, i, w, g = 92, L = Y) => a(e, i, e + g * Math.cos(O(w)), i - g * Math.sin(O(w)), { w: 3.4, c: L });
-      let c = "";
+      const b = (n, w, $, A = 92, R = V) => a(n, w, n + A * Math.cos(H($)), w - A * Math.sin(H($)), { w: 3.4, c: R });
+      let r = "";
       const t = [[40, 130], [180, 130], [310, 130], [452, 130]];
-      c += C(t[0][0], t[0][1], 34, 0, 35, "#fecaca") + o(...t[0], 0) + o(...t[0], 35) + n(78, 118, "35\xB0", { s: 14 });
-      c += C(t[1][0], t[1][1], 34, 0, 90, "#fde68a") + o(...t[1], 0) + o(...t[1], 90) + f(`M${t[1][0]},${t[1][1] - 20} L${t[1][0] + 20},${t[1][1] - 20} L${t[1][0] + 20},${t[1][1]}`, { w: 1.8 }) + n(220, 108, "90\xB0", { s: 14 });
-      c += C(t[2][0], t[2][1], 34, 0, 130, "#bbf7d0") + o(...t[2], 0) + o(...t[2], 130) + n(332, 94, "130\xB0", { s: 14 });
-      c += C(t[3][0], t[3][1], 34, 0, 180, "#bfdbfe") + a(t[3][0] - 78, t[3][1], t[3][0] + 78, t[3][1], { w: 3.4 }) + n(t[3][0], 98, "180\xB0", { s: 14 });
-      return c;
+      r += M(t[0][0], t[0][1], 34, 0, 35, "#fecaca") + b(...t[0], 0) + b(...t[0], 35) + i(78, 118, "35\xB0", { s: 14 });
+      r += M(t[1][0], t[1][1], 34, 0, 90, "#fde68a") + b(...t[1], 0) + b(...t[1], 90) + d(`M${t[1][0]},${t[1][1] - 20} L${t[1][0] + 20},${t[1][1] - 20} L${t[1][0] + 20},${t[1][1]}`, { w: 1.8 }) + i(220, 108, "90\xB0", { s: 14 });
+      r += M(t[2][0], t[2][1], 34, 0, 130, "#bbf7d0") + b(...t[2], 0) + b(...t[2], 130) + i(332, 94, "130\xB0", { s: 14 });
+      r += M(t[3][0], t[3][1], 34, 0, 180, "#bfdbfe") + a(t[3][0] - 78, t[3][1], t[3][0] + 78, t[3][1], { w: 3.4 }) + i(t[3][0], 98, "180\xB0", { s: 14 });
+      return r;
     },
     parts: [
       { a: [64, 124], l: [64, 188], n: ["\u0632\u0627\u0648\u064A\u0629 \u062D\u0627\u062F\u0629", "\u06AF\u06C6\u0634\u06D5\u06CC\u0627 \u062A\u06CC\u0698", "Acute"] },
@@ -21604,15 +21840,15 @@ ${u("nameLines")}
       { a: [452, 112], l: [452, 188], n: ["\u0632\u0627\u0648\u064A\u0629 \u0645\u0633\u062A\u0642\u064A\u0645\u0629", "\u06AF\u06C6\u0634\u06D5\u06CC\u0627 \u0695\u0627\u0633\u062A\u06D5\u0647\u06CE\u0644", "Straight"] }
     ]
   });
-  v({
+  N({
     id: "math-solids",
     w: 650,
     h: 240,
     title: ["\u0627\u0644\u0645\u062C\u0633\u0645\u0627\u062A", "\u067E\u06CE\u06A9\u0647\u0627\u062A\u06CE\u0646 \u0633\u06CE \u0695\u06D5\u0647\u06D5\u0646\u062F\u06CC", "3D solids"],
     body: () => {
-      const o = { d: "5 4", c: j, w: 1.6 };
-      const c = (t, e, i, w, g, L, R) => p(t, e, i, w, { f: R }) + Q(`${t},${e} ${t + g},${e - L} ${t + i + g},${e - L} ${t + i},${e}`, { f: "#fff7ed" }) + Q(`${t + i},${e} ${t + i + g},${e - L} ${t + i + g},${e + w - L} ${t + i},${e + w}`, { f: "#fed7aa" }) + a(t, e + w, t + g, e + w - L, o) + a(t + g, e - L, t + g, e + w - L, o) + a(t + g, e + w - L, t + i + g, e + w - L, o);
-      return c(24, 100, 72, 72, 24, 24, "#dbeafe") + c(160, 108, 118, 62, 34, 26, "#dbeafe") + f("M326,72 L326,162 A36,13 0 0 0 398,162 L398,72", { w: 2.4, f: "#dcfce7" }) + f("M326,162 A36,13 0 0 1 398,162", o) + P(362, 72, 36, 13, { f: "#bbf7d0", w: 2.4 }) + Q("460,48 422,162 498,162", { f: "#fef9c3", w: 2.4 }) + f("M422,162 A38,13 0 0 0 498,162", { w: 2.4 }) + f("M422,162 A38,13 0 0 1 498,162", o) + a(460, 48, 460, 162, o) + b(580, 112, 52, { f: "#fce7f3", w: 2.4 }) + f("M528,112 A52,14 0 0 0 632,112", { w: 2 }) + f("M528,112 A52,14 0 0 1 632,112", o);
+      const b = { d: "5 4", c: U, w: 1.6 };
+      const r = (t, n, w, $, A, R, O) => g(t, n, w, $, { f: O }) + _(`${t},${n} ${t + A},${n - R} ${t + w + A},${n - R} ${t + w},${n}`, { f: "#fff7ed" }) + _(`${t + w},${n} ${t + w + A},${n - R} ${t + w + A},${n + $ - R} ${t + w},${n + $}`, { f: "#fed7aa" }) + a(t, n + $, t + A, n + $ - R, b) + a(t + A, n - R, t + A, n + $ - R, b) + a(t + A, n + $ - R, t + w + A, n + $ - R, b);
+      return r(24, 100, 72, 72, 24, 24, "#dbeafe") + r(160, 108, 118, 62, 34, 26, "#dbeafe") + d("M326,72 L326,162 A36,13 0 0 0 398,162 L398,72", { w: 2.4, f: "#dcfce7" }) + d("M326,162 A36,13 0 0 1 398,162", b) + y(362, 72, 36, 13, { f: "#bbf7d0", w: 2.4 }) + _("460,48 422,162 498,162", { f: "#fef9c3", w: 2.4 }) + d("M422,162 A38,13 0 0 0 498,162", { w: 2.4 }) + d("M422,162 A38,13 0 0 1 498,162", b) + a(460, 48, 460, 162, b) + s(580, 112, 52, { f: "#fce7f3", w: 2.4 }) + d("M528,112 A52,14 0 0 0 632,112", { w: 2 }) + d("M528,112 A52,14 0 0 1 632,112", b);
     },
     parts: [
       { a: [60, 136], l: [60, 216], n: ["\u0645\u0643\u0639\u0628", "\u06A9\u0648\u0628", "Cube"] },
@@ -21622,15 +21858,15 @@ ${u("nameLines")}
       { a: [580, 140], l: [580, 216], n: ["\u0643\u0631\u0629", "\u062A\u06C6\u067E", "Sphere"] }
     ]
   });
-  v({
+  N({
     id: "math-parabola",
     w: 440,
     h: 340,
     title: ["\u0642\u0637\u0639 \u0645\u0643\u0627\u0641\u0626", "\u067E\u0627\u0631\u0627\u062A\u06C6\u0644\u0627", "Parabola"],
     body: () => {
-      let o = "";
-      for (let c = -2.8; c <= 4.81; c += 0.1) o += `${o ? "L" : "M"}${H(150 + 28 * c)},${H(190 - 28 * ((c - 1) * (c - 1) / 2 - 2))} `;
-      return a(178, 30, 178, 300, { d: "6 5", c: j, w: 1.6 }) + y(30, 190, 430, 190, { w: 2.2 }) + y(150, 322, 150, 18, { w: 2.2 }) + f(o, { c: "#2563eb", w: 3.4 }) + b(178, 246, 4.5, { f: U, c: U }) + b(122, 190, 4.5, { f: Y }) + b(234, 190, 4.5, { f: Y }) + b(150, 232, 4.5, { f: Y }) + n(420, 180, "x", { s: 16, i: 1 }) + n(164, 28, "y", { s: 16, i: 1 }) + n(140, 206, "O", { s: 13, i: 1, a: "end" });
+      let b = "";
+      for (let r = -2.8; r <= 4.81; r += 0.1) b += `${b ? "L" : "M"}${x(150 + 28 * r)},${x(190 - 28 * ((r - 1) * (r - 1) / 2 - 2))} `;
+      return a(178, 30, 178, 300, { d: "6 5", c: U, w: 1.6 }) + C(30, 190, 430, 190, { w: 2.2 }) + C(150, 322, 150, 18, { w: 2.2 }) + d(b, { c: "#2563eb", w: 3.4 }) + s(178, 246, 4.5, { f: X, c: X }) + s(122, 190, 4.5, { f: V }) + s(234, 190, 4.5, { f: V }) + s(150, 232, 4.5, { f: V }) + i(420, 180, "x", { s: 16, i: 1 }) + i(164, 28, "y", { s: 16, i: 1 }) + i(140, 206, "O", { s: 13, i: 1, a: "end" });
     },
     parts: [
       { a: [178, 246], l: [260, 292], n: ["\u0631\u0623\u0633 \u0627\u0644\u0642\u0637\u0639", "\u0633\u06D5\u0631\u06CE \u067E\u0627\u0631\u0627\u062A\u06C6\u0644\u0627\u06CC\u06CE", "Vertex"] },
@@ -21639,15 +21875,15 @@ ${u("nameLines")}
       { a: [150, 232], l: [60, 276], n: ["\u0627\u0644\u062A\u0642\u0627\u0637\u0639 \u0645\u0639 y", "\u0628\u0695\u06CC\u0646 \u062F y \u062F\u0627", "y-intercept"] }
     ]
   });
-  v({
+  N({
     id: "math-sine",
     w: 520,
     h: 250,
     title: ["\u0645\u0646\u062D\u0646\u0649 \u0627\u0644\u062C\u064A\u0628 sin x", "\u062E\u06D5\u062A\u0627 sin x", "Sine curve"],
     body: () => {
-      let o = "";
-      for (let c = 0; c <= 2 * Math.PI + 1e-3; c += 0.05) o += `${o ? "L" : "M"}${H(60 + c * 130 / Math.PI)},${H(125 - 70 * Math.sin(c))} `;
-      return a(60, 55, 320, 55, { d: "5 4", c: j, w: 1.3 }) + a(60, 195, 320, 195, { d: "5 4", c: j, w: 1.3 }) + y(30, 125, 400, 125, { w: 2.2 }) + y(60, 232, 60, 14, { w: 2.2 }) + f(o, { c: "#dc2626", w: 3.4 }) + [["\u03C0/2", 125], ["\u03C0", 190], ["3\u03C0/2", 255], ["2\u03C0", 320]].map(([c, t]) => a(t, 119, t, 131, { w: 2 }) + n(t, 148, c, { s: 14 })).join("") + n(48, 59, "1", { s: 14, a: "end" }) + n(46, 199, "\u22121", { s: 14, a: "end" }) + n(386, 144, "x", { s: 16, i: 1 }) + n(74, 26, "y", { s: 16, i: 1 });
+      let b = "";
+      for (let r = 0; r <= 2 * Math.PI + 1e-3; r += 0.05) b += `${b ? "L" : "M"}${x(60 + r * 130 / Math.PI)},${x(125 - 70 * Math.sin(r))} `;
+      return a(60, 55, 320, 55, { d: "5 4", c: U, w: 1.3 }) + a(60, 195, 320, 195, { d: "5 4", c: U, w: 1.3 }) + C(30, 125, 400, 125, { w: 2.2 }) + C(60, 232, 60, 14, { w: 2.2 }) + d(b, { c: "#dc2626", w: 3.4 }) + [["\u03C0/2", 125], ["\u03C0", 190], ["3\u03C0/2", 255], ["2\u03C0", 320]].map(([r, t]) => a(t, 119, t, 131, { w: 2 }) + i(t, 148, r, { s: 14 })).join("") + i(48, 59, "1", { s: 14, a: "end" }) + i(46, 199, "\u22121", { s: 14, a: "end" }) + i(386, 144, "x", { s: 16, i: 1 }) + i(74, 26, "y", { s: 16, i: 1 });
     },
     parts: [
       { a: [125, 55], l: [170, 22], n: ["\u0627\u0644\u0642\u064A\u0645\u0629 \u0627\u0644\u0639\u0638\u0645\u0649", "\u0628\u06D5\u0647\u0627\u06CC\u06CE \u0645\u06D5\u0632\u0646\u062A\u0631\u06CC\u0646", "Maximum"] },
@@ -21655,12 +21891,12 @@ ${u("nameLines")}
       { a: [190, 125], l: [240, 90], n: ["\u062C\u0630\u0631", "\u0695\u06D5\u06AF", "Zero"] }
     ]
   });
-  v({
+  N({
     id: "math-venn",
     w: 440,
     h: 270,
     title: ["\u0645\u062E\u0637\u0637 \u0641\u0646", "\u062E\u0634\u062A\u06D5\u06CC\u0627 \u06A4\u06CE\u0646", "Venn diagram"],
-    body: () => p(20, 20, 400, 230, { f: "#fff", w: 2.6 }) + b(170, 135, 82, { f: "rgba(59,130,246,0.40)", c: "#1d4ed8", w: 2.6 }) + b(270, 135, 82, { f: "rgba(236,72,153,0.38)", c: "#be185d", w: 2.6 }) + n(128, 78, "A", { s: 22, b: 1, i: 1 }) + n(312, 78, "B", { s: 22, b: 1, i: 1 }) + n(40, 46, "U", { s: 20, b: 1, i: 1 }) + n(220, 142, "A\u2229B", { s: 15, b: 1 }),
+    body: () => g(20, 20, 400, 230, { f: "#fff", w: 2.6 }) + s(170, 135, 82, { f: "rgba(59,130,246,0.40)", c: "#1d4ed8", w: 2.6 }) + s(270, 135, 82, { f: "rgba(236,72,153,0.38)", c: "#be185d", w: 2.6 }) + i(128, 78, "A", { s: 22, b: 1, i: 1 }) + i(312, 78, "B", { s: 22, b: 1, i: 1 }) + i(40, 46, "U", { s: 20, b: 1, i: 1 }) + i(220, 142, "A\u2229B", { s: 15, b: 1 }),
     parts: [
       { a: [125, 150], l: [66, 226], n: ["\u0627\u0644\u0645\u062C\u0645\u0648\u0639\u0629 A", "\u06A9\u06C6\u0645\u06D5\u0644\u0627 A", "Set A"] },
       { a: [315, 150], l: [374, 226], n: ["\u0627\u0644\u0645\u062C\u0645\u0648\u0639\u0629 B", "\u06A9\u06C6\u0645\u06D5\u0644\u0627 B", "Set B"] },
@@ -21668,19 +21904,19 @@ ${u("nameLines")}
       { a: [404, 40], l: [380, 12], n: ["\u0627\u0644\u0645\u062C\u0645\u0648\u0639\u0629 \u0627\u0644\u0634\u0627\u0645\u0644\u0629", "\u06A9\u06C6\u0645\u06D5\u0644\u0627 \u06AF\u0634\u062A\u06CC", "Universal set"] }
     ]
   });
-  v({
+  N({
     id: "math-bar",
     w: 440,
     h: 300,
     title: ["\u0645\u062E\u0637\u0637 \u0623\u0639\u0645\u062F\u0629", "\u062E\u0634\u062A\u06D5\u06CC\u0627 \u0633\u062A\u0648\u0648\u0646\u0627\u0646", "Bar chart"],
     body: () => {
-      let o = "";
-      for (let e = 1; e <= 5; e++) o += a(50, 250 - 40 * e, 420, 250 - 40 * e, { c: "#e5e7eb", w: 1 }) + n(42, 254 - 40 * e, String(e * 10), { s: 13, a: "end", c: "#374151" });
-      const c = ["#93c5fd", "#fca5a5", "#86efac", "#fde047", "#c4b5fd"], t = [30, 45, 20, 38, 26];
-      t.forEach((e, i) => {
-        o += p(78 + 68 * i, 250 - e * 4, 44, e * 4, { f: c[i], w: 2 }) + n(100 + 68 * i, 270, "ABCDE"[i], { s: 15, b: 1 });
+      let b = "";
+      for (let n = 1; n <= 5; n++) b += a(50, 250 - 40 * n, 420, 250 - 40 * n, { c: "#e5e7eb", w: 1 }) + i(42, 254 - 40 * n, String(n * 10), { s: 13, a: "end", c: "#374151" });
+      const r = ["#93c5fd", "#fca5a5", "#86efac", "#fde047", "#c4b5fd"], t = [30, 45, 20, 38, 26];
+      t.forEach((n, w) => {
+        b += g(78 + 68 * w, 250 - n * 4, 44, n * 4, { f: r[w], w: 2 }) + i(100 + 68 * w, 270, "ABCDE"[w], { s: 15, b: 1 });
       });
-      return o + y(50, 250, 432, 250, { w: 2.2 }) + y(50, 250, 50, 20, { w: 2.2 });
+      return b + C(50, 250, 432, 250, { w: 2.2 }) + C(50, 250, 50, 20, { w: 2.2 });
     },
     parts: [
       { a: [400, 250], l: [390, 290], n: ["\u0627\u0644\u0645\u062D\u0648\u0631 \u0627\u0644\u0623\u0641\u0642\u064A", "\u062A\u06D5\u0648\u06D5\u0631\u06CE \u0626\u0627\u0633\u06C6\u06CC\u06CC", "Horizontal axis"] },
